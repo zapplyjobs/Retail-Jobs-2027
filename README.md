@@ -94,7 +94,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Store Associate | MO - Kansas City | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1123648?s=gh-retail-jobs-2027) |
+| **CVS Health** | Store Associate | MO - Kansas City | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1123648?s=gh-retail-jobs-2027) |
 | **Lowe's** | Full Time - Cashier - Day | Athens, GA 0506 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02722150?s=gh-retail-jobs-2027) |
 | **Kroger** | Courtesy Clerk/Grocery Bagger | Saint Francis, WI, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-258809?s=gh-retail-jobs-2027) |
 | **Kroger** | FRONT END/COURTESY CLERK | White Rock, NM, United States | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-259993?s=gh-retail-jobs-2027) |
@@ -203,19 +203,19 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fresenius Medical Care** | Patient Services Assistant | Spearwood, WA | 3m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0277773?s=gh-retail-jobs-2027) |
-| **Fresenius Medical Care** | Biomedical Technician | Galveston, TX | 3m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0275968?s=gh-retail-jobs-2027) |
-| **Sysco** | CDL A Delivery Driver - SYGMA - Monroe, MI | Sygma Detroit | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sysco-syscocareers-R277904?s=gh-retail-jobs-2027) |
-| **Trane Technologies** | Quality Technician (Calibration) 1st Shift | Pueblo, Colorado | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21188?s=gh-retail-jobs-2027) |
-| **Trane Technologies** | Material Handler - Yard - 1st Shift | Pueblo, Colorado | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21186?s=gh-retail-jobs-2027) |
-| **CVS Health** | Pharmacy Intern | SC - Pageland | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1123586?s=gh-retail-jobs-2027) |
-| **CVS Health** | Pharmacy Intern | SC - Rock Hill | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1123584?s=gh-retail-jobs-2027) |
-| **CVS Health** | Pharmacy Intern | SC - Fort Mill | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1123582?s=gh-retail-jobs-2027) |
-| **T-Mobile** | Mobile Associate, Bilingual Preferred, Arabic/Chaldean | El Cajon, California | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ384513?s=gh-retail-jobs-2027) |
-| **T-Mobile** | Mobile Expert | Huntington Beach, California | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ384915?s=gh-retail-jobs-2027) |
-| **LabCorp** | Phlebotomist - Float | New Castle DE | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-labcorp-external-2638799?s=gh-retail-jobs-2027) |
-| **LabCorp** | Clinical Laboratory Technologist Trainee - Chemistry | Raritan NJ | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-labcorp-external-2642908?s=gh-retail-jobs-2027) |
-| **LabCorp** | Lab Assistant | Raritan NJ | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-labcorp-external-2638226?s=gh-retail-jobs-2027) |
+| **Fresenius Medical Care** | Patient Services Assistant | Spearwood, WA | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0277773?s=gh-retail-jobs-2027) |
+| **Fresenius Medical Care** | Biomedical Technician | Galveston, TX | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0275968?s=gh-retail-jobs-2027) |
+| **Sysco** | CDL A Delivery Driver - SYGMA - Monroe, MI | Sygma Detroit | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sysco-syscocareers-R277904?s=gh-retail-jobs-2027) |
+| **Trane Technologies** | Quality Technician (Calibration) 1st Shift | Pueblo, Colorado | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21188?s=gh-retail-jobs-2027) |
+| **Trane Technologies** | Material Handler - Yard - 1st Shift | Pueblo, Colorado | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21186?s=gh-retail-jobs-2027) |
+| **CVS Health** | Pharmacy Intern | SC - Pageland | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1123586?s=gh-retail-jobs-2027) |
+| **CVS Health** | Pharmacy Intern | SC - Rock Hill | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1123584?s=gh-retail-jobs-2027) |
+| **CVS Health** | Pharmacy Intern | SC - Fort Mill | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1123582?s=gh-retail-jobs-2027) |
+| **T-Mobile** | Mobile Associate, Bilingual Preferred, Arabic/Chaldean | El Cajon, California | 29m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ384513?s=gh-retail-jobs-2027) |
+| **T-Mobile** | Mobile Expert | Huntington Beach, California | 29m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ384915?s=gh-retail-jobs-2027) |
+| **LabCorp** | Phlebotomist - Float | New Castle DE | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-labcorp-external-2638799?s=gh-retail-jobs-2027) |
+| **LabCorp** | Clinical Laboratory Technologist Trainee - Chemistry | Raritan NJ | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-labcorp-external-2642908?s=gh-retail-jobs-2027) |
+| **LabCorp** | Lab Assistant | Raritan NJ | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-labcorp-external-2638226?s=gh-retail-jobs-2027) |
 | **Target** | Target Security Specialist | Sacramento, CA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000482968?s=gh-retail-jobs-2027) |
 | **Target** | Target Security Specialist | Minneapolis, MN | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000482988?s=gh-retail-jobs-2027) |
 | **Target** | Facility Attendant 2 - Receive Center - Houston, TX | Houston, TX | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000482337?s=gh-retail-jobs-2027) |
