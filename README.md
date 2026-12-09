@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-19522-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-2598-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-19909-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Coffee%20%26%20Caf%C3%A9-2725-2F81F7?style=flat&logo=briefcase" height="30" alt="Coffee & Café">
   <img src="https://img.shields.io/badge/Companies-28-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -66,22 +66,22 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
 | **Target** | Starbucks Barista (T0816) | Stuart, FL | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000483255?s=gh-retail-jobs-2027) |
-| **Kroger** | Starbucks Barista | Burbank, CA, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-261056?s=gh-retail-jobs-2027) |
-| **Kroger** | STARBUCKS/BARISTA | Livonia, MI, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-261096?s=gh-retail-jobs-2027) |
-| **Kroger** | Starbucks Barista | Burlington, KY, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-261150?s=gh-retail-jobs-2027) |
 | **Albertsons** | Starbucks Barista | Mountain View, CA, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-801932?s=gh-retail-jobs-2027) |
 | **Albertsons** | Starbucks Barista | Reno, NV, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-801943?s=gh-retail-jobs-2027) |
 | **Albertsons** | Starbucks Barista | Albuquerque, NM, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-801944?s=gh-retail-jobs-2027) |
+| **Kroger** | Starbucks Barista | Burbank, CA, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-261056?s=gh-retail-jobs-2027) |
+| **Kroger** | STARBUCKS/BARISTA | Livonia, MI, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-261096?s=gh-retail-jobs-2027) |
+| **Kroger** | Starbucks Barista | Burlington, KY, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-261150?s=gh-retail-jobs-2027) |
 | **Target** | Starbucks Barista | Bensalem, PA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000482889?s=gh-retail-jobs-2027) |
+| **Starbucks** | barista - Store# 08432, WELLINGTON GREEN | 10580 Forest Hill Blvd, Shoppes... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/starbucks-260099300?s=gh-retail-jobs-2027) |
+| **Starbucks** | barista - Store# 07705, HUDSON HERITAGE | 5 Winslow Gate Rd, Mid-Hudson... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/starbucks-260099332?s=gh-retail-jobs-2027) |
+| **Starbucks** | barista - Store# 07661, MURRAY AVE | 2345 Murray Ave, Ste 110,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/starbucks-260099355?s=gh-retail-jobs-2027) |
 | **Hilton** | Barista, Starbucks - Hilton Anaheim | Anaheim, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-hilton-233603?s=gh-retail-jobs-2027) |
 | **Hilton** | Barista - Embassy Suites by Hilton San Francisco Airport Oyster Point | South San Francisco, CA, United... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-hilton-233933?s=gh-retail-jobs-2027) |
 | **EXP** | Seasonal Starbucks Barista, Del Amo Fashion Center | Torrance, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-exp-REQ_814530?s=gh-retail-jobs-2027) |
 | **EXP** | Seasonal Cafe Barista, Galleria at Houston | Houston, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-exp-REQ_830333?s=gh-retail-jobs-2027) |
 | **EXP** | Seasonal Starbucks Barista, Cherry Hill | Cherry Hill, NJ, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-exp-REQ_830424?s=gh-retail-jobs-2027) |
-| **Starbucks** | barista, Main Bar - Chicago Reserve Roastery | 646 N Michigan Ave, Chicago,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/starbucks-260097961?s=gh-retail-jobs-2027) |
 | **Target** | Starbucks Barista (T2890) | Jamestown, NY | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000483018?s=gh-retail-jobs-2027) |
-| **Starbucks** | barista - Store# 69007, DUTCH FORK RD & BROAD RIVER RD | 1185 Dutch Fork Rd, Irmo, South... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/starbucks-260098476?s=gh-retail-jobs-2027) |
-| **Starbucks** | barista - Store# 11202, INT'L BLVD & BENTONVILLE PKWY | 5060 International Blvd, Ste... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/starbucks-260098494?s=gh-retail-jobs-2027) |
 | **Hilton** | Barista - Hilton Atlanta | Atlanta, GA, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-hilton-229431?s=gh-retail-jobs-2027) |
 
 <p align="center">Apply for more jobs at</p>
@@ -94,25 +94,25 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Part Time - Head Cashier - Flexible | Charleston, SC (James Island) 0661 | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02727823?s=gh-retail-jobs-2027) |
-| **Lowe's** | Full Time - Sales Associate - Outside Lawn & Garden - Day | Dayville, CT (Killingly) 2396 | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02728209?s=gh-retail-jobs-2027) |
-| **Lowe's** | Full Time - Head Cashier - Closing | Fort Walton Beach, FL 0479 | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02724439?s=gh-retail-jobs-2027) |
-| **CVS Health** | Store Associate | PA - Nanticoke | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1064935?s=gh-retail-jobs-2027) |
-| **CVS Health** | Store Associate | FL - Apalachicola | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1125962?s=gh-retail-jobs-2027) |
-| **CVS Health** | Store Associate | FL - Gainesville | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1126008?s=gh-retail-jobs-2027) |
+| **Lowe's** | Part Time - Head Cashier - Flexible | Charleston, SC (James Island) 0661 | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02727823?s=gh-retail-jobs-2027) |
+| **Lowe's** | Full Time - Sales Associate - Outside Lawn & Garden - Day | Dayville, CT (Killingly) 2396 | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02728209?s=gh-retail-jobs-2027) |
+| **Lowe's** | Full Time - Head Cashier - Closing | Fort Walton Beach, FL 0479 | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02724439?s=gh-retail-jobs-2027) |
+| **CVS Health** | Store Associate | PA - Nanticoke | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1064935?s=gh-retail-jobs-2027) |
+| **CVS Health** | Store Associate | FL - Apalachicola | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1125962?s=gh-retail-jobs-2027) |
+| **CVS Health** | Store Associate | FL - Gainesville | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1126008?s=gh-retail-jobs-2027) |
 | **Sysco** | Merchandising Coordinator | Sysco Central FL  -  Ocoee | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sysco-syscocareers-R275303?s=gh-retail-jobs-2027) |
 | **Sherwin-Williams** | Store Customer Service Specialist PT | Miami, FL, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-sherwin-williams-2628073?s=gh-retail-jobs-2027) |
 | **Sherwin-Williams** | Customer Service Associate - Automotive Finishes | North Charleston, SC, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-sherwin-williams-2628809?s=gh-retail-jobs-2027) |
 | **Sherwin-Williams** | Store Associate | Fitzgerald, GA, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-sherwin-williams-2629107?s=gh-retail-jobs-2027) |
-| **Kroger** | Courtesy Clerk/Grocery Bagger | Charleston, WV, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-250551?s=gh-retail-jobs-2027) |
-| **Kroger** | Cashier | Eagle River, AK, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-260921?s=gh-retail-jobs-2027) |
-| **Kroger** | Cashier | Boise, ID, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-261010?s=gh-retail-jobs-2027) |
 | **Albertsons** | Front End Manager | Stamford, CT, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-797201?s=gh-retail-jobs-2027) |
 | **Albertsons** | Front End Entry Level | Lewisville, TX, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-801921?s=gh-retail-jobs-2027) |
 | **Albertsons** | Front End Entry Level | Portland, OR, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-801927?s=gh-retail-jobs-2027) |
+| **TJX** | Store Associate | Pembroke Pines, Florida | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ166006?s=gh-retail-jobs-2027) |
+| **Kroger** | Courtesy Clerk/Grocery Bagger | Charleston, WV, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-250551?s=gh-retail-jobs-2027) |
+| **Kroger** | Cashier | Eagle River, AK, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-260921?s=gh-retail-jobs-2027) |
+| **Kroger** | Cashier | Boise, ID, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-261010?s=gh-retail-jobs-2027) |
 | **TJX** | Part-Time Retail Sales/Cashier Associate | Bellingham, Washington | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ179974?s=gh-retail-jobs-2027) |
 | **TJX** | Retail Seasonal Team Member | Huntsville, Alabama | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ180146?s=gh-retail-jobs-2027) |
-| **TJX** | Merchandising Associate | Fresno, California | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ180080?s=gh-retail-jobs-2027) |
 | **AbbVie** | Customer Service Representative II | Austin, TX | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017324906?s=gh-retail-jobs-2027) |
 | **Target** | Problem Solver Team Member | Austin, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000482381?s=gh-retail-jobs-2027) |
 | **LabCorp** | Customer Service Support Representative | FL Tampa 11916 Sheldon Road | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-labcorp-external-2642531?s=gh-retail-jobs-2027) |
@@ -144,29 +144,29 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Fulfillment Team Lead - | Columbia, MO 0008 | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02711626?s=gh-retail-jobs-2027) |
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Oklahoma City, OK (S Oklahoma... | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02728199?s=gh-retail-jobs-2027) |
-| **Lowe's** | Full Time - Fulfillment Associate - Day | Columbus, OH (NE Columbus) 0265 | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02728182?s=gh-retail-jobs-2027) |
-| **Cardinal Health** | Warehouse Associate II | TX - Fort Worth - CAH-Home... | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cardinalhealth-ext-20192480?s=gh-retail-jobs-2027) |
-| **Cardinal Health** | Warehouse Associate, 2nd Shift (Part Time) | Ontario, CA | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cardinalhealth-ext-20192431?s=gh-retail-jobs-2027) |
-| **Cardinal Health** | Warehouse Associate, Renal | Chandler, AZ | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cardinalhealth-ext-20192081?s=gh-retail-jobs-2027) |
-| **CVS Health** | Pharmacy Stocker - 2nd Shift | RI - North Smithfield | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1126831?s=gh-retail-jobs-2027) |
-| **Target** | Full Time Hourly Warehouse Operations (T0556) | Tifton, GA | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000482732?s=gh-retail-jobs-2027) |
-| **Target** | Full Time Hourly Warehouse Operations (T3808) | Midway, GA | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000482692?s=gh-retail-jobs-2027) |
-| **Target** | Full Time Hourly Warehouse Operations Openings  (T0579) | Wilton, NY | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000482690?s=gh-retail-jobs-2027) |
+| **Sysco** | Warehouse Order Selector | Sysco Albany | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sysco-syscocareers-R267784?s=gh-retail-jobs-2027) |
+| **Sysco** | Warehouse Order Selector | Sysco Hawaii-Kauai | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sysco-syscocareers-R278676?s=gh-retail-jobs-2027) |
+| **Sysco** | Warehouse Associate, Nights | FP- Coastal SBProduce | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sysco-syscocareers-R278670?s=gh-retail-jobs-2027) |
+| **Cardinal Health** | Warehouse Worker (PT Flex, Nights) | Stafford, TX | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cardinalhealth-ext-20192439?s=gh-retail-jobs-2027) |
+| **Cardinal Health** | Warehouse Worker (PT Flex, Nights) | Stafford, TX | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cardinalhealth-ext-20192438?s=gh-retail-jobs-2027) |
+| **Cardinal Health** | Warehouse Worker (Part Time Flex, Days) | Stafford, TX | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cardinalhealth-ext-20192457?s=gh-retail-jobs-2027) |
+| **Lowe's** | Full Time - Fulfillment Team Lead - | Columbia, MO 0008 | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02711626?s=gh-retail-jobs-2027) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Oklahoma City, OK (S Oklahoma... | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02728199?s=gh-retail-jobs-2027) |
+| **Lowe's** | Full Time - Fulfillment Associate - Day | Columbus, OH (NE Columbus) 0265 | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02728182?s=gh-retail-jobs-2027) |
+| **CVS Health** | Pharmacy Stocker - 2nd Shift | RI - North Smithfield | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1126831?s=gh-retail-jobs-2027) |
+| **Target** | Full Time Hourly Warehouse Operations (T0556) | Tifton, GA | 46m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000482732?s=gh-retail-jobs-2027) |
+| **Target** | Full Time Hourly Warehouse Operations (T3808) | Midway, GA | 46m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000482692?s=gh-retail-jobs-2027) |
+| **Target** | Full Time Hourly Warehouse Operations Openings  (T0579) | Wilton, NY | 46m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000482690?s=gh-retail-jobs-2027) |
 | **Thermo Fisher Scientific** | Warehouse Coordinator | Cincinnati, Ohio, USA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01372625?s=gh-retail-jobs-2027) |
 | **Thermo Fisher Scientific** | Warehouse Coordinator | Cincinnati, Ohio, USA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01372624?s=gh-retail-jobs-2027) |
-| **Sysco** | Warehouse Order Selector | Sysco Baraboo | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sysco-syscocareers-R278634?s=gh-retail-jobs-2027) |
-| **Sysco** | Warehouse Order Selector | Sysco Baltimore  -  Jessup | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sysco-syscocareers-R277961?s=gh-retail-jobs-2027) |
-| **Sysco** | Warehouse Order Selector | Freshpoint Central Florida | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sysco-syscocareers-R271830?s=gh-retail-jobs-2027) |
-| **Kroger** | Warehouse Piece Selector | Phoenix, AZ, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-260693?s=gh-retail-jobs-2027) |
-| **Kroger** | ASSISTANT TECHNICIAN-Warehouse | Milwaukee, WI, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-261106?s=gh-retail-jobs-2027) |
 | **EXP** | Seasonal Fulfillment and Receiving Support Associate, Mayfair | Wauwatosa, WI, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-exp-REQ_829548?s=gh-retail-jobs-2027) |
 | **EXP** | Warehouse Associate, China Grove - Full Time | China Grove, NC, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-exp-REQ_830512?s=gh-retail-jobs-2027) |
 | **EXP** | Seasonal Fulfillment and Receiving Support Associate, Staten Island | Staten Island, NY, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-exp-REQ_830531?s=gh-retail-jobs-2027) |
 | **Albertsons** | Night Crew Stocker | Bothell, WA, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-787420?s=gh-retail-jobs-2027) |
 | **Albertsons** | Night Crew Stocker | Kirkland, WA, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-794301?s=gh-retail-jobs-2027) |
 | **Albertsons** | Grocery Stocker (Day or Night) | Portland, OR, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-801924?s=gh-retail-jobs-2027) |
+| **Kroger** | Warehouse Piece Selector | Phoenix, AZ, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-260693?s=gh-retail-jobs-2027) |
+| **Kroger** | ASSISTANT TECHNICIAN-Warehouse | Milwaukee, WI, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-261106?s=gh-retail-jobs-2027) |
 | **TJX** | Seasonal Evening Stocking Associate (5PM - 11PM) | Columbus, Indiana | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ179985?s=gh-retail-jobs-2027) |
 | **TJX** | General Warehouse Associate   HomeGoods Distribution Center-Fort Worth | Fort Worth, Texas | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ116732?s=gh-retail-jobs-2027) |
 | **Trane Technologies** | Warehouse Technician | Omaha, Nebraska | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-20721?s=gh-retail-jobs-2027) |
@@ -228,49 +228,49 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fresenius Medical Care** | Patient Care Technician - PCT CCHT - Dialysis | Winter Garden, FL | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0278407?s=gh-retail-jobs-2027) |
-| **Fresenius Medical Care** | Patient Care Technician - PCT | Dallas, TX | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0279779?s=gh-retail-jobs-2027) |
-| **Fresenius Medical Care** | Licensed Practical Nurse - LPN | Lagrange, GA | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0260278?s=gh-retail-jobs-2027) |
-| **Trane Technologies** | HVAC Technician | Memphis, Tennessee | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-18503?s=gh-retail-jobs-2027) |
-| **Trane Technologies** | Controls Technician Intern | Mobile, Alabama | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-19850?s=gh-retail-jobs-2027) |
-| **Trane Technologies** | HVAC Technician | Memphis, Tennessee | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-20204?s=gh-retail-jobs-2027) |
-| **Highmark Health** | Medical Assistant-Otolaryngology-Allegheny General Hospital | Pittsburgh PA, 15212 | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-highmarkhealth-highmark-J292988?s=gh-retail-jobs-2027) |
-| **Highmark Health** | Patient Care Technician - 7A Neurocranial - AGH - Full Time | Pittsburgh PA, 15212 | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-highmarkhealth-highmark-J289943?s=gh-retail-jobs-2027) |
-| **Highmark Health** | Behavioral Health Clinician-Bethel Park School District | Pittsburgh PA, 15236, 810... | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-highmarkhealth-highmark-J292999?s=gh-retail-jobs-2027) |
-| **Lowe's** | Full Time - Sales Specialist - Cabinets - Day | Battle Creek, MI 0069 | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02727595?s=gh-retail-jobs-2027) |
-| **Lowe's** | ReMerch&New Store Exec Analyst | Mooresville, NC (SSC) 1999 | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02726299?s=gh-retail-jobs-2027) |
-| **Lowe's** | Part Time - Loader/Cart Associate - Flexible | Lancaster, CA 2502 | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02728179?s=gh-retail-jobs-2027) |
-| **Cardinal Health** | Supervisor, Collections | Nationwide-FIELD | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cardinalhealth-ext-20192455?s=gh-retail-jobs-2027) |
-| **Cardinal Health** | Custom Development Solution Owner | Ohio, OH | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cardinalhealth-ext-20190246?s=gh-retail-jobs-2027) |
-| **Cardinal Health** | Delivery Driver - Pharmacy Services | Houston, TX | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cardinalhealth-ext-20192471?s=gh-retail-jobs-2027) |
-| **Cox** | Manheim Mobile Vehicle Condition Inspector - Detroit East (Metro) MI | Remote - Michigan | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cox-cox-external-career-site-1-R202685898?s=gh-retail-jobs-2027) |
-| **Cox** | Manheim Mobile Vehicle Condition Inspector - Albany, NY ($2,000 Signing Bonus) | Remote - New York | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cox-cox-external-career-site-1-R202685328?s=gh-retail-jobs-2027) |
-| **Cox** | Mobile Trailer Mechanic II Tue- Sat $5000 New Hire Bonus | Norcross GA | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cox-cox-external-career-site-1-R202685649?s=gh-retail-jobs-2027) |
-| **CVS Health** | Pharmacy Technician | UT - Sandy | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1126286?s=gh-retail-jobs-2027) |
-| **CVS Health** | Pharmacy Technician | NY - Fishkill | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1126484?s=gh-retail-jobs-2027) |
-| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | KS - Lawrence | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1126937?s=gh-retail-jobs-2027) |
-| **Thermo Fisher Scientific** | Supervisor, Inspection and Packaging | Ridgefield, New Jersey, USA | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01376779?s=gh-retail-jobs-2027) |
-| **Thermo Fisher Scientific** | Scientist - HPLC | Waltham, Massachusetts, USA | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01378733?s=gh-retail-jobs-2027) |
-| **Thermo Fisher Scientific** | Research Lab Tech - Per Diem | Austin, Texas, USA | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01346190?s=gh-retail-jobs-2027) |
-| **LabCorp** | Phlebotomist | Norfolk NE | 38m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-labcorp-external-2634578?s=gh-retail-jobs-2027) |
-| **LabCorp** | Phlebotomist | Mount Laurel NJ | 38m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-labcorp-external-2635551?s=gh-retail-jobs-2027) |
-| **LabCorp** | Phlebotomist | Greensboro NC | 38m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-labcorp-external-2636592?s=gh-retail-jobs-2027) |
-| **Merck & Co.** | Bio-Technician - Level 1 | USA - Pennsylvania - West Point | 38m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-msd-searchjobs-R430198?s=gh-retail-jobs-2027) |
-| **Merck & Co.** | Technician, Operations (On-site) | USA - New Jersey - Rahway | 38m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-msd-searchjobs-R431650?s=gh-retail-jobs-2027) |
-| **Merck & Co.** | 2027 Future Talent Program - Discovery Oncology - Intern | USA - Massachusetts - Boston | 38m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-msd-searchjobs-R430097?s=gh-retail-jobs-2027) |
-| **JLL** | Strategic Sourcing Manager (IFM) | Charlotte, NC | 46m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ546104?s=gh-retail-jobs-2027) |
-| **JLL** | Mobile HVAC/R Engineer | Toledo, OH | 46m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ554059?s=gh-retail-jobs-2027) |
-| **JLL** | Leasing Specialist-  Luxury Multifamily | Coral Gables, FL | 46m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ534754?s=gh-retail-jobs-2027) |
-| **Verizon** | Advance Technician- Network Operations | Mobile, Alabama | 47m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-verizon-verizon-careers-R-1099097?s=gh-retail-jobs-2027) |
-| **Comcast** | Xfinity Retail Assistant Store Manager | MN - Woodbury | 49m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-comcast-comcast-careers-R450366?s=gh-retail-jobs-2027) |
-| **Comcast** | Project Management | CT Berlin 222 New Park Dr | 49m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-comcast-comcast-careers-R447468?s=gh-retail-jobs-2027) |
-| **Comcast** | Supervisor, Enterprise Service Assurance - Managed Services | CO Denver 8000 E Iliff Ave | 49m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-comcast-comcast-careers-R447250?s=gh-retail-jobs-2027) |
+| **Thermo Fisher Scientific** | Customer Assistance Specialist I | Morrisville, North Carolina, USA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01377941?s=gh-retail-jobs-2027) |
+| **Thermo Fisher Scientific** | Quality Assurance Specialist I - Manufacturing | Lebanon, Tennessee, USA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01377070?s=gh-retail-jobs-2027) |
+| **Thermo Fisher Scientific** | Supervisor, Inspection and Packaging | Ridgefield, New Jersey, USA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01376779?s=gh-retail-jobs-2027) |
+| **Sysco** | CDL A Local Delivery Truck Driver | Sysco Albany | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sysco-syscocareers-R267309?s=gh-retail-jobs-2027) |
+| **Sysco** | CDL A Local Delivery Truck Driver | Sysco Albany-  Oneonta | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sysco-syscocareers-R274814?s=gh-retail-jobs-2027) |
+| **Sysco** | Production Operations Worker | Buckhead Chicago | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sysco-syscocareers-R261325?s=gh-retail-jobs-2027) |
+| **Highmark Health** | Cardiac Monitor Tech Transport - MRI - AGH - Full Time | Pittsburgh PA, 15212 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-highmarkhealth-highmark-J284693?s=gh-retail-jobs-2027) |
+| **Highmark Health** | Medical Assistant - Primary Care - Monroeville - Full Time | Monroeville PA, 15146 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-highmarkhealth-highmark-J290005?s=gh-retail-jobs-2027) |
+| **Highmark Health** | Medical Assistant-Otolaryngology-Allegheny General Hospital | Pittsburgh PA, 15212 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-highmarkhealth-highmark-J292988?s=gh-retail-jobs-2027) |
+| **LabCorp** | Clinical Laboratory Technologist - Chemistry | Burlington NC | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-labcorp-external-2643577?s=gh-retail-jobs-2027) |
+| **LabCorp** | Clinical Laboratory Technologist - ViroMed | Burlington NC | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-labcorp-external-2643207?s=gh-retail-jobs-2027) |
+| **LabCorp** | Phlebotomist - FLOAT | USA - PA - Philadelphia | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-labcorp-external-2633844?s=gh-retail-jobs-2027) |
+| **Comcast** | CommTech 4, Network Maintenance | GA - Brunswick | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-comcast-comcast-careers-R450384?s=gh-retail-jobs-2027) |
+| **Comcast** | Xfinity Retail Assistant Store Manager | MN - Woodbury | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-comcast-comcast-careers-R450366?s=gh-retail-jobs-2027) |
+| **Comcast** | Project Management | CT Berlin 222 New Park Dr | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-comcast-comcast-careers-R447468?s=gh-retail-jobs-2027) |
+| **Cardinal Health** | Urologist    Part-Time | Lake City, FL | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cardinalhealth-ext-20179493?s=gh-retail-jobs-2027) |
+| **Cardinal Health** | Delivery Driver - Pharmacy Services | Columbia, SC | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cardinalhealth-ext-20192417?s=gh-retail-jobs-2027) |
+| **Cardinal Health** | Pharmacy Delivery Driver | Charlotte, NC | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cardinalhealth-ext-20191408?s=gh-retail-jobs-2027) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT CCHT - Dialysis | Winter Garden, FL | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0278407?s=gh-retail-jobs-2027) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | Dallas, TX | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0279779?s=gh-retail-jobs-2027) |
+| **Fresenius Medical Care** | Licensed Practical Nurse - LPN | Lagrange, GA | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0260278?s=gh-retail-jobs-2027) |
+| **Trane Technologies** | HVAC Technician | Memphis, Tennessee | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-18503?s=gh-retail-jobs-2027) |
+| **Trane Technologies** | Controls Technician Intern | Mobile, Alabama | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-19850?s=gh-retail-jobs-2027) |
+| **Trane Technologies** | HVAC Technician | Memphis, Tennessee | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-20204?s=gh-retail-jobs-2027) |
+| **Lowe's** | Full Time - Sales Specialist - Cabinets - Day | Battle Creek, MI 0069 | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02727595?s=gh-retail-jobs-2027) |
+| **Lowe's** | ReMerch&New Store Exec Analyst | Mooresville, NC (SSC) 1999 | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02726299?s=gh-retail-jobs-2027) |
+| **Lowe's** | Part Time - Loader/Cart Associate - Flexible | Lancaster, CA 2502 | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02728179?s=gh-retail-jobs-2027) |
+| **Cox** | Manheim Mobile Vehicle Condition Inspector - Detroit East (Metro) MI | Remote - Michigan | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cox-cox-external-career-site-1-R202685898?s=gh-retail-jobs-2027) |
+| **Cox** | Manheim Mobile Vehicle Condition Inspector - Albany, NY ($2,000 Signing Bonus) | Remote - New York | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cox-cox-external-career-site-1-R202685328?s=gh-retail-jobs-2027) |
+| **Cox** | Mobile Trailer Mechanic II Tue- Sat $5000 New Hire Bonus | Norcross GA | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cox-cox-external-career-site-1-R202685649?s=gh-retail-jobs-2027) |
+| **CVS Health** | Pharmacy Technician | UT - Sandy | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1126286?s=gh-retail-jobs-2027) |
+| **CVS Health** | Pharmacy Technician | NY - Fishkill | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1126484?s=gh-retail-jobs-2027) |
+| **CVS Health** | Foreign Pharmacy Grad - International Pharmacy Intern | KS - Lawrence | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1126937?s=gh-retail-jobs-2027) |
+| **Merck & Co.** | Bio-Technician - Level 1 | USA - Pennsylvania - West Point | 47m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-msd-searchjobs-R430198?s=gh-retail-jobs-2027) |
+| **Merck & Co.** | Technician, Operations (On-site) | USA - New Jersey - Rahway | 47m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-msd-searchjobs-R431650?s=gh-retail-jobs-2027) |
+| **Merck & Co.** | 2027 Future Talent Program - Discovery Oncology - Intern | USA - Massachusetts - Boston | 47m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-msd-searchjobs-R430097?s=gh-retail-jobs-2027) |
+| **JLL** | Strategic Sourcing Manager (IFM) | Charlotte, NC | 55m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ546104?s=gh-retail-jobs-2027) |
+| **JLL** | Mobile HVAC/R Engineer | Toledo, OH | 55m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ554059?s=gh-retail-jobs-2027) |
+| **JLL** | Leasing Specialist-  Luxury Multifamily | Coral Gables, FL | 55m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ534754?s=gh-retail-jobs-2027) |
+| **Verizon** | Advance Technician- Network Operations | Mobile, Alabama | 56m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-verizon-verizon-careers-R-1099097?s=gh-retail-jobs-2027) |
 | **AbbVie** | Manufacturing Operator III - UD Fill - A2 | Waco, TX | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017343246?s=gh-retail-jobs-2027) |
 | **AbbVie** | Manufacturing Technician II - Compounding - A2 | Waco, TX | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017342742?s=gh-retail-jobs-2027) |
 | **AbbVie** | Manufacturing Technician I | Waco, TX | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017341766?s=gh-retail-jobs-2027) |
-| **Sysco** | CDL A Delivery Truck Driver | Sysco Albany - Plattsburgh... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sysco-syscocareers-R267304?s=gh-retail-jobs-2027) |
-| **Sysco** | Forklift Inbound | Freshpoint Central Florida | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sysco-syscocareers-R278637?s=gh-retail-jobs-2027) |
-| **Sysco** | Seafood Utility | Buckhead Orlando | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sysco-syscocareers-R278635?s=gh-retail-jobs-2027) |
 | **Abbott** | Screening Solutions Representative - Lake Jackson, TX | United States - Texas - Lake... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abbott-abbottcareers-31168059?s=gh-retail-jobs-2027) |
 | **Abbott** | 2027 General Business Cancer Diagnostics Internship | United States > Madison : 1... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abbott-abbottcareers-31163482?s=gh-retail-jobs-2027) |
 | **Abbott** | Shipping and Receiving Specialist I | United States - Indiana - Avon | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abbott-abbottcareers-31169375?s=gh-retail-jobs-2027) |
@@ -285,15 +285,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sherwin-Williams** | Maintenance Mechanic - 2nd Shift | Holland, MI, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-sherwin-williams-2627056?s=gh-retail-jobs-2027) |
 | **Sherwin-Williams** | Material Handler - 2nd Shift | Holland, MI, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-sherwin-williams-2629534?s=gh-retail-jobs-2027) |
 | **Sherwin-Williams** | Account Representative Development - Territory 75Q417 | Bridgeport, WV, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-sherwin-williams-2630315?s=gh-retail-jobs-2027) |
-| **WSP** | Traffic Management Center Operator | Aurora, CO, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-wsp-100808?s=gh-retail-jobs-2027) |
-| **WSP** | Civil Engineering Intern- Summer 2027 | Saint Louis, MO, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-wsp-100810?s=gh-retail-jobs-2027) |
-| **WSP** | Litter Patrol / Roadside Assistance Support | Aurora, CO, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-wsp-100885?s=gh-retail-jobs-2027) |
 | **Hilton** | Guest Service Agent - Signia by Hilton Diplomat Beach Resort | Hollywood, FL, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-hilton-228154?s=gh-retail-jobs-2027) |
 | **Hilton** | 2027 Hilton Management Development Program - Signia by Hilton Atlanta Georgia World Congress Center | Atlanta, GA, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-hilton-228186?s=gh-retail-jobs-2027) |
 | **Hilton** | Housekeeping Manager - Tempo Times Square | New York, NY, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-hilton-229829?s=gh-retail-jobs-2027) |
-| **Kroger** | MFG LAB TECH | Indianapolis, IN, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-215112?s=gh-retail-jobs-2027) |
-| **Kroger** | LOGISTICS/MAINTENANCE PLANNER | Memphis, TN, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-238482?s=gh-retail-jobs-2027) |
-| **Kroger** | STR MGMT/e-COMMERCE SUPERVISOR 546 | Johnstown, OH, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-238999?s=gh-retail-jobs-2027) |
 | **AutoZone** | Maintenance Technician | Phoenix, AZ, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-185639?s=gh-retail-jobs-2027) |
 | **AutoZone** | Maintenance Technician | Concord, CA, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-185740?s=gh-retail-jobs-2027) |
 | **AutoZone** | Regional Loss Prevention Manager | Phoenix, AZ, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-autozone-186203?s=gh-retail-jobs-2027) |
@@ -303,9 +297,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Albertsons** | Fuel Station Attendant | San Angelo, TX, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-787183?s=gh-retail-jobs-2027) |
 | **Albertsons** | Retail Sales and Store Support | Kent, WA, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-792789?s=gh-retail-jobs-2027) |
 | **Albertsons** | In-Store Shopper | Kent, WA, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-albertsons-799014?s=gh-retail-jobs-2027) |
+| **TJX** | Retail Merchandise Associate | Saint Albans, Vermont | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ170197?s=gh-retail-jobs-2027) |
+| **TJX** | Retail Associate | Shrewsbury, New Jersey | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ175511?s=gh-retail-jobs-2027) |
+| **WSP** | Junior Signal Engineer | New York, NY, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-wsp-100785?s=gh-retail-jobs-2027) |
+| **WSP** | Traffic Management Center Operator | Aurora, CO, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-wsp-100808?s=gh-retail-jobs-2027) |
+| **WSP** | Civil Engineering Intern- Summer 2027 | Saint Louis, MO, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-wsp-100810?s=gh-retail-jobs-2027) |
+| **Kroger** | MFG LAB TECH | Indianapolis, IN, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-215112?s=gh-retail-jobs-2027) |
+| **Kroger** | LOGISTICS/MAINTENANCE PLANNER | Memphis, TN, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-238482?s=gh-retail-jobs-2027) |
+| **Kroger** | STR MGMT/e-COMMERCE SUPERVISOR 546 | Johnstown, OH, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-238999?s=gh-retail-jobs-2027) |
 | **TJX** | Seasonal Retail Associate: Afternoons, Evenings, Weekends | Burlington, North Carolina | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ173995?s=gh-retail-jobs-2027) |
-| **TJX** | Part Time Merchandise Associate | Austin, Texas | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ125617?s=gh-retail-jobs-2027) |
-| **TJX** | Seasonal | Fort Myers, Florida | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-tjx-REQ164665?s=gh-retail-jobs-2027) |
 | **Starbucks** | logistics coordinator, 3rd shift | 3000 Espresso Way, York,... | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/starbucks-260098006?s=gh-retail-jobs-2027) |
 | **Verizon** | Executive Assistant | Basking Ridge New Jersey | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-verizon-verizon-careers-R-1104690?s=gh-retail-jobs-2027) |
 | **Verizon** | Installation and Maintenance Technician | Bangor, Pennsylvania | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-verizon-verizon-careers-R-1104602?s=gh-retail-jobs-2027) |
@@ -398,7 +398,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 19522 current opportunities from 28 companies**
+**🎯 19909 current opportunities from 28 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
