@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-28605-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-28588-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4165-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-28-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -94,10 +94,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Merchandising Service Associate - Day | Martinsburg, WV 0627 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Martinsburg-WV-0627/Full-Time---Merchandising-Service-Associate---Day_JR-02733344?utm_source=zapply) |
-| **CVS Health** | Store Associate | MD - Ocean City | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MD---Ocean-City/Store-Associate_R1133333?utm_source=zapply) |
-| **CVS Health** | Store Associate | MD - Arnold | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MD---Arnold/Store-Associate_R1133734?utm_source=zapply) |
-| **CVS Health** | Store Associate | VA - Fredericksburg | 38m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Fredericksburg/Store-Associate_R1132201?utm_source=zapply) |
+| **Lowe's** | Full Time - Merchandising Service Associate - Day | Martinsburg, WV 0627 | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Martinsburg-WV-0627/Full-Time---Merchandising-Service-Associate---Day_JR-02733344?utm_source=zapply) |
+| **CVS Health** | Store Associate | MD - Ocean City | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MD---Ocean-City/Store-Associate_R1133333?utm_source=zapply) |
+| **CVS Health** | Store Associate | MD - Arnold | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MD---Arnold/Store-Associate_R1133734?utm_source=zapply) |
+| **CVS Health** | Store Associate | VA - Fredericksburg | 44m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Fredericksburg/Store-Associate_R1132201?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Associate - Plumbing - Day | Glen Carbon, IL 1795 | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Glen-Carbon-IL-1795/Full-Time---Sales-Associate---Plumbing---Day_JR-02732964?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Associate - Electrical & Lighting - Day | Orem, UT 0178 | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Orem-UT-0178/Full-Time---Sales-Associate---Electrical---Lighting---Day_JR-02732954?utm_source=zapply) |
 | **Kroger** | Cashier | Peoria, AZ, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/264086?utm_source=zapply) |
@@ -109,7 +109,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Albertsons** | Customer Service Clerk | Santa Monica, CA, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/804911?utm_source=zapply) |
 | **Albertsons** | Customer Service Clerk | Goleta, CA, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/804912?utm_source=zapply) |
 | **Albertsons** | Front End Entry Level | Goleta, CA, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/804913?utm_source=zapply) |
-| **Highmark Health** | Customer Service Representative - February Training Class | PA, Working at Home - Pennsylvania | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Customer-Service-Representative---February-Training-Class_J293067?utm_source=zapply) |
+| **Highmark Health** | Customer Service Representative - February Training Class | PA, Working at Home - Pennsylvania | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Customer-Service-Representative---February-Training-Class_J293067?utm_source=zapply) |
 | **LabCorp** | BILINGUAL (English/Spanish) Cust Svc Support Rep--11am-8pm EST Remote (Patient Customer Service) | Burlington, NC | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/BILINGUAL--English-Spanish--Cust-Svc-Support-Rep--11am-8pm-EST-Remote--Patient-Customer-Service-_2640755?utm_source=zapply) |
 | **LabCorp** | Customer Service Support Representative - Onsite | Birmingham AL | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Birmingham-AL/Customer-Service-Support-Representative_2628652?utm_source=zapply) |
 | **Cardinal Health** | Customer Service Representative (Rx) | PR-Guaynabo-Bldg 03 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/PR-Guaynabo-Bldg-03/Customer-Service-Representative--Rx-_20190989?utm_source=zapply) |
@@ -149,9 +149,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Overnight Inbound (Stocking) (T2406) | Woodbury, MN | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/449-Commerce-Dr-WoodburyMN-55125-4872/Overnight-Inbound--Stocking---T2406-_R0000484037?utm_source=zapply) |
-| **Target** | 6am Inbound (Stocking) (T1353) | Chesterfield, MO | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/40-THF-Blvd-ChesterfieldMO-63005-1150/XMLNAME-6am-Inbound--Stocking---T1353-_R0000484035?utm_source=zapply) |
-| **Target** | 4am Inbound (Stocking) (T2095) | Owasso, OK | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/9010-N-121st-East-Ave-OwassoOK-74055-5358/XMLNAME-4am-Inbound--Stocking---T2095-_R0000484033?utm_source=zapply) |
+| **Target** | Overnight Inbound (Stocking) (T2406) | Woodbury, MN | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/449-Commerce-Dr-WoodburyMN-55125-4872/Overnight-Inbound--Stocking---T2406-_R0000484037?utm_source=zapply) |
+| **Target** | 6am Inbound (Stocking) (T1353) | Chesterfield, MO | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/40-THF-Blvd-ChesterfieldMO-63005-1150/XMLNAME-6am-Inbound--Stocking---T1353-_R0000484035?utm_source=zapply) |
+| **Target** | 4am Inbound (Stocking) (T2095) | Owasso, OK | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/9010-N-121st-East-Ave-OwassoOK-74055-5358/XMLNAME-4am-Inbound--Stocking---T2095-_R0000484033?utm_source=zapply) |
 | **Thermo Fisher Scientific** | Warehouse worker II - 1st Shift - Cherry Picker | Dallas, Texas, USA | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Dallas-Texas-USA/Warehouse-worker-II_R-01374687?utm_source=zapply) |
 | **Thermo Fisher Scientific** | Warehouse Associate II - Cherry Picker | Denver, Colorado, USA | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Denver-Colorado-USA/Warehouse-Associate-II_R-01374388?utm_source=zapply) |
 | **Cardinal Health** | Warehouse Associate (Days) | Syracuse, NY | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/NY-Syracuse-PHRM-DIST/Warehouse-Associate--Days-_20192948?utm_source=zapply) |
@@ -239,18 +239,18 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **LabCorp** | IOP Phlebotomist | USA - AL  - Huntsville | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/USA---AL----Huntsville---4650-Whitesburg-Drive-SW/IOP-Phlebotomist_2640667?utm_source=zapply) |
-| **LabCorp** | IOP Phlebotomist | Stevenson AL | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Stevenson-AL/IOP-Phlebotomist_2641134?utm_source=zapply) |
-| **LabCorp** | IOPPhlebotomist | New Orleans, LA | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/New-Orleans-LA/IOPPhlebotomist_2642967?utm_source=zapply) |
-| **CVS Health** | Pharmacy Technician | MD - Arnold | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MD---Arnold/Pharmacy-Technician_R1133778?utm_source=zapply) |
-| **CVS Health** | Pharmacy Technician | MD - Arnold | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MD---Arnold/Pharmacy-Technician_R1133744?utm_source=zapply) |
-| **CVS Health** | Pharmacy Technician | MD - Baltimore | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MD---Baltimore/Pharmacy-Technician_R1133916-1?utm_source=zapply) |
-| **Target** | Target Security Specialist | Hermitage, PA | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3375-E-State-St-HermitagePA-16148/Target-Security-Specialist_R0000483948?utm_source=zapply) |
-| **Target** | Target Security Specialist | Austell, GA | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4125-Austell-Rd-AustellGA-30106-1836/Target-Security-Specialist_R0000483570?utm_source=zapply) |
+| **LabCorp** | IOP Phlebotomist | USA - AL  - Huntsville | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/USA---AL----Huntsville---4650-Whitesburg-Drive-SW/IOP-Phlebotomist_2640667?utm_source=zapply) |
+| **LabCorp** | IOP Phlebotomist | Stevenson AL | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Stevenson-AL/IOP-Phlebotomist_2641134?utm_source=zapply) |
+| **LabCorp** | IOPPhlebotomist | New Orleans, LA | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/New-Orleans-LA/IOPPhlebotomist_2642967?utm_source=zapply) |
+| **CVS Health** | Pharmacy Technician | MD - Arnold | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MD---Arnold/Pharmacy-Technician_R1133778?utm_source=zapply) |
+| **CVS Health** | Pharmacy Technician | MD - Arnold | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MD---Arnold/Pharmacy-Technician_R1133744?utm_source=zapply) |
+| **CVS Health** | Pharmacy Technician | MD - Baltimore | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MD---Baltimore/Pharmacy-Technician_R1133916-1?utm_source=zapply) |
+| **Target** | Target Security Specialist | Hermitage, PA | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3375-E-State-St-HermitagePA-16148/Target-Security-Specialist_R0000483948?utm_source=zapply) |
+| **Target** | Target Security Specialist | Austell, GA | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4125-Austell-Rd-AustellGA-30106-1836/Target-Security-Specialist_R0000483570?utm_source=zapply) |
 | **Highmark Health** | MRI Tech Cardiac / SEIU - E / Days   AGH | Pittsburgh PA, 15212 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/MRI-Technologist---SEIU---E---AGH_J285037-1?utm_source=zapply) |
 | **Highmark Health** | Manager Nursing, Operating Room - Allegheny General Hospital | Pittsburgh PA, 15212 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Manager-Nursing--Operating-Room---Allegheny-General-Hospital_J293343?utm_source=zapply) |
 | **Highmark Health** | Patient Care Technician - 10AC Orthopedics - AGH - Full Time Nights | Pittsburgh PA, 15212 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Patient-Care-Technician---10AC-Orthopedics---AGH---Full-Time-Nights_J293167?utm_source=zapply) |
-| **Thermo Fisher Scientific** | Chemical Management Specialist II | Indianapolis, Indiana, USA | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Indianapolis-Indiana-USA/Chemical-Management-Specialist-II_R-01376467?utm_source=zapply) |
+| **Thermo Fisher Scientific** | Chemical Management Specialist II | Indianapolis, Indiana, USA | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Indianapolis-Indiana-USA/Chemical-Management-Specialist-II_R-01376467?utm_source=zapply) |
 | **JLL** | Concierge (Part-time) | Perth, WA | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Perth-WA/Concierge--Part-time-_REQ554538?utm_source=zapply) |
 | **JLL** | Business Operations Coordinator | Perth, WA | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Perth-WA/Business-Operations-Coordinator_REQ554523?utm_source=zapply) |
 | **Abbott** | Clinical Associate | United States Maine Portland | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Maine---Portland/Clinical-Associate_31168272-1?utm_source=zapply) |
@@ -409,7 +409,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 28605 current opportunities from 28 companies**
+**🎯 28588 current opportunities from 28 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
