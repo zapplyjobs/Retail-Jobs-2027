@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-28428-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-28427-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4175-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-28-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -156,8 +156,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Target** | 4am Inbound (Stocking) (T1194) | Rochester, NY | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/600-Greece-Ridge-Center-Dr-RochesterNY-14626-2825/XMLNAME-4am-Inbound--Stocking---T1194-_R0000484027?utm_source=zapply) |
 | **Target** | 4am Inbound (Stocking) (T2528) | Rochester, NY | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3181-Chili-Ave-Rochester-NY-14624-5409/XMLNAME-4am-Inbound--Stocking---T2528-_R0000484028?utm_source=zapply) |
 | **Sysco** | Warehouse Night Selector | Freshpoint Central California | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Central-California/Warehouse-Night-Selector_R273132?utm_source=zapply) |
-| **Sysco** | Warehouse Order Selector, Nights | FP- Coastal SBProduce | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/FP--Coastal-SBProduce/Warehouse-Order-Selector--Nights_R278672?utm_source=zapply) |
-| **Sysco** | Inbound Receiver | Sysco Central Texas-CTX | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Central-Texas-CTX/Inbound-Receiver_R279927?utm_source=zapply) |
+| **Sysco** | Warehouse Order Selector, Nights | FP- Coastal SBProduce | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/FP--Coastal-SBProduce/Warehouse-Order-Selector--Nights_R278672?utm_source=zapply) |
+| **Sysco** | Inbound Receiver | Sysco Central Texas-CTX | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Central-Texas-CTX/Inbound-Receiver_R279927?utm_source=zapply) |
 | **Thermo Fisher Scientific** | Lab Warehouse Order Picker | Cincinnati, Ohio, USA | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Cincinnati-Ohio-USA/Lab-Warehouse-Order-Picker_R-01348437?utm_source=zapply) |
 | **Thermo Fisher Scientific** | Warehouse Associate II - Cherry Picker | Denver, Colorado, USA | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Denver-Colorado-USA/Warehouse-Associate-II_R-01374388?utm_source=zapply) |
 | **Albertsons** | Overnight Stocker | Frisco, TX, United States | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/805248?utm_source=zapply) |
@@ -218,6 +218,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Merck & Co.** | Director, Biologics Development and Commercialization Team Lead (CMC Team Lead) | Pennsylvania West Point | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---West-Point/Director--Biologics-Development-and-Commercialization-Team-Lead--CMC-Team-Lead-_R421291-1?utm_source=zapply) |
 | **CVS Health** | Outreach Executive Team Lead | AZ - Sun City | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Sun-City/Outreach-Executive-Team-Lead_R1127431?utm_source=zapply) |
 | **Sherwin-Williams** | Assistant Manager Trainee - Store 705779 | Westbrook, ME, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631392?utm_source=zapply) |
+| **Hilton** | Team Lead US OTC Hotel | Memphis, TN, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/233890?utm_source=zapply) |
 | **Sherwin-Williams** | Assistant Manager Trainee | Airway Heights, WA, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2628225?utm_source=zapply) |
 | **Trane Technologies** | Materials Team Lead - P5, 1st Shift | Kentwood, Michigan | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Kentwood-Michigan/Materials-Team-Lead---P5--1st-Shift_JR-21498?utm_source=zapply) |
 | **TJX** | assistant manager | Portsmouth, New Hampshire | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ180713/assistant-manager?utm_source=zapply) |
@@ -281,10 +282,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Highmark Health** | RN - Tele/Med Surg (Nights), Canonsburg | Canonsburg PA, 15317 | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Canonsburg-PA-15317-100-Medical-Blvd/RN---Tele-Med-Surg--Nights---Canonsburg_J275024-1?utm_source=zapply) |
 | **Highmark Health** | RN - Telemetry/Med Surg (NEW GRAD) Canonsburg | Canonsburg PA, 15317 | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Canonsburg-PA-15317-100-Medical-Blvd/RN---Telemetry-Med-Surg--NEW-GRAD--Canonsburg_J291100?utm_source=zapply) |
 | **Highmark Health** | RN - ICU (New Grad) Canonsburg | Canonsburg PA, 15317 | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Canonsburg-PA-15317-100-Medical-Blvd/RN---ICU--New-Grad--Canonsburg_J291093-1?utm_source=zapply) |
-| **Hilton** | Security Officer - Conrad Fort Lauderdale Beach | Fort Lauderdale, FL, United States | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235856?utm_source=zapply) |
 | **TJX** | Seasonal Backroom Team Thurs-Sun 6am-1pm | New Albany, Indiana | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ164442/Seasonal-Backroom-Team-Thurs-Sun-6am-1pm?utm_source=zapply) |
 | **TJX** | Seasonal Merchandise Associate | Ottumwa, Iowa | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182353/Seasonal-Merchandise-Associate?utm_source=zapply) |
 | **TJX** | Temp Retail Merchandise Associate | Alamogordo, New Mexico | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182145/Temp-Retail-Merchandise-Associate?utm_source=zapply) |
+| **Hilton** | Security Officer - Conrad Fort Lauderdale Beach | Fort Lauderdale, FL, United States | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235856?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Full Time | Tallmadge, OH, United States | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/190359?utm_source=zapply) |
 | **AutoZone** | Commercial Specialist | Duluth, GA, United States | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/190360?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Full Time | Marietta, GA, United States | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/190364?utm_source=zapply) |
@@ -301,9 +302,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **AbbVie** | LBA Automation Scientist II | Worcester, MA | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AbbVie/3743990017546676?utm_source=zapply) |
 | **AbbVie** | Specialist, Distribution Quality Assurance | North Chicago, IL | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AbbVie/3743990017543866?utm_source=zapply) |
 | **Starbucks** | district manager, Cleveland East, OH | Cleveland, Ohio, United States | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082389740?utm_source=zapply) |
-| **Trane Technologies** | Controls Technician | Maitland, Florida | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Maitland-Florida/Controls-Technician_JR-17145-1?utm_source=zapply) |
-| **Trane Technologies** | Quality Engineer | Jacksonville FL 12970 Normandy Blvd | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Jacksonville-FL-12970-Normandy-Blvd/Quality-Engineer_JR-21847?utm_source=zapply) |
-| **Trane Technologies** | EHS Manager | Jacksonville TX 282 Talley... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Jacksonville-TX-282-Talley-Nicholas-Dr/EHS-Manager_JR-21634-1?utm_source=zapply) |
+| **Trane Technologies** | Assembler I - 2nd Shift - Durango | Pueblo, Colorado | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Pueblo-Colorado/Assembler-I---2nd-Shift---Durango_JR-21439?utm_source=zapply) |
+| **Trane Technologies** | Assembler I - FESP - 1st Shift | Pueblo, Colorado | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Pueblo-Colorado/Assembler-I---FESP---1st-Shift_JR-21883?utm_source=zapply) |
+| **Trane Technologies** | Executive Assistant | Noblesville, Indiana | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Noblesville-Indiana/Executive-Assistant_JR-21396-1?utm_source=zapply) |
 | **Verizon** | Building Services Technician | Irving, Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/Building-Services-Technician_R-1103509-1?utm_source=zapply) |
 | **Verizon** | Head Materiel Attendant | Newburgh, New York | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Newburgh-New-York/HEAD-MATERIEL-ATTENDANT---11_R-1101717?utm_source=zapply) |
 | **Verizon** | Head Material Attendant | South Cairo, New York | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/South-Cairo-New-York/Head-Material-Attendant_R-1101715?utm_source=zapply) |
@@ -409,7 +410,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 28428 current opportunities from 28 companies**
+**🎯 28427 current opportunities from 28 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
