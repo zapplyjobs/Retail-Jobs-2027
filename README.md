@@ -97,7 +97,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Store Associate | MO - North Kansas City | 4m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MO---North-Kansas-City/Store-Associate_R1136642-1?utm_source=zapply) |
+| **CVS Health** | Store Associate | MO - North Kansas City | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MO---North-Kansas-City/Store-Associate_R1136642-1?utm_source=zapply) |
 | **Kroger** | Cashier | Kenosha, WI, United States | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/264486?utm_source=zapply) |
 | **Kroger** | Courtesy Clerk/Grocery Bagger | Erie, CO, United States | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/264492?utm_source=zapply) |
 | **Kroger** | Courtesy Clerk/Grocery Bagger | Bluffton, SC, United States | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/264505?utm_source=zapply) |
@@ -161,9 +161,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
-| **Target** | Full Time Hourly Warehouse Operations (T0556) | Tifton, GA | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
-| **Target** | Full Time Hourly Warehouse Operations (T3808) | Midway, GA | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1247-Sunbury-Rd-MidwayGA-31320-5409/Full-Time-Hourly-Warehouse-Operations--T3808-_R0000482692?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations (T0556) | Tifton, GA | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations (T3808) | Midway, GA | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1247-Sunbury-Rd-MidwayGA-31320-5409/Full-Time-Hourly-Warehouse-Operations--T3808-_R0000482692?utm_source=zapply) |
 | **Macy's** | Warehouse Associate, Bailey Road - Full Time | North Jackson, OH, United States | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832372?utm_source=zapply) |
 | **Macy's** | Retail Fulfillment Associate, Willowbrook Mall - TX - Full Time | Houston, TX, United States | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832430?utm_source=zapply) |
 | **Macy's** | Warehouse Associate, Chicago - Full Time | Minooka, IL, United States | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832373?utm_source=zapply) |
@@ -261,9 +261,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Finance and Internal Audit Virtual Externship Program | CT Hartford | 4m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Finance-and-Internal-Audit-Virtual-Externship-Program_R1127182-1?utm_source=zapply) |
-| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556389?utm_source=zapply) |
-| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556390?utm_source=zapply) |
+| **CVS Health** | Finance and Internal Audit Virtual Externship Program | CT Hartford | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Finance-and-Internal-Audit-Virtual-Externship-Program_R1127182-1?utm_source=zapply) |
+| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556389?utm_source=zapply) |
+| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556390?utm_source=zapply) |
 | **Kroger** | Bakery/Deli Clerk | West Chester, OH, United States | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/220364?utm_source=zapply) |
 | **Kroger** | DRUG-GEN MDSE/CLERK | Portland, OR, United States | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/233273?utm_source=zapply) |
 | **Kroger** | BAKERY/JOURNEYMAN UN | Glendale, CO, United States | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/255035?utm_source=zapply) |
