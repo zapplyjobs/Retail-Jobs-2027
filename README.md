@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-31589-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4264-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-31594-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4262-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-34-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -97,7 +97,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Store Associate | MO - North Kansas City | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MO---North-Kansas-City/Store-Associate_R1136642-1?utm_source=zapply) |
+| **CVS Health** | Store Associate | MO - North Kansas City | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MO---North-Kansas-City/Store-Associate_R1136642-1?utm_source=zapply) |
 | **Kroger** | Cashier | Cincinnati, OH, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/240599?utm_source=zapply) |
 | **Kroger** | Cashier | Tucker, GA, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/244472?utm_source=zapply) |
 | **Kroger** | Courtesy Clerk/Grocery Bagger | Denver, CO, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/254619?utm_source=zapply) |
@@ -161,9 +161,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Part Time - Receiver/Stocker - Flexible | Monroe, LA 0450 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Monroe-LA-0450/Part-Time---Receiver-Stocker---Flexible_JR-02734332?utm_source=zapply) |
-| **Lowe's** | Part Time - Receiver/Stocker - Flexible | Monroe, LA 0450 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Monroe-LA-0450/Part-Time---Receiver-Stocker---Flexible_JR-02734331?utm_source=zapply) |
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | San Antonio, TX (N San Antonio)... | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/San-Antonio-TX-N-San-Antonio-1579/Part-Time---Fulfillment-Associate---Flexible_JR-02734320?utm_source=zapply) |
+| **Lowe's** | Part Time - Receiver/Stocker - Flexible | Monroe, LA 0450 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Monroe-LA-0450/Part-Time---Receiver-Stocker---Flexible_JR-02734332?utm_source=zapply) |
+| **Lowe's** | Part Time - Receiver/Stocker - Flexible | Monroe, LA 0450 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Monroe-LA-0450/Part-Time---Receiver-Stocker---Flexible_JR-02734331?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | San Antonio, TX (N San Antonio)... | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/San-Antonio-TX-N-San-Antonio-1579/Part-Time---Fulfillment-Associate---Flexible_JR-02734320?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations (T0556) | Tifton, GA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations (T3808) | Midway, GA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1247-Sunbury-Rd-MidwayGA-31320-5409/Full-Time-Hourly-Warehouse-Operations--T3808-_R0000482692?utm_source=zapply) |
@@ -261,25 +261,25 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fresenius Medical Care** | Outpatient Registered Nurse - RN | Houston, TX | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Houston-TX/Outpatient-Registered-Nurse---RN_R0281484?utm_source=zapply) |
-| **Fresenius Medical Care** | Patient Care Technician - PCT CCHT - Dialysis | Houston, TX | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Houston-TX/Patient-Care-Technician---PCT-CCHT---Dialysis_R0281489?utm_source=zapply) |
-| **Fresenius Medical Care** | Clinical Educator | Auburn, ME | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Auburn-ME/Clinical-Education-Manager_R0256070?utm_source=zapply) |
-| **Lowe's** | Full Time - Loader/Cart Associate - Opening | Chamblee, GA 1119 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Chamblee-GA-1119/Full-Time---Loader-Cart-Associate---Opening_JR-02734314?utm_source=zapply) |
-| **CVS Health** | Finance and Internal Audit Virtual Externship Program | CT Hartford | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Finance-and-Internal-Audit-Virtual-Externship-Program_R1127182-1?utm_source=zapply) |
-| **Cox** | Vehicle Operations Check in Specialist I (Manheim) | Matteson IL | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Matteson-IL/Vehicle-Operations-Check-in-Specialist-I--Manheim-_R202682429?utm_source=zapply) |
-| **Cox** | Part Time Fueler (Manheim) | Bordentown NJ | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Bordentown-NJ/Part-Time-Fueler--Manheim-_R202684587?utm_source=zapply) |
-| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556389?utm_source=zapply) |
-| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556390?utm_source=zapply) |
+| **Lowe's** | Full Time - Loader/Cart Associate - Opening | Chamblee, GA 1119 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Chamblee-GA-1119/Full-Time---Loader-Cart-Associate---Opening_JR-02734314?utm_source=zapply) |
+| **CVS Health** | Finance and Internal Audit Virtual Externship Program | CT Hartford | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Finance-and-Internal-Audit-Virtual-Externship-Program_R1127182-1?utm_source=zapply) |
+| **Fresenius Medical Care** | Outpatient Registered Nurse - RN | Houston, TX | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Houston-TX/Outpatient-Registered-Nurse---RN_R0281484?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT CCHT - Dialysis | Houston, TX | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Houston-TX/Patient-Care-Technician---PCT-CCHT---Dialysis_R0281489?utm_source=zapply) |
+| **Fresenius Medical Care** | Clinical Educator | Auburn, ME | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Auburn-ME/Clinical-Education-Manager_R0256070?utm_source=zapply) |
+| **Cox** | Vehicle Operations Check in Specialist I (Manheim) | Matteson IL | 49m | [<img src="images/apply.png" width="100" alt="Apply">](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Matteson-IL/Vehicle-Operations-Check-in-Specialist-I--Manheim-_R202682429?utm_source=zapply) |
+| **Cox** | Part Time Fueler (Manheim) | Bordentown NJ | 49m | [<img src="images/apply.png" width="100" alt="Apply">](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Bordentown-NJ/Part-Time-Fueler--Manheim-_R202684587?utm_source=zapply) |
+| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 49m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556389?utm_source=zapply) |
+| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 49m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556390?utm_source=zapply) |
 | **Target** | Visual Merchandiser - Katy, TX | Katy, TX | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/23710-Westheimer-Pkwy-KatyTX-77494-3605/Visual-Merchandiser---Katy--TX_R0000479189?utm_source=zapply) |
 | **Kroger** | Bakery/Deli Clerk | West Chester, OH, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/220364?utm_source=zapply) |
 | **Kroger** | DRUG-GEN MDSE/CLERK | Portland, OR, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/233273?utm_source=zapply) |
 | **Kroger** | Grocery Clerk | Tucker, GA, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/244478?utm_source=zapply) |
-| **AutoZone** | Commercial Driver – Part Time | Chicago, IL, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/190486?utm_source=zapply) |
-| **AutoZone** | Commercial Specialist | Chicago, IL, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/190489?utm_source=zapply) |
-| **AutoZone** | Commercial Driver – Part Time | Chicago, IL, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/190492?utm_source=zapply) |
 | **Albertsons** | Deli Clerk | Bristol, VT, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/753717?utm_source=zapply) |
 | **Albertsons** | Deli Clerk | Martinez, CA, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/786424?utm_source=zapply) |
 | **Albertsons** | Meat Manager Assistant | Laurel, MT, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/788864?utm_source=zapply) |
+| **AutoZone** | Commercial Driver – Part Time | Chicago, IL, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/190486?utm_source=zapply) |
+| **AutoZone** | Commercial Specialist | Chicago, IL, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/190489?utm_source=zapply) |
+| **AutoZone** | Commercial Driver – Part Time | Chicago, IL, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/190492?utm_source=zapply) |
 | **Macy's** | At Your Service Center Associate, Mall of New Hampshire - Full Time | Manchester, NH, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832385?utm_source=zapply) |
 | **Macy's** | Beauty Advisor - Lancome, Del Amo Fashion Center - Full Time | Torrance, CA, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832358?utm_source=zapply) |
 | **Macy's** | Seasonal Retail At Your Service Associate, North County Fair | Escondido, CA, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832364?utm_source=zapply) |
@@ -316,6 +316,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sherwin-Williams** | Delivery Driver Associate | Lincoln City, OR, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631766?utm_source=zapply) |
 | **UPS** | Journeyman Mechanic | BLAUVELT, New York | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26044369EXTERNALENGLOBAL/Journeyman-Mechanic?utm_source=zapply) |
 | **Starbucks** | category manager, U.S. Roasteries | 350 Fifth Avenue, Suite 4400,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481080717660?utm_source=zapply) |
+| **Thermo Fisher Scientific** | Distribution Technician I – Weekend | Logan, Utah, USA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Logan-Utah-USA/Distribution-Technician-I---Weekend_R-01379655?utm_source=zapply) |
 | **AbbVie** | Strategic Nonclinical Writer | North Chicago, IL | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AbbVie/3743990017547166?utm_source=zapply) |
 | **Sysco** | Non-CDL Local Delivery Truck Driver | Newport Southern California | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Newport-Southern-California/Non-CDL-Local-Delivery-Truck-Driver_R279418?utm_source=zapply) |
 | **Verizon** | Building Services Technician | Irving, Texas | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/Building-Services-Technician_R-1103509-1?utm_source=zapply) |
@@ -334,7 +335,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Abbott** | Manager, Commercial Analytics and Insights | United States > Madison : 5505... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--5505-Endeavor-Ln/Manager--Commercial-Analytics-and-Insights_31169388-1?utm_source=zapply) |
 | **Merck & Co.** | Specialist, "Lyophilization Cycle Optimization" | USA - Kansas - De Soto | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Kansas---De-Soto/Engineering-Specialist_R432105-1?utm_source=zapply) |
 | **Merck & Co.** | Specialist, Engineering | USA - North Carolina - Wilson | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---North-Carolina---Wilson/Specialist--Engineering_R431912-1?utm_source=zapply) |
-| **Thermo Fisher Scientific** | Formulation Technician II | St. Louis, Missouri, USA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/St-Louis-Missouri-USA/Formulation-Technician-II_R-01378410?utm_source=zapply) |
 | **Wells Fargo** | Branch Operations Coordinator 185TH SUNSET HIGHWAY | BEAVERTON, OR | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/wellsfargojobs/job/BEAVERTON-OR/Branch-Operations-Coordinator-185TH-SUNSET-HIGHWAY_R-588972-1?utm_source=zapply) |
 | **Wells Fargo** | Client Associate | THE WOODLANDS, TX | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/wellsfargojobs/job/THE-WOODLANDS-TX/Client-Associate_R-592620?utm_source=zapply) |
 | **AbbVie** | Specialist, Distribution Quality Assurance | North Chicago, IL | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AbbVie/3743990017543866?utm_source=zapply) |
@@ -447,7 +447,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 31589 current opportunities from 34 companies**
+**🎯 31594 current opportunities from 34 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
