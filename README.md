@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-28281-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4162-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-28285-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4163-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-28-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -100,10 +100,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **TJX** | Daytime cashier | Gretna, Nebraska | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ180373/Daytime-cashier?utm_source=zapply) |
 | **TJX** | Front End/Salesfloor Associate | San Jose, California | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182073/Front-End-Salesfloor-Associate?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Associate - Building Materials - Day | Baton Rouge, LA (S Baton Rouge)... | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Baton-Rouge-LA-S-Baton-Rouge-0186/Full-Time---Sales-Associate---Building-Materials---Day_JR-02734175-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Outside Lawn & Garden - Closing | Silverdale, WA 2746 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Silverdale-WA-2746/Full-Time---Sales-Associate---Outside-Lawn---Garden---Closing_JR-02734269?utm_source=zapply) |
-| **Lowe's** | Full Time - Merchandising Service Associate - Day | Hendersonville, NC 0031 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hendersonville-NC-0031/Full-Time---Merchandising-Service-Associate---Day_JR-02734261-1?utm_source=zapply) |
 | **CVS Health** | Store Associate | VA - McLean | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---McLean/Store-Associate_R1136540?utm_source=zapply) |
 | **CVS Health** | Store Associate | 08582 - Kansas CVS Pharmacy, L.L.C. | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/08582---Kansas-CVS-Pharmacy-LLC/Store-Associate_R1136445-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Outside Lawn & Garden - Closing | Silverdale, WA 2746 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Silverdale-WA-2746/Full-Time---Sales-Associate---Outside-Lawn---Garden---Closing_JR-02734269?utm_source=zapply) |
+| **Lowe's** | Full Time - Merchandising Service Associate - Day | Hendersonville, NC 0031 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hendersonville-NC-0031/Full-Time---Merchandising-Service-Associate---Day_JR-02734261-1?utm_source=zapply) |
 | **LabCorp** | Customer Service Support Representative - Onsite | Birmingham AL | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Birmingham-AL/Customer-Service-Support-Representative---Onsite_2642007?utm_source=zapply) |
 | **LabCorp** | Customer Service Support Representative - Onsite | Birmingham AL | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Birmingham-AL/Customer-Service-Support-Representative---Onsite_2640836?utm_source=zapply) |
 | **CVS Health** | Store Associate | CA - Vacaville | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Vacaville/Store-Associate_R1135103?utm_source=zapply) |
@@ -240,9 +240,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556389?utm_source=zapply) |
-| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556390?utm_source=zapply) |
-| **CVS Health** | Finance and Internal Audit Virtual Externship Program | CT Hartford | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Finance-and-Internal-Audit-Virtual-Externship-Program_R1127182-1?utm_source=zapply) |
+| **CVS Health** | Finance and Internal Audit Virtual Externship Program | CT Hartford | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Finance-and-Internal-Audit-Virtual-Externship-Program_R1127182-1?utm_source=zapply) |
+| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556389?utm_source=zapply) |
+| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556390?utm_source=zapply) |
 | **Trane Technologies** | Material Hander - Receiving - 1st Shift | Pueblo, Colorado | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Pueblo-Colorado/Material-Hander---Receiving---1st-Shift_JR-16889?utm_source=zapply) |
 | **Trane Technologies** | Assembler I (Brazer) - Aspen - 2nd Shift | Pueblo, Colorado | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Pueblo-Colorado/Assembler-I--Brazer--2nd-Shift_JR-18116-1?utm_source=zapply) |
 | **Trane Technologies** | Assembler I (Brazer) - Aspen - 1st Shift | Pueblo, Colorado | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Pueblo-Colorado/Assembler-I--Brazer--1st-Shift_JR-14813?utm_source=zapply) |
@@ -258,16 +258,16 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Albertsons** | Deli Clerk | Martinez, CA, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/786424?utm_source=zapply) |
 | **Albertsons** | Meat Manager Assistant | Laurel, MT, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/788864?utm_source=zapply) |
 | **Albertsons** | Meat - Seafood Clerk | Valdez, AK, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/805387?utm_source=zapply) |
-| **JLL** | Facilities Cleaning Technician | Portsmouth, NH | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Technician_REQ556391?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Specialist - Appliances - Day | Westminster, CO 1989 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Westminster-CO-1989/Full-Time---Sales-Specialist---Appliances---Day_JR-02730862-1?utm_source=zapply) |
 | **CVS Health** | Pharmacy Technician | CA - Sylmar | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Sylmar/Pharmacy-Technician_R1136113-1?utm_source=zapply) |
 | **CVS Health** | Pharmacy Technician | PA - Philadelphia | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/PA---Philadelphia/Pharmacy-Technician_R1126777-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - Appliances - Day | Westminster, CO 1989 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Westminster-CO-1989/Full-Time---Sales-Specialist---Appliances---Day_JR-02730862-1?utm_source=zapply) |
+| **Cox** | Product Development Eng II  (Mechanical/Electrical) | Oklahoma City OK | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Oklahoma-City-OK/Product-Development-Eng-II---Mechanical-Electrical-_R202686294?utm_source=zapply) |
+| **JLL** | Facilities Cleaning Technician | Portsmouth, NH | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Technician_REQ556391?utm_source=zapply) |
 | **Highmark Health** | RN - Tele/Med Surg (Nights), Canonsburg | Canonsburg PA, 15317 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Canonsburg-PA-15317-100-Medical-Blvd/RN---Tele-Med-Surg--Nights---Canonsburg_J275024-1?utm_source=zapply) |
 | **Abbott** | Specialist Technical Support (West Coast) | United States California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Remote/Specialist-Technical-Support--West-Coast-_31168571-2?utm_source=zapply) |
 | **Fresenius Medical Care** | Outpatient Registered Nurse - RN | Hazleton, PA, USA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Hazleton-PA-USA/Outpatient-Registered-Nurse---RN_R0281405-1?utm_source=zapply) |
 | **Fresenius Medical Care** | Acute Inpatient Registered Nurse - RN | Norristown, PA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Norristown-PA/Acute-Inpatient-Registered-Nurse---RN_R0272790?utm_source=zapply) |
 | **Fresenius Medical Care** | Patient Care Technician - PCT | New York, NY | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/New-York-NY/Patient-Care-Technician---PCT---Training-Available-_R0238342?utm_source=zapply) |
-| **Cox** | Product Development Eng II  (Mechanical/Electrical) | Oklahoma City OK | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Oklahoma-City-OK/Product-Development-Eng-II---Mechanical-Electrical-_R202686294?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Specialist - Millwork - Day | Albuquerque, NM (NW... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Albuquerque-NM-NW-Albuquerque-1636/Full-Time---Sales-Specialist---Millwork---Day_JR-02731527-1?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Specialist - Flooring - Day | Southgate, MI 1205 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Southgate-MI-1205/Full-Time---Sales-Specialist---Flooring---Day_JR-02730161-1?utm_source=zapply) |
 | **Target** | Product Engineer - Organized Spaces | Minneapolis, MN | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Product-Engineer---Organized-Spaces_R0000475611-1?utm_source=zapply) |
@@ -410,7 +410,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 28281 current opportunities from 28 companies**
+**🎯 28285 current opportunities from 28 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
