@@ -240,9 +240,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556389?utm_source=zapply) |
-| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556390?utm_source=zapply) |
-| **CVS Health** | Finance and Internal Audit Virtual Externship Program | CT Hartford | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Finance-and-Internal-Audit-Virtual-Externship-Program_R1127182-1?utm_source=zapply) |
+| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556389?utm_source=zapply) |
+| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556390?utm_source=zapply) |
+| **CVS Health** | Finance and Internal Audit Virtual Externship Program | CT Hartford | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Finance-and-Internal-Audit-Virtual-Externship-Program_R1127182-1?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Part Time | Chicago, IL, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/190486?utm_source=zapply) |
 | **AutoZone** | Commercial Specialist | Chicago, IL, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/190489?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Part Time | Chicago, IL, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/190492?utm_source=zapply) |
