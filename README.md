@@ -97,7 +97,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Store Associate | MO - North Kansas City | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MO---North-Kansas-City/Store-Associate_R1136642-1?utm_source=zapply) |
+| **CVS Health** | Store Associate | MO - North Kansas City | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MO---North-Kansas-City/Store-Associate_R1136642-1?utm_source=zapply) |
 | **Kroger** | Cashier | Kenosha, WI, United States | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/264486?utm_source=zapply) |
 | **Kroger** | Courtesy Clerk/Grocery Bagger | Erie, CO, United States | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/264492?utm_source=zapply) |
 | **TJX** | Cashier | Harvey, Louisiana | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ181921/Cashier?utm_source=zapply) |
@@ -159,7 +159,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | 6am Inbound (Stocking) (T2322) | Mentor, OH | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/9669-Mentor-Ave-Mentor-OH-44060-4528/XMLNAME-6am-Inbound--Stocking---T2322-_R0000484036?utm_source=zapply) |
+| **Target** | 6am Inbound (Stocking) (T2322) | Mentor, OH | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/9669-Mentor-Ave-Mentor-OH-44060-4528/XMLNAME-6am-Inbound--Stocking---T2322-_R0000484036?utm_source=zapply) |
 | **Albertsons** | Night Stocker - Head | Seattle, WA, United States | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/758115?utm_source=zapply) |
 | **Albertsons** | Overnight Stocker | Narberth, PA, United States | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/805396?utm_source=zapply) |
 | **Albertsons** | Overnight Stocker | Derby, VT, United States | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/805399?utm_source=zapply) |
@@ -259,9 +259,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Finance and Internal Audit Virtual Externship Program | CT Hartford | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Finance-and-Internal-Audit-Virtual-Externship-Program_R1127182-1?utm_source=zapply) |
-| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556389?utm_source=zapply) |
-| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556390?utm_source=zapply) |
+| **CVS Health** | Finance and Internal Audit Virtual Externship Program | CT Hartford | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Finance-and-Internal-Audit-Virtual-Externship-Program_R1127182-1?utm_source=zapply) |
+| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556389?utm_source=zapply) |
+| **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556390?utm_source=zapply) |
 | **Kroger** | Bakery/Deli Clerk | West Chester, OH, United States | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/220364?utm_source=zapply) |
 | **Kroger** | DRUG-GEN MDSE/CLERK | Portland, OR, United States | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/233273?utm_source=zapply) |
 | **Kroger** | GROCERY/RECEIVING CLERK | Galloway, OH, United States | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/257825?utm_source=zapply) |
