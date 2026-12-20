@@ -97,7 +97,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Store Associate | MO - North Kansas City | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MO---North-Kansas-City/Store-Associate_R1136642-1?utm_source=zapply) |
+| **CVS Health** | Store Associate | MO - North Kansas City | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MO---North-Kansas-City/Store-Associate_R1136642-1?utm_source=zapply) |
 | **Kroger** | Cashier | Kenosha, WI, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/264486?utm_source=zapply) |
 | **Kroger** | Courtesy Clerk/Grocery Bagger | Erie, CO, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/264492?utm_source=zapply) |
 | **Macy's** | Seasonal Retail Merchandising Associate - Dresses Multi-Vendor, Natick Collection - Full Time | Natick, MA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832321?utm_source=zapply) |
@@ -160,7 +160,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | 6am Inbound (Stocking) (T2322) | Mentor, OH | 58m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/9669-Mentor-Ave-Mentor-OH-44060-4528/XMLNAME-6am-Inbound--Stocking---T2322-_R0000484036?utm_source=zapply) |
+| **Target** | 6am Inbound (Stocking) (T2322) | Mentor, OH | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/9669-Mentor-Ave-Mentor-OH-44060-4528/XMLNAME-6am-Inbound--Stocking---T2322-_R0000484036?utm_source=zapply) |
 | **Macy's** | Warehouse Associate, Bailey Road - Full Time | North Jackson, OH, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832372?utm_source=zapply) |
 | **Macy's** | Retail Fulfillment Associate, Willowbrook Mall - TX - Full Time | Houston, TX, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832430?utm_source=zapply) |
 | **Macy's** | Warehouse Associate, Chicago - Full Time | Minooka, IL, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832373?utm_source=zapply) |
@@ -260,7 +260,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Finance and Internal Audit Virtual Externship Program | CT Hartford | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Finance-and-Internal-Audit-Virtual-Externship-Program_R1127182-1?utm_source=zapply) |
+| **CVS Health** | Finance and Internal Audit Virtual Externship Program | CT Hartford | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Finance-and-Internal-Audit-Virtual-Externship-Program_R1127182-1?utm_source=zapply) |
 | **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556389?utm_source=zapply) |
 | **JLL** | Facilities Cleaning Supervisor | Portsmouth, NH | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Portsmouth-NH/Facilities-Cleaning-Supervisor_REQ556390?utm_source=zapply) |
 | **Kroger** | DRUG-GEN MDSE/CLERK | Portland, OR, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/233273?utm_source=zapply) |
