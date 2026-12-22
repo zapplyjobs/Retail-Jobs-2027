@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-21895-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-21896-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-3842-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-15-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -97,9 +97,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Sales Associate - Building Materials - Day | Marion, OH 1091 | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Marion-OH-1091/Full-Time---Sales-Associate---Building-Materials---Day_JR-02734731?utm_source=zapply) |
-| **Lowe's** | Full Time - Merchandising Service Associate - Day | South Burlington, VT (S... | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/South-Burlington-VT-S-Burlington-1913/Full-Time---Merchandising-Service-Associate---Day_JR-02734721?utm_source=zapply) |
-| **Lowe's** | Part Time - Head Cashier - Flexible | Pasadena, TX 1053 | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Pasadena-TX-1053/Part-Time---Head-Cashier---Flexible_JR-02728143-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Building Materials - Day | Marion, OH 1091 | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Marion-OH-1091/Full-Time---Sales-Associate---Building-Materials---Day_JR-02734731?utm_source=zapply) |
+| **Lowe's** | Full Time - Merchandising Service Associate - Day | South Burlington, VT (S... | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/South-Burlington-VT-S-Burlington-1913/Full-Time---Merchandising-Service-Associate---Day_JR-02734721?utm_source=zapply) |
+| **Lowe's** | Part Time - Head Cashier - Flexible | Pasadena, TX 1053 | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Pasadena-TX-1053/Part-Time---Head-Cashier---Flexible_JR-02728143-1?utm_source=zapply) |
 | **Albertsons** | Front End Entry Level | Avalon, CA, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/805875?utm_source=zapply) |
 | **Albertsons** | Front End Entry Level | San Clemente, CA, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/805879?utm_source=zapply) |
 | **Kroger** | Courtesy Clerk/Grocery Bagger | Harper Woods, MI, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/263954?utm_source=zapply) |
@@ -139,9 +139,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Fairbanks, AK 1985 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Fairbanks-AK-1985/Part-Time---Fulfillment-Associate---Flexible_JR-02735112?utm_source=zapply) |
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Fairbanks, AK 1985 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Fairbanks-AK-1985/Part-Time---Fulfillment-Associate---Flexible_JR-02735113?utm_source=zapply) |
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Anderson, SC (S Anderson) 3050 | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Anderson-SC-S-Anderson-3050/Part-Time---Fulfillment-Associate---Flexible_JR-02734739?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Fairbanks, AK 1985 | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Fairbanks-AK-1985/Part-Time---Fulfillment-Associate---Flexible_JR-02735112?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Fairbanks, AK 1985 | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Fairbanks-AK-1985/Part-Time---Fulfillment-Associate---Flexible_JR-02735113?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Anderson, SC (S Anderson) 3050 | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Anderson-SC-S-Anderson-3050/Part-Time---Fulfillment-Associate---Flexible_JR-02734739?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations Openings (T3806) | Rialto, CA | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3105-N-Mango-Ave-RialtoCA-92377-4901/Full-Time-Hourly-Warehouse-Operations-Openings--T3806-_R0000482734?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations (T0556) | Tifton, GA | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
@@ -151,7 +151,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Albertsons** | Grocery Stocker | North Bend, OR, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/805873?utm_source=zapply) |
 | **CVS Health** | Fulfillment Packaging Assistant | NJ - Fairfield | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NJ---Fairfield/Fulfillment-Packaging-Assistant_R1135032?utm_source=zapply) |
 | **CVS Health** | Stocker Full Time 2nd Shift | FL - Vero Beach | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Vero-Beach/Stocker-Full-Time-2nd-Shift_R1135518-1?utm_source=zapply) |
-| **CVS Health** | Technician, Pharmacy Warehouse L1, Dispensing | PA - Wilkes Barre | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/PA---Wilkes-Barre/Technician--Pharmacy-Warehouse-L1--Dispensing_R1131700?utm_source=zapply) |
+| **CVS Health** | Technician, Pharmacy Warehouse L1, Dispensing | PA - Wilkes Barre | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/PA---Wilkes-Barre/Technician--Pharmacy-Warehouse-L1--Dispensing_R1131700?utm_source=zapply) |
 | **Albertsons** | Overnight Stocker | Rockland, ME, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/801143?utm_source=zapply) |
 | **Albertsons** | Overnight Stocker | Star, ID, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/803423?utm_source=zapply) |
 | **Macy's** | Retail Fulfillment Associate, Biltmore Fashion Park - Part Time | Phoenix, AZ, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832497?utm_source=zapply) |
@@ -211,12 +211,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Loader/Cart Associate - Opening | West Bountiful, UT 2662 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/West-Bountiful-UT-2662/Full-Time---Loader-Cart-Associate---Opening_JR-02735136?utm_source=zapply) |
+| **Lowe's** | Full Time - Loader/Cart Associate - Opening | West Bountiful, UT 2662 | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/West-Bountiful-UT-2662/Full-Time---Loader-Cart-Associate---Opening_JR-02735136?utm_source=zapply) |
 | **Target** | Human Resources Expert | Brooklyn, NY | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2101-Church-Ave-BrooklynNY-11226-4363/Human-Resources-Expert_R0000484282?utm_source=zapply) |
 | **Target** | Human Resources Expert | West Orange, NJ | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/235-Prospect-Ave-West-OrangeNJ-07052-4228/Human-Resources-Expert_R0000484256?utm_source=zapply) |
 | **Target** | Target Security Specialist | Summerville, SC | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/450-Azalea-Square-Blvd-SummervilleSC-29483-7321/Target-Security-Specialist_R0000484213-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Specialist - ProServices - Day (Bilingual Preferred) | Concord, NC 0697 | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Concord-NC-0697/Full-Time---Sales-Specialist---ProServices---Day--Bilingual-Preferred-_JR-02733837?utm_source=zapply) |
-| **Lowe's** | Full Time - Loader/Cart Associate - Day | Hagerstown, MD 0471 | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hagerstown-MD-0471/Full-Time---Loader-Cart-Associate---Day_JR-02734729?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - ProServices - Day (Bilingual Preferred) | Concord, NC 0697 | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Concord-NC-0697/Full-Time---Sales-Specialist---ProServices---Day--Bilingual-Preferred-_JR-02733837?utm_source=zapply) |
+| **Lowe's** | Full Time - Loader/Cart Associate - Day | Hagerstown, MD 0471 | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hagerstown-MD-0471/Full-Time---Loader-Cart-Associate---Day_JR-02734729?utm_source=zapply) |
 | **Sysco** | Forklift Operator, Let Down | Sysco Nashville | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Nashville/Forklift-Operator--Let-Down_R274504?utm_source=zapply) |
 | **Sysco** | Router | Newport Northern California | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Newport-Northern-California/Router_R280043-1?utm_source=zapply) |
 | **Sysco** | Outbound Loader | Sysco Nashville | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Nashville/Outbound-Loader_R275898?utm_source=zapply) |
@@ -342,7 +342,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 21895 current opportunities from 15 companies**
+**🎯 21896 current opportunities from 15 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
