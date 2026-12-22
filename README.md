@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-21855-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-21854-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-3842-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-15-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -145,11 +145,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Target** | Full Time Hourly Warehouse Operations Openings (T3806) | Rialto, CA | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3105-N-Mango-Ave-RialtoCA-92377-4901/Full-Time-Hourly-Warehouse-Operations-Openings--T3806-_R0000482734?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations (T0556) | Tifton, GA | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
-| **Sysco** | Sysco - Warehouse Order Selector | Sysco St. Louis  -  Home | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-St-Louis-----Home-Office/Sysco---Warehouse-Order-Selector_R270720?utm_source=zapply) |
-| **Sysco** | Warehouse Order Selector | Sysco Nashville | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Nashville/Warehouse-Order-Selector_R279585?utm_source=zapply) |
-| **Sysco** | Warehouse Order Selector | Sysco Philadelphia-Home | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Philadelphia-Home-Office/Warehouse-Order-Selector_R276936-1?utm_source=zapply) |
+| **Sysco** | Sysco - Warehouse Order Selector | Sysco St. Louis  -  Home | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-St-Louis-----Home-Office/Sysco---Warehouse-Order-Selector_R270720?utm_source=zapply) |
+| **Sysco** | Warehouse Order Selector | Sysco Nashville | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Nashville/Warehouse-Order-Selector_R279585?utm_source=zapply) |
+| **Sysco** | Warehouse Order Selector | Sysco Philadelphia-Home | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Philadelphia-Home-Office/Warehouse-Order-Selector_R276936-1?utm_source=zapply) |
 | **Albertsons** | Grocery Stocker | North Bend, OR, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/805873?utm_source=zapply) |
-| **CVS Health** | Fulfillment Packaging Assistant | NJ - Fairfield | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NJ---Fairfield/Fulfillment-Packaging-Assistant_R1135032?utm_source=zapply) |
+| **CVS Health** | Fulfillment Packaging Assistant | NJ - Fairfield | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NJ---Fairfield/Fulfillment-Packaging-Assistant_R1135032?utm_source=zapply) |
 | **CVS Health** | Stocker Full Time 2nd Shift | FL - Vero Beach | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Vero-Beach/Stocker-Full-Time-2nd-Shift_R1135518-1?utm_source=zapply) |
 | **CVS Health** | Technician, Pharmacy Warehouse L1, Dispensing | PA - Wilkes Barre | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/PA---Wilkes-Barre/Technician--Pharmacy-Warehouse-L1--Dispensing_R1131700?utm_source=zapply) |
 | **Macy's** | Retail Fulfillment Associate, Biltmore Fashion Park - Part Time | Phoenix, AZ, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832497?utm_source=zapply) |
@@ -217,9 +217,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Target** | Target Security Specialist | Summerville, SC | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/450-Azalea-Square-Blvd-SummervilleSC-29483-7321/Target-Security-Specialist_R0000484213-1?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Specialist - ProServices - Day (Bilingual Preferred) | Concord, NC 0697 | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Concord-NC-0697/Full-Time---Sales-Specialist---ProServices---Day--Bilingual-Preferred-_JR-02733837?utm_source=zapply) |
 | **Lowe's** | Full Time - Loader/Cart Associate - Day | Hagerstown, MD 0471 | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hagerstown-MD-0471/Full-Time---Loader-Cart-Associate---Day_JR-02734729?utm_source=zapply) |
-| **Sysco** | Forklift Operator, Let Down | Sysco Nashville | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Nashville/Forklift-Operator--Let-Down_R274504?utm_source=zapply) |
-| **Sysco** | Router | Newport Northern California | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Newport-Northern-California/Router_R280043-1?utm_source=zapply) |
-| **Sysco** | Outbound Loader | Sysco Nashville | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Nashville/Outbound-Loader_R275898?utm_source=zapply) |
+| **Sysco** | Forklift Operator, Let Down | Sysco Nashville | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Nashville/Forklift-Operator--Let-Down_R274504?utm_source=zapply) |
+| **Sysco** | Router | Newport Northern California | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Newport-Northern-California/Router_R280043-1?utm_source=zapply) |
+| **Sysco** | Outbound Loader | Sysco Nashville | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Nashville/Outbound-Loader_R275898?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate, Store-in-Store - Retail Sales | Baltimore, Maryland | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Baltimore-Maryland/Mobile-Associate--Store-in-Store---Retail-Sales_REQ383373-1?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate, Store-in-Store - Retail Sales | White Bear Lake, Minnesota | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/White-Bear-Lake-Minnesota/Mobile-Associate--Store-in-Store---Retail-Sales_REQ386634-2?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate, Store-in-Store - Retail Sales | White Bear Lake, Minnesota | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/White-Bear-Lake-Minnesota/Mobile-Associate--Store-in-Store---Retail-Sales_REQ386636-1?utm_source=zapply) |
@@ -244,8 +244,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Albertsons** | In-Store Shopper | Tigard, OR, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/805874?utm_source=zapply) |
 | **CVS Health** | Learning Experience Designer | CT - Hartford | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Learning-Experience-Designer_R1131216-1?utm_source=zapply) |
 | **Starbucks** | release manager, Global eXperience Technology; Seattle, WA | 2401 Utah Ave S #800, Seattle,... | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082255987?utm_source=zapply) |
-| **CVS Health** | Colleague Relations Triage & Analytics | Cumberland 100 Highland Corp | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Cumberland-100-Highland-Corp/Colleague-Relations-Triage---Analytics_R1135334?utm_source=zapply) |
-| **CVS Health** | Outreach Executive | AZ - Phoenix | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Phoenix/Outreach-Executive_R1134793-1?utm_source=zapply) |
+| **CVS Health** | Colleague Relations Triage & Analytics | Cumberland 100 Highland Corp | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Cumberland-100-Highland-Corp/Colleague-Relations-Triage---Analytics_R1135334?utm_source=zapply) |
+| **CVS Health** | Outreach Executive | AZ - Phoenix | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Phoenix/Outreach-Executive_R1134793-1?utm_source=zapply) |
 | **Starbucks** | executive assistant, Latin America & Caribbean | 95 Merrick Way, Suite 650,... | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082556522?utm_source=zapply) |
 | **UPS** | PT Hub Supervisor | HARTFORD, Connecticut | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046386EXTERNALENGLOBAL/PT-Hub-Supervisor?utm_source=zapply) |
 | **UPS** | PT Hub Supervisor | WARWICK, Rhode Island | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26045663EXTERNALENGLOBAL/PT-Hub-Supervisor?utm_source=zapply) |
@@ -342,7 +342,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 21855 current opportunities from 15 companies**
+**🎯 21854 current opportunities from 15 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
