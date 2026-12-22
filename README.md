@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-21535-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-3987-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-21510-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-3981-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-15-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -97,12 +97,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Cashier - Opening | Cypress, TX 2371 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Cypress-TX-2371/Full-Time---Cashier---Opening_JR-02735101?utm_source=zapply) |
-| **Lowe's** | Part Time - Head Cashier - Flexible | Opelousas, LA 1822 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Opelousas-LA-1822/Part-Time---Head-Cashier---Flexible_JR-02732756-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Building Materials - Closing | Cypress, TX 2371 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Cypress-TX-2371/Full-Time---Sales-Associate---Building-Materials---Closing_JR-02735086?utm_source=zapply) |
-| **CVS Health** | Store Associate | TX - Midland | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Midland/Store-Associate_R1136274?utm_source=zapply) |
-| **CVS Health** | Store Associate | NY - Oceanside | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---Oceanside/Store-Associate_R1137375-1?utm_source=zapply) |
-| **CVS Health** | Store Associate | TX - Fort Worth | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Fort-Worth/Store-Associate_R1136117?utm_source=zapply) |
+| **Lowe's** | Team Member | Adairsville, GA (Northern GA)... | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Adairsville-GA-Northern-GA-RDC-1457/Team-Member_JR-02716050?utm_source=zapply) |
+| **Lowe's** | Full Time - Head Cashier - Day | Poughkeepsie, NY 0541 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Poughkeepsie-NY-0541/Full-Time---Head-Cashier---Day_JR-02734829-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Outside Lawn & Garden - Closing | Plymouth, MN 1955 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Plymouth-MN-1955/Full-Time---Sales-Associate---Outside-Lawn---Garden---Closing_JR-02734905?utm_source=zapply) |
+| **CVS Health** | Store Associate | KS - Wichita | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/KS---Wichita/Store-Associate_R1138003?utm_source=zapply) |
+| **CVS Health** | Store Associate | VA - Chester | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Chester/Store-Associate_R1137533?utm_source=zapply) |
+| **CVS Health** | Store Associate Rx | AL - Centre | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AL---Centre/Store-Associate-Rx_R1136766?utm_source=zapply) |
 | **Kroger** | Courtesy Clerk/Grocery Bagger | Castle Pines, CO, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265016?utm_source=zapply) |
 | **Kroger** | GROCERY/COURTESY CLERK | Vancouver, WA, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265024?utm_source=zapply) |
 | **Kroger** | Cashier | Castle Rock, CO, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265036?utm_source=zapply) |
@@ -139,12 +139,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Part Time - Receiver/Stocker - Flexible | Longview, WA 1887 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Longview-WA-1887/Part-Time---Receiver-Stocker---Flexible_JR-02735103?utm_source=zapply) |
-| **Lowe's** | Full Time - Receiver/Stocker - Day | Lafayette, IN 0012 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Lafayette-IN-0012/Full-Time---Receiver-Stocker---Day_JR-02735058?utm_source=zapply) |
-| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Munhall, PA (Homestead) 0780 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Munhall-PA-Homestead-0780/Full-Time---Receiver-Stocker---Overnight_JR-02735046?utm_source=zapply) |
-| **CVS Health** | Fulfillment Packing Assistant | IL - Mount Prospect | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Mount-Prospect/Fulfillment-Packing-Assistant_R1097824-1?utm_source=zapply) |
-| **CVS Health** | Fulfillment Packaging Assistant | FL - Orlando | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Orlando/Fulfillment-Packaging-Assistant_R1108789?utm_source=zapply) |
-| **Target** | Full Time Hourly Warehouse Operations Openings (T3806) | Rialto, CA | 52m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3105-N-Mango-Ave-RialtoCA-92377-4901/Full-Time-Hourly-Warehouse-Operations-Openings--T3806-_R0000482734?utm_source=zapply) |
+| **Lowe's** | Full Time - Receiver/Stocker - Day | Kingwood, TX 0750 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kingwood-TX-0750/Full-Time---Receiver-Stocker---Day_JR-02734959?utm_source=zapply) |
+| **Lowe's** | Full Time - Fulfillment Associate - Opening | N. Fort Worth, TX 3518 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/N-Fort-Worth-TX-3518/Full-Time---Fulfillment-Associate---Opening_JR-02734952?utm_source=zapply) |
+| **Lowe's** | Full Time - Receiver/Stocker - Day | Houston, TX (Katy) 0098 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Houston-TX-Katy-0098/Full-Time---Receiver-Stocker---Day_JR-02734949?utm_source=zapply) |
+| **CVS Health** | Fulfillment Packaging Assistant | FL - Orlando | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Orlando/Fulfillment-Packaging-Assistant_R1108789?utm_source=zapply) |
+| **CVS Health** | Fulfillment Packing Assistant | IL - Mount Prospect | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Mount-Prospect/Fulfillment-Packing-Assistant_R1097824-1?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Openings (T3806) | Rialto, CA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3105-N-Mango-Ave-RialtoCA-92377-4901/Full-Time-Hourly-Warehouse-Operations-Openings--T3806-_R0000482734?utm_source=zapply) |
 | **Sysco** | Sysco - Warehouse Order Selector | Sysco St. Louis  -  Home | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-St-Louis-----Home-Office/Sysco---Warehouse-Order-Selector_R270720?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector | Sysco Nashville | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Nashville/Warehouse-Order-Selector_R279585?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector | Sysco Philadelphia-Home | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Philadelphia-Home-Office/Warehouse-Order-Selector_R276936-1?utm_source=zapply) |
@@ -211,15 +211,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Asset Protection Agent | Colorado Springs, CO (E... | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Colorado-Springs-CO-E-Colorado-Springs-1099/Asset-Protection-Agent_JR-02734010?utm_source=zapply) |
-| **Lowe's** | Full Time - Loader/Cart Associate - Opening | Chamblee, GA 1119 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Chamblee-GA-1119/Full-Time---Loader-Cart-Associate---Opening_JR-02735085?utm_source=zapply) |
-| **Lowe's** | Part Time - Loader/Cart Associate - Opening | Richmond, VA (S Richmond) 0676 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Richmond-VA-S-Richmond-0676/Part-Time---Loader-Cart-Associate---Opening_JR-02735074?utm_source=zapply) |
-| **CVS Health** | Loader - Full Time | FL - Orlando | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Orlando/Loader---Full-Time_R1137720-1?utm_source=zapply) |
-| **CVS Health** | Asset Protection Coordinator | CA - Los Angeles | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Los-Angeles/Asset-Protection-Coordinator_R1133203-1?utm_source=zapply) |
-| **CVS Health** | Asset Protection Coordinator | PA - Philadelphia | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/PA---Philadelphia/Asset-Protection-Coordinator_R1133014-1?utm_source=zapply) |
-| **Target** | Visual Merchandiser | Staten Island, NY | 52m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Veterans-Rd-W-Staten-IslandNY-10309-2500/Visual-Merchandiser_R0000484273?utm_source=zapply) |
-| **Target** | Visual Merchandiser | Lincoln, NE | 52m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/8201-S-40th-St-LincolnNE-68516-3005/Visual-Merchandiser_R0000484268?utm_source=zapply) |
-| **Target** | Back Half Nights Maintenance Technician 1 | Elmhurst, IL | 52m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/615-W-Lake-St-ElmhurstIL-60126-1409/Back-Half-Nights-Maintenance-Technician-1_R0000484266?utm_source=zapply) |
+| **Lowe's** | Part Time - Loader/Cart Associate - Opening | Clarksville, TN 0498 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Clarksville-TN-0498/Part-Time---Loader-Cart-Associate---Opening_JR-02734911?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - Millwork - Day | Hagerstown, MD 0471 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hagerstown-MD-0471/Full-Time---Sales-Specialist---Millwork---Day_JR-02734894-1?utm_source=zapply) |
+| **Lowe's** | Market Delivery Support Specialist | Atlanta North, GA (XDT) 3965 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Atlanta-North-GA-XDT-3965/Market-Delivery-Support-Specialist_JR-02734861?utm_source=zapply) |
+| **CVS Health** | Digital Product Manager | IL Work from home | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Work-from-home/Digital-Product-Manager_R1128690?utm_source=zapply) |
+| **CVS Health** | Loader - Full Time | FL - Orlando | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Orlando/Loader---Full-Time_R1137720-1?utm_source=zapply) |
+| **CVS Health** | Asset Protection Coordinator | CA - Los Angeles | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Los-Angeles/Asset-Protection-Coordinator_R1133203-1?utm_source=zapply) |
+| **Target** | Visual Merchandiser | Staten Island, NY | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Veterans-Rd-W-Staten-IslandNY-10309-2500/Visual-Merchandiser_R0000484273?utm_source=zapply) |
+| **Target** | Visual Merchandiser | Lincoln, NE | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/8201-S-40th-St-LincolnNE-68516-3005/Visual-Merchandiser_R0000484268?utm_source=zapply) |
+| **Target** | Back Half Nights Maintenance Technician 1 | Elmhurst, IL | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/615-W-Lake-St-ElmhurstIL-60126-1409/Back-Half-Nights-Maintenance-Technician-1_R0000484266?utm_source=zapply) |
 | **Sysco** | Forklift Operator, Let Down | Sysco Nashville | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Nashville/Forklift-Operator--Let-Down_R274504?utm_source=zapply) |
 | **Sysco** | Router | Newport Northern California | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Newport-Northern-California/Router_R280043-1?utm_source=zapply) |
 | **Sysco** | Outbound Loader | Sysco Nashville | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Nashville/Outbound-Loader_R275898?utm_source=zapply) |
@@ -228,8 +228,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **T-Mobile** | Mobile Associate - Retail Sales, Bilingual Preferred | San Mateo, California | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/San-Mateo-California/Mobile-Associate---Retail-Sales--Bilingual-Preferred_REQ386570-1?utm_source=zapply) |
 | **Starbucks** | labor relations manager - Virginia & the Carolinas | Virginia, United States | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082395391?utm_source=zapply) |
 | **Hilton** | Houseperson | Honolulu, HI, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/231859?utm_source=zapply) |
-| **Hilton** | Room Attendant Housekeeping- Ka La\`i Waikiki Beach | Honolulu, HI, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/234344?utm_source=zapply) |
 | **Hilton** | Banquet Cook - Hilton Americas-Houston | Houston, TX, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235021?utm_source=zapply) |
+| **Hilton** | Line Cook, 1600 Bar + Grille - Hilton Americas - Houston | Houston, TX, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235026?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Full Time | Houston, TX, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191115?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Full Time | Houston, TX, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191118?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Full Time | Decatur, IL, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191117?utm_source=zapply) |
@@ -342,7 +342,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 21535 current opportunities from 15 companies**
+**🎯 21510 current opportunities from 15 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
