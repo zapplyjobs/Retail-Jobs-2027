@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-21844-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-21849-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-3841-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-15-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Starbucks Barista | Houston, TX | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/8605-Westheimer-Rd-Houston-TX-77063-4201/Starbucks-Barista_R0000484002?utm_source=zapply) |
+| **Target** | Starbucks Barista | Houston, TX | 52m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/8605-Westheimer-Rd-Houston-TX-77063-4201/Starbucks-Barista_R0000484002?utm_source=zapply) |
 | **Target** | Starbucks Barista | Los Angeles, CA | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/620-S-Virgil-Ave-Ste-100-Los-AngelesCA-90005-4080/Starbucks-Barista_R0000484104?utm_source=zapply) |
 | **Target** | Starbucks Barista (T0662) | Cottage Grove, MN | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/8655-E-Point-Douglas-Rd-S-Cottage-GroveMN-55016-4035/Starbucks-Barista--T0662-_R0000484167?utm_source=zapply) |
 | **Hilton** | Cafeteria Cook - Hilton Americas-Houston | Houston, TX, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235013?utm_source=zapply) |
@@ -106,8 +106,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sherwin-Williams** | Bilingual Customer Service Specialist (Spanish) | Charlotte, NC, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631866?utm_source=zapply) |
 | **Albertsons** | Front End Entry Level | Avalon, CA, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/805875?utm_source=zapply) |
 | **Albertsons** | Front End Entry Level | San Clemente, CA, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/805879?utm_source=zapply) |
-| **CVS Health** | Store Associate | CA - Lancaster | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Lancaster/Store-Associate_R1137399?utm_source=zapply) |
-| **CVS Health** | Store Associate | 11442 - South Carolina CVS... | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/11442---South-Carolina-CVS-Pharmacy-LLC/Store-Associate_R1137257?utm_source=zapply) |
+| **CVS Health** | Store Associate | CA - Lancaster | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Lancaster/Store-Associate_R1137399?utm_source=zapply) |
+| **CVS Health** | Store Associate | 11442 - South Carolina CVS... | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/11442---South-Carolina-CVS-Pharmacy-LLC/Store-Associate_R1137257?utm_source=zapply) |
 | **CVS Health** | Store Associate | CA - Canyon Country | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Canyon-Country/Store-Associate_R1137290?utm_source=zapply) |
 | **TJX** | Seasonal Part Time Merchandising Associate | Rancho Cordova, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ173640/Seasonal-Part-Time-Merchandising-Associate?utm_source=zapply) |
 | **Sherwin-Williams** | Store Customer Service Specialist - Part Time $20.50/hr (Gilroy) | Gilroy, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625779?utm_source=zapply) |
@@ -139,8 +139,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Fairbanks, AK 1985 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Fairbanks-AK-1985/Part-Time---Fulfillment-Associate---Flexible_JR-02735113?utm_source=zapply) |
 | **Lowe's** | Part Time - Fulfillment Associate - Flexible | Fairbanks, AK 1985 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Fairbanks-AK-1985/Part-Time---Fulfillment-Associate---Flexible_JR-02735112?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Fairbanks, AK 1985 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Fairbanks-AK-1985/Part-Time---Fulfillment-Associate---Flexible_JR-02735113?utm_source=zapply) |
 | **Lowe's** | Part Time - Fulfillment Associate - Flexible | Anderson, SC (S Anderson) 3050 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Anderson-SC-S-Anderson-3050/Part-Time---Fulfillment-Associate---Flexible_JR-02734739?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations Openings (T3806) | Rialto, CA | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3105-N-Mango-Ave-RialtoCA-92377-4901/Full-Time-Hourly-Warehouse-Operations-Openings--T3806-_R0000482734?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
@@ -212,9 +212,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
 | **Lowe's** | Full Time - Loader/Cart Associate - Opening | West Bountiful, UT 2662 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/West-Bountiful-UT-2662/Full-Time---Loader-Cart-Associate---Opening_JR-02735136?utm_source=zapply) |
-| **Target** | Human Resources Expert | Brooklyn, NY | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2101-Church-Ave-BrooklynNY-11226-4363/Human-Resources-Expert_R0000484282?utm_source=zapply) |
-| **Target** | Human Resources Expert | West Orange, NJ | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/235-Prospect-Ave-West-OrangeNJ-07052-4228/Human-Resources-Expert_R0000484256?utm_source=zapply) |
-| **Target** | Target Security Specialist | Summerville, SC | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/450-Azalea-Square-Blvd-SummervilleSC-29483-7321/Target-Security-Specialist_R0000484213-1?utm_source=zapply) |
+| **Target** | Human Resources Expert | Brooklyn, NY | 52m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2101-Church-Ave-BrooklynNY-11226-4363/Human-Resources-Expert_R0000484282?utm_source=zapply) |
+| **Target** | Human Resources Expert | West Orange, NJ | 52m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/235-Prospect-Ave-West-OrangeNJ-07052-4228/Human-Resources-Expert_R0000484256?utm_source=zapply) |
+| **Target** | Target Security Specialist | Summerville, SC | 52m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/450-Azalea-Square-Blvd-SummervilleSC-29483-7321/Target-Security-Specialist_R0000484213-1?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Specialist - ProServices - Day (Bilingual Preferred) | Concord, NC 0697 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Concord-NC-0697/Full-Time---Sales-Specialist---ProServices---Day--Bilingual-Preferred-_JR-02733837?utm_source=zapply) |
 | **Lowe's** | Full Time - Loader/Cart Associate - Day | Hagerstown, MD 0471 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hagerstown-MD-0471/Full-Time---Loader-Cart-Associate---Day_JR-02734729?utm_source=zapply) |
 | **Sysco** | Forklift Operator, Let Down | Sysco Nashville | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Nashville/Forklift-Operator--Let-Down_R274504?utm_source=zapply) |
@@ -230,9 +230,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **AutoZone** | Commercial Driver – Full Time | Houston, TX, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191115?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Full Time | Houston, TX, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191118?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Full Time | Decatur, IL, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191117?utm_source=zapply) |
-| **TJX** | Assistant Store Manager | Fairfax, Virginia | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182081/Assistant-Store-Manager?utm_source=zapply) |
-| **TJX** | Seasonal Merchandise Associate | Appleton, Wisconsin | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182351/Seasonal-Merchandise-Associate?utm_source=zapply) |
-| **TJX** | Temporary Part-Time Merchandise Associate | Marianna, Florida | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ179360/Temporary-Part-Time-Merchandise-Associate?utm_source=zapply) |
+| **TJX** | Seasonal Merchandise Associate | Ottumwa, Iowa | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182353/Seasonal-Merchandise-Associate?utm_source=zapply) |
+| **TJX** | Retail Custodial Cleaning Associcate | North Olmsted, Ohio | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ183376/Retail-Custodial-Cleaning-Associcate?utm_source=zapply) |
+| **TJX** | Merchandise Associate | Kennesaw, Georgia | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182256/Merchandise-Associate?utm_source=zapply) |
 | **Kroger** | GROCERY/CLERK | White Lake, MI, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/263169?utm_source=zapply) |
 | **Kroger** | BAKERY/CAKE DECORATOR | New Baltimore, MI, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/263484?utm_source=zapply) |
 | **Kroger** | Grocery Clerk | Washington, MI, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/263592?utm_source=zapply) |
@@ -243,7 +243,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Starbucks** | release manager, Global eXperience Technology; Seattle, WA | 2401 Utah Ave S #800, Seattle,... | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082255987?utm_source=zapply) |
 | **CVS Health** | Colleague Relations Triage & Analytics | Cumberland 100 Highland Corp | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Cumberland-100-Highland-Corp/Colleague-Relations-Triage---Analytics_R1135334?utm_source=zapply) |
 | **CVS Health** | Outreach Executive | AZ - Phoenix | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Phoenix/Outreach-Executive_R1134793-1?utm_source=zapply) |
-| **Starbucks** | executive assistant, Latin America & Caribbean | 95 Merrick Way, Suite 650,... | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082556522?utm_source=zapply) |
+| **Starbucks** | executive assistant, Latin America & Caribbean | 95 Merrick Way, Suite 650,... | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082556522?utm_source=zapply) |
 | **UPS** | PT Hub Supervisor | HARTFORD, Connecticut | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046386EXTERNALENGLOBAL/PT-Hub-Supervisor?utm_source=zapply) |
 | **UPS** | PT Hub Supervisor | WARWICK, Rhode Island | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26045663EXTERNALENGLOBAL/PT-Hub-Supervisor?utm_source=zapply) |
 | **UPS** | PT Local Sort Supervisor (Monday-Friday 4pm-9pm times may vary) | MADISONVILLE, Kentucky | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046959EXTERNALENGLOBAL/PT-Local-Sort-Supervisor-Monday-Friday-4pm-9pm-times-may-vary?utm_source=zapply) |
@@ -342,7 +342,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 21844 current opportunities from 15 companies**
+**🎯 21849 current opportunities from 15 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
