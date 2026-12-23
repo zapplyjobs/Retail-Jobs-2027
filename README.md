@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-26509-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-6694-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-26477-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-6662-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-17-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -98,13 +98,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Sales Associate - Tools - Day | Delran, NJ 1670 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Delran-NJ-1670/Full-Time---Sales-Associate---Tools---Day_JR-02735834?utm_source=zapply) |
-| **Lowe's** | Full Time - Merchandising Service Associate - Day | Atlanta, GA (Edgewood) 1875 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Atlanta-GA-Edgewood-1875/Full-Time---Merchandising-Service-Associate---Day_JR-02735823?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Plumbing - Day | Roseville, CA (N Roseville) 1207 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Roseville-CA-N-Roseville-1207/Full-Time---Sales-Associate---Plumbing---Day_JR-02735757?utm_source=zapply) |
-| **CVS Health** | Store Associate | VA - Danville | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Danville/Store-Associate_R1138535?utm_source=zapply) |
-| **CVS Health** | Store Associate | CA - Indio | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Indio/Store-Associate_R1139085?utm_source=zapply) |
-| **CVS Health** | Store Associate | CT - Bloomfield | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Bloomfield/Store-Associate_R1138704?utm_source=zapply) |
-| **Walmart** | Manager, Merchandising Business Analytics | Bentonville, AR | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Manager--Merchandising-Business-Analytics_R-2733832-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Tools - Day | Delran, NJ 1670 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Delran-NJ-1670/Full-Time---Sales-Associate---Tools---Day_JR-02735834?utm_source=zapply) |
+| **Lowe's** | Full Time - Merchandising Service Associate - Day | Atlanta, GA (Edgewood) 1875 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Atlanta-GA-Edgewood-1875/Full-Time---Merchandising-Service-Associate---Day_JR-02735823?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Plumbing - Day | Roseville, CA (N Roseville) 1207 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Roseville-CA-N-Roseville-1207/Full-Time---Sales-Associate---Plumbing---Day_JR-02735757?utm_source=zapply) |
+| **CVS Health** | Store Associate | CT - Hamden | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hamden/Store-Associate_R1139200?utm_source=zapply) |
+| **CVS Health** | Store Associate | CA - Indio | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Indio/Store-Associate_R1139085?utm_source=zapply) |
+| **CVS Health** | Store Associate | CT - Bloomfield | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Bloomfield/Store-Associate_R1138704?utm_source=zapply) |
+| **Walmart** | Manager, Merchandising Business Analytics | Bentonville, AR | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Manager--Merchandising-Business-Analytics_R-2733832-1?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | Edmond, OK, United States | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191476?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Full Time | Indianapolis, IN, United States | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191482?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | Monroe, NC, United States | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191484?utm_source=zapply) |
@@ -152,7 +152,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Goodyear, AZ 1553 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Goodyear-AZ-1553/Full-Time---Receiver-Stocker---Overnight_JR-02735791?utm_source=zapply) |
+| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Goodyear, AZ 1553 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Goodyear-AZ-1553/Full-Time---Receiver-Stocker---Overnight_JR-02735791?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Associates Hiring both Overnight and Weekend Shifts  (T0589) | Chambersburg, PA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3001-Archer-Dr-ChambersburgPA-17202-7736/Full-Time-Hourly-Warehouse-Operations-Hiring-both-Overnight-and-Weekend-Shifts---T0589-_R0000482694?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations (T0556) | Tifton, GA | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
 | **Target** | Warehouse Worker - Food Distribution Center (T3892) | Lake City, FL | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3049-North-US-441-Lake-CityFL-32055-4939/Warehouse-Worker---Food-Distribution-Center--T3892-_R0000482754?utm_source=zapply) |
@@ -160,7 +160,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sysco** | Warehouse Order Selector, Night | Freshpoint San Francisco | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-San-Francisco/Warehouse-Order-Selector--Night_R276977?utm_source=zapply) |
 | **Sysco** | Night Warehouse Order Selector | Sysco Las Vegas | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Las-Vegas/Night-Warehouse-Order-Selector_R279198-1?utm_source=zapply) |
 | **Albertsons** | Grocery Stocker | Valdez, AK, United States | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806303?utm_source=zapply) |
-| **CVS Health** | General Warehouse - 1st Shift | RI - North Smithfield | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---North-Smithfield/General-Warehouse---1st-Shift_R1138819-1?utm_source=zapply) |
+| **CVS Health** | General Warehouse - 1st Shift | RI - North Smithfield | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---North-Smithfield/General-Warehouse---1st-Shift_R1138819-1?utm_source=zapply) |
 | **CVS Health** | Fulfillment Operations Coordinator | TX - Dallas | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Dallas/Fulfillment-Operations-Coordinator_R1134669?utm_source=zapply) |
 | **CVS Health** | Warehouse Order Selector 2nd shift PT | NY - Waverly | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---Waverly/Warehouse-Order-Selector-2nd-shift-PT_R1138203?utm_source=zapply) |
 | **Lowe's** | Part Time - Fulfillment Associate - Flexible | Fairview Heights, IL 0643 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Fairview-Heights-IL-0643/Part-Time---Fulfillment-Associate---Flexible_JR-02735742?utm_source=zapply) |
@@ -233,10 +233,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Asset Protection & Safety Mgr | Scottsdale, AZ (S Scottsdale) 1850 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Scottsdale-AZ-S-Scottsdale-1850/Asset-Protection---Safety-Mgr_JR-02735679-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Loader/Cart Associate - Opening | Kailua Kona, HI (Kona) 1561 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kailua-Kona-HI-Kona-1561/Full-Time---Loader-Cart-Associate---Opening_JR-02735769?utm_source=zapply) |
-| **CVS Health** | Beauty Sales Consultant,Lic | CA - San Bruno | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---San-Bruno/Beauty-Sales-Consultant-Lic_R1139096-1?utm_source=zapply) |
-| **CVS Health** | Beauty Sales Consultant | FL - Miami | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Miami/Beauty-Sales-Consultant_R1138701?utm_source=zapply) |
+| **Lowe's** | Asset Protection & Safety Mgr | Scottsdale, AZ (S Scottsdale) 1850 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Scottsdale-AZ-S-Scottsdale-1850/Asset-Protection---Safety-Mgr_JR-02735679-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Loader/Cart Associate - Opening | Kailua Kona, HI (Kona) 1561 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kailua-Kona-HI-Kona-1561/Full-Time---Loader-Cart-Associate---Opening_JR-02735769?utm_source=zapply) |
+| **CVS Health** | Beauty Sales Consultant | FL - Miami | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Miami/Beauty-Sales-Consultant_R1138701?utm_source=zapply) |
+| **CVS Health** | Beauty Sales Consultant,Lic | CA - San Bruno | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---San-Bruno/Beauty-Sales-Consultant-Lic_R1139096-1?utm_source=zapply) |
 | **Target** | Human Resources Expert | Clifton, NJ | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/30-Kingsland-Rd-Clifton-NJ-07014-1904/Human-Resources-Expert_R0000484367?utm_source=zapply) |
 | **Target** | 4 AM Inbound | North Wales, PA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/125-Witchwood-Dr-North-WalesPA-19454-1833/XMLNAME-4-AM-Inbound_R0000484311?utm_source=zapply) |
 | **Target** | Target Security Specialist | Minnetonka, MN | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4848-County-Road-101-MinnetonkaMN-55345-2635/Target-Security-Specialist_R0000484396?utm_source=zapply) |
@@ -244,7 +244,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | Cake Decorator PT Hiring Event | (USA) NY PLATTSBURGH 06456... | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NY-PLATTSBURGH-06456-SAMS-CLUB/Cake-Decorator-PT-Hiring-Event_R-2744530?utm_source=zapply) |
 | **Walmart** | Personal Shopper - Sam's PT Hiring Event | (USA) NY PLATTSBURGH 06456... | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NY-PLATTSBURGH-06456-SAMS-CLUB/Personal-Shopper---Sam-s-PT-Hiring-Event_R-2744499?utm_source=zapply) |
 | **Sysco** | Material Handling Equipment Technician II - SIGN ON BONUS : UPTO $2,500 | Sysco Baraboo | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Baraboo/Material-Handling-Equipment-Technician-II_R255751?utm_source=zapply) |
-| **CVS Health** | Medical Claim Analyst | VA - Work from home | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Work-from-home/Medical-Claim-Analyst_R1131961?utm_source=zapply) |
+| **CVS Health** | Medical Claim Analyst | VA - Work from home | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Work-from-home/Medical-Claim-Analyst_R1131961?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate - Retail Sales | Philadelphia, Pennsylvania | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Philadelphia-Pennsylvania/Mobile-Associate---Retail-Sales_REQ386813-1?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate - Retail Sales | Federal Way, Washington | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Federal-Way-Washington/Mobile-Associate---Retail-Sales_REQ386706-1?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate - Retail Sales | Mesa, Arizona | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Mesa-Arizona/Mobile-Associate---Retail-Sales_REQ386713-1?utm_source=zapply) |
@@ -257,7 +257,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **AutoZone** | Part Sales Manager – Part Time | Harrisonville, MO, United States | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191478?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Full Time | Monroe, NC, United States | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191477?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Full Time | Peoria, IL, United States | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191483?utm_source=zapply) |
-| **TJX** | Retail Backroom Associate | Princeton, New Jersey | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ160151/Retail-Backroom-Associate?utm_source=zapply) |
+| **TJX** | Merchandise Associate- PT | Foley, Alabama | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182101/Merchandise-Associate-PT?utm_source=zapply) |
+| **TJX** | Inventory Team (Morning Shift) | Virginia, Minnesota | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182124/Inventory-Team-Morning-Shift?utm_source=zapply) |
+| **TJX** | SEASONAL Part-Time Temporary Merchandise Associate | Geneva, Illinois | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ169583/SEASONAL-Part-Time-Temporary-Merchandise-Associate?utm_source=zapply) |
 | **Kroger** | Online Grocery Pick-Up Clerk | Decatur, IL, United States | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/238972?utm_source=zapply) |
 | **Kroger** | PRODUCE/CLERK | West Point, UT, United States | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/263357?utm_source=zapply) |
 | **Kroger** | Online Grocery Pick-Up Clerk | Longview, TX, United States | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/263796?utm_source=zapply) |
@@ -265,8 +267,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Albertsons** | Deli Clerk | La Mesa, CA, United States | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806295?utm_source=zapply) |
 | **Albertsons** | Fresh Cut Produce Clerk | San Diego, CA, United States | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806297?utm_source=zapply) |
 | **Sherwin-Williams** | Operating Technician Utility - 2nd Shift | Woodburn, OR, United States | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631876?utm_source=zapply) |
-| **TJX** | PT Seasonal Merchandise Associate AM | Warner Robins, Georgia | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182620/PT-Seasonal-Merchandise-Associate-AM?utm_source=zapply) |
-| **TJX** | Part-Time Merchandise Associate | Portland, Oregon | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182481/Part-Time-Merchandise-Associate?utm_source=zapply) |
 | **UPS** | PT Preload Supevsior | BROCKTON, Massachusetts | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046958EXTERNALENGLOBAL/PT-Preload-Supevsior?utm_source=zapply) |
 | **UPS** | PT preload supervisor (4am-9:30am) | BALTIMORE, Maryland | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046978EXTERNALENGLOBAL/PT-preload-supervisor-4am-9-30am?utm_source=zapply) |
 | **UPS** | Part-time Hub Supervisor Columbus Night | COLUMBUS, Ohio | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046791EXTERNALENGLOBAL/Part-time-Hub-Supervisor-Columbus-Night?utm_source=zapply) |
@@ -370,7 +370,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 26509 current opportunities from 17 companies**
+**🎯 26477 current opportunities from 17 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
