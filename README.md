@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-26437-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-6689-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-26405-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-6657-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-17-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -98,9 +98,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Sales Associate - Plumbing - Day | Roseville, CA (N Roseville) 1207 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Roseville-CA-N-Roseville-1207/Full-Time---Sales-Associate---Plumbing---Day_JR-02735757?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Plumbing - Opening | Roseville, CA (N Roseville) 1207 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Roseville-CA-N-Roseville-1207/Full-Time---Sales-Associate---Plumbing---Opening_JR-02735758?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Plumbing - Opening | Roseville, CA (N Roseville) 1207 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Roseville-CA-N-Roseville-1207/Full-Time---Sales-Associate---Plumbing---Opening_JR-02735759?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Plumbing - Day | Roseville, CA (N Roseville) 1207 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Roseville-CA-N-Roseville-1207/Full-Time---Sales-Associate---Plumbing---Day_JR-02735757?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Plumbing - Opening | Roseville, CA (N Roseville) 1207 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Roseville-CA-N-Roseville-1207/Full-Time---Sales-Associate---Plumbing---Opening_JR-02735758?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Plumbing - Opening | Roseville, CA (N Roseville) 1207 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Roseville-CA-N-Roseville-1207/Full-Time---Sales-Associate---Plumbing---Opening_JR-02735759?utm_source=zapply) |
 | **Walmart** | Manager, Merchandising Business Analytics | Bentonville, AR | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Manager--Merchandising-Business-Analytics_R-2733832-1?utm_source=zapply) |
 | **Walmart** | (USA) Front End Coach | Defiance, OH | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Defiance-OH/XMLNAME--USA--Front-End-Coach_R-2745112-1?utm_source=zapply) |
 | **TJX** | Retail Sales Associate | Swansea, Massachusetts | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ169297/Retail-Sales-Associate?utm_source=zapply) |
@@ -116,9 +116,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CVS Health** | Store Associate | WV - Morgantown | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/WV---Morgantown/Store-Associate_R1138374?utm_source=zapply) |
 | **CVS Health** | Store Associate | AL - Mountain Brook | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AL---Mountain-Brook/Store-Associate_R1138346-1?utm_source=zapply) |
 | **CVS Health** | Store Associate | Poughkeepsie, NY | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY-Poughkeepsie/Store-Associate_R1138441?utm_source=zapply) |
+| **Verizon** | Retail Sales Associate | 90 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/90-15-Queens-BLVD-Elmhurst-New-York/Retail-Sales-Associate_R-1098243-1?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 2637 Edmondson Rd, Cincinnati, Ohio | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/2637-Edmondson-Rd-Cincinnati-Ohio/Retail-Sales-Associate_R-1105193-1?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 1782 Stringtown RD, Grove City,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/1782-Stringtown-RD-Grove-City-Ohio/Retail-Sales-Associate_R-1105191-1?utm_source=zapply) |
-| **Verizon** | Retail Sales Associate | 7533 Mall RD, Florence, Kentucky | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/7533-Mall-RD-Florence-Kentucky/Retail-Sales-Associate_R-1103583-1?utm_source=zapply) |
 | **Sysco** | Customer Service Representative - SYGMA - Charlotte, NC | Sygma Carolina | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sygma-Carolina/Customer-Service-Representative---SYGMA---Charlotte--NC_R280116?utm_source=zapply) |
 | **Walmart** | Merchandising | (USA) UT SOUTH JORDAN 04718... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-UT-SOUTH-JORDAN-04718-SAMS-CLUB/Merchandising_R-2743735?utm_source=zapply) |
 | **Hilton** | Food and Beverage Cashier (Graveyard, Part-Time) - Grand Wailea, A Waldorf Astoria Resort | Wailea, HI, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235097?utm_source=zapply) |
@@ -152,7 +152,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Goodyear, AZ 1553 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Goodyear-AZ-1553/Full-Time---Receiver-Stocker---Overnight_JR-02735791?utm_source=zapply) |
+| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Goodyear, AZ 1553 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Goodyear-AZ-1553/Full-Time---Receiver-Stocker---Overnight_JR-02735791?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Associates Hiring both Overnight and Weekend Shifts  (T0589) | Chambersburg, PA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3001-Archer-Dr-ChambersburgPA-17202-7736/Full-Time-Hourly-Warehouse-Operations-Hiring-both-Overnight-and-Weekend-Shifts---T0589-_R0000482694?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations (T0556) | Tifton, GA | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
@@ -233,7 +233,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Loader/Cart Associate - Opening | Kailua Kona, HI (Kona) 1561 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kailua-Kona-HI-Kona-1561/Full-Time---Loader-Cart-Associate---Opening_JR-02735769?utm_source=zapply) |
+| **Lowe's** | Asset Protection & Safety Mgr | Scottsdale, AZ (S Scottsdale) 1850 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Scottsdale-AZ-S-Scottsdale-1850/Asset-Protection---Safety-Mgr_JR-02735679-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Loader/Cart Associate - Opening | Kailua Kona, HI (Kona) 1561 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kailua-Kona-HI-Kona-1561/Full-Time---Loader-Cart-Associate---Opening_JR-02735769?utm_source=zapply) |
 | **Target** | Human Resources Expert | Clifton, NJ | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/30-Kingsland-Rd-Clifton-NJ-07014-1904/Human-Resources-Expert_R0000484367?utm_source=zapply) |
 | **Target** | 4 AM Inbound | North Wales, PA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/125-Witchwood-Dr-North-WalesPA-19454-1833/XMLNAME-4-AM-Inbound_R0000484311?utm_source=zapply) |
 | **Target** | Target Security Specialist | Minnetonka, MN | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4848-County-Road-101-MinnetonkaMN-55345-2635/Target-Security-Specialist_R0000484396?utm_source=zapply) |
@@ -269,9 +270,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sherwin-Williams** | Operating Technician Utility - 2nd Shift | Woodburn, OR, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631876?utm_source=zapply) |
 | **CVS Health** | Tech L1, Dispensing | IL - Mount Prospect | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Mount-Prospect/Tech-L1--Dispensing_R1133205?utm_source=zapply) |
 | **CVS Health** | Pharmacy Order Selector 1st Shift | RI - North Smithfield | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---North-Smithfield/Pharmacy-Order-Selector-1st-Shift_R1138806?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Specialist - ProServices - Day | Wilson, NC 0726 | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Wilson-NC-0726/Full-Time---Sales-Specialist---ProServices---Day_JR-02735287-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Loader/Cart Associate - Opening | Brewer, ME 2291 | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Brewer-ME-2291/Full-Time---Loader-Cart-Associate---Opening_JR-02735493?utm_source=zapply) |
-| **Starbucks** | logistics coordinator, Distribution,  2nd shift- 4:45pm – 3:30am | 2525 Starbucks Way, Minden,... | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082627912?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - ProServices - Day | Wilson, NC 0726 | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Wilson-NC-0726/Full-Time---Sales-Specialist---ProServices---Day_JR-02735287-1?utm_source=zapply) |
+| **Starbucks** | logistics coordinator, Distribution,  2nd shift- 4:45pm – 3:30am | 2525 Starbucks Way, Minden,... | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082627912?utm_source=zapply) |
 | **Verizon** | Account Manager- SMB Business Sales | 4965 S 76th St, Greenfield,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/4965-S-76th-St-Greenfield-Wisconsin/Account-Manager--SMB-Business-Sales_R-1104983-1?utm_source=zapply) |
 | **Verizon** | Technician Business/Government | East Concord, New York | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/East-Concord-New-York/Technician-Business-Government_R-1097151?utm_source=zapply) |
 | **Verizon** | Account Manager SMB- Business Sales (Field Sales) | 34737 Emerald Coast PKWY,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/34737-Emerald-Coast-PKWY-Destin-Florida/Account-Manager-SMB--Business-Sales_R-1101657-1?utm_source=zapply) |
@@ -370,7 +370,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 26437 current opportunities from 17 companies**
+**🎯 26405 current opportunities from 17 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
