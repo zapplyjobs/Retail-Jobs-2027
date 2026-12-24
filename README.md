@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-25082-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-6476-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-25120-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-6511-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-17-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -97,13 +97,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Store Associate | IN - Crown Point | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IN---Crown-Point/Store-Associate_R1139826-1?utm_source=zapply) |
-| **CVS Health** | Store Associate | LA - Lafayette | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/LA---Lafayette/Store-Associate_R1130542?utm_source=zapply) |
-| **CVS Health** | Store Associate | TX - Carthage | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Carthage/Store-Associate_R1139997?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Electrical & Lighting - Day | Hatfield, PA (Hatfield... | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hatfield-PA-Hatfield-Township-2706/Full-Time---Sales-Associate---Electrical---Lighting---Day_JR-02736202-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate (Bilingual Preferred) - ProServices - Day | Newport, TN 2609 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Newport-TN-2609/Full-Time---Sales-Associate---ProServices---Day_JR-02722475?utm_source=zapply) |
-| **Lowe's** | Full Time - Merchandising Service Associate - Day | ALBANY (Northway Mall), NY 1973 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/ALBANY-Northway-Mall-NY-1973/Full-Time---Merchandising-Service-Associate---Day_JR-02736171?utm_source=zapply) |
-| **Verizon** | Retail Sales Associate | 29 The Promenade, Edgewater,... | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/29-The-Promenade-Edgewater-New-Jersey/Retail-Sales-Associate_R-1105233?utm_source=zapply) |
+| **Verizon** | Retail Sales Associate | 29 The Promenade, Edgewater,... | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/29-The-Promenade-Edgewater-New-Jersey/Retail-Sales-Associate_R-1105233?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate (Bilingual Preferred) - ProServices - Day | Newport, TN 2609 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Newport-TN-2609/Full-Time---Sales-Associate---ProServices---Day_JR-02722475?utm_source=zapply) |
+| **Lowe's** | Full Time - Merchandising Service Associate - Day | ALBANY (Northway Mall), NY 1973 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/ALBANY-Northway-Mall-NY-1973/Full-Time---Merchandising-Service-Associate---Day_JR-02736171?utm_source=zapply) |
+| **Lowe's** | Full Time - Merchandising Service Associate - Day | ALBANY (Northway Mall), NY 1973 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/ALBANY-Northway-Mall-NY-1973/Full-Time---Merchandising-Service-Associate---Day_JR-02736170?utm_source=zapply) |
+| **CVS Health** | Store Associate | CA - Hermosa Beach | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Hermosa-Beach/Store-Associate_R1139599?utm_source=zapply) |
+| **CVS Health** | Store Associate | CA - Paso Robles | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Paso-Robles/Store-Associate_R1139998?utm_source=zapply) |
+| **CVS Health** | Store Associate | NY - New York | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Store-Associate_R1139650?utm_source=zapply) |
 | **Walmart** | Front End Coach | (USA) VA MIDLOTHIAN 02808 WM SUPER | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-VA-MIDLOTHIAN-02808-WM-SUPERCENTER/Front-End-Coach_R-2746410?utm_source=zapply) |
 | **Kroger** | Courtesy Clerk/Grocery Bagger | Caldwell, ID, United States | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/257753?utm_source=zapply) |
 | **Kroger** | Courtesy Clerk/Grocery Bagger | Olive Branch, MS, United States | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/262782?utm_source=zapply) |
@@ -149,10 +149,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | General Warehouse -1st Shift | RI - Woonsocket | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/General-Warehouse--1st-Shift_R1139451?utm_source=zapply) |
-| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Cross Lanes, WV (Nitro) 0616 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Cross-Lanes-WV-Nitro-0616/Full-Time---Receiver-Stocker---Overnight_JR-02736186?utm_source=zapply) |
-| **Lowe's** | Full Time - Receiver/Stocker - Day | Amherst, NH 2526 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Amherst-NH-2526/Full-Time---Receiver-Stocker---Day_JR-02736204?utm_source=zapply) |
-| **Lowe's** | Full Time - Receiver/Stocker - Day | Amherst, NH 2526 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Amherst-NH-2526/Full-Time---Receiver-Stocker---Day_JR-02736203?utm_source=zapply) |
+| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Cross Lanes, WV (Nitro) 0616 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Cross-Lanes-WV-Nitro-0616/Full-Time---Receiver-Stocker---Overnight_JR-02736186?utm_source=zapply) |
+| **Lowe's** | Full Time - Receiver/Stocker - Day | Amherst, NH 2526 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Amherst-NH-2526/Full-Time---Receiver-Stocker---Day_JR-02736204?utm_source=zapply) |
+| **Lowe's** | Full Time - Receiver/Stocker - Day | Amherst, NH 2526 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Amherst-NH-2526/Full-Time---Receiver-Stocker---Day_JR-02736203?utm_source=zapply) |
+| **CVS Health** | General Warehouse -1st Shift | RI - Woonsocket | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/General-Warehouse--1st-Shift_R1139451?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector, Nights | Freshpoint Atlanta | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Atlanta/Warehouse-Order-Selector--Nights_R271380?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations Hiring both Overnight and Weekend Shifts  (T0589) | Chambersburg, PA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3001-Archer-Dr-ChambersburgPA-17202-7736/Full-Time-Hourly-Warehouse-Operations-Hiring-both-Overnight-and-Weekend-Shifts---T0589-_R0000482694?utm_source=zapply) |
 | **Target** | Seasonal and Permanent Openings Full Time Hourly Warehouse Operations Openings (T3841) | Suffolk, VA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/300-Manning-Bridge-Rd-SuffolkVA-23434-8592/Full-Time-Hourly-Warehouse-Operations-Openings--T3841-_R0000482733-1?utm_source=zapply) |
@@ -231,21 +231,21 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Beauty Sales Consultant | HI - Kihei | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/HI---Kihei/Beauty-Sales-Consultant_R1138777?utm_source=zapply) |
-| **CVS Health** | Welcome Coordinator | RI - Woonsocket | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Welcome-Coordinator_R1121689?utm_source=zapply) |
-| **Lowe's** | Mechanic I - Nights | Garysburg, NC (Mid-Atlantic)... | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Garysburg-NC-Mid-Atlantic-RDC-1420/Mechanic-I---Nights_JR-02736146?utm_source=zapply) |
-| **Lowe's** | Mechanic I - Wknd Nights | Minersville, PA RDC 0961 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Minersville-PA-RDC-0961/Mechanic-I---Wknd-Nights_JR-02705494?utm_source=zapply) |
-| **Lowe's** | Mechanic I | Minersville, PA RDC 0961 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Minersville-PA-RDC-0961/Mechanic-I_JR-02710848-1?utm_source=zapply) |
-| **Verizon** | Senior Associate - Regulatory Tax | Basking Ridge New Jersey | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Consultant-State-Regulatory-Tax-Compliance_R-1096868-2?utm_source=zapply) |
-| **Verizon** | Outside Plant Technician | Smithfield, Rhode Island | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Smithfield-Rhode-Island/Outside-Plant-Technician_R-1102574?utm_source=zapply) |
-| **CVS Health** | A1A Service Supervisor | OH Work from hom | 36m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/A1A-Service-Supervisor_R1075417-1?utm_source=zapply) |
+| **Verizon** | Senior Associate - Regulatory Tax | Basking Ridge New Jersey | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Consultant-State-Regulatory-Tax-Compliance_R-1096868-2?utm_source=zapply) |
+| **Verizon** | Outside Plant Technician | Smithfield, Rhode Island | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Smithfield-Rhode-Island/Outside-Plant-Technician_R-1102574?utm_source=zapply) |
+| **Lowe's** | Mechanic I | Minersville, PA RDC 0961 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Minersville-PA-RDC-0961/Mechanic-I_JR-02710848-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Loader/Cart Associate - Opening | Statesboro, GA 0177 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Statesboro-GA-0177/Full-Time---Loader-Cart-Associate---Opening_JR-02736189?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - ProServices - Day Bilingual Preferred | Sulphur, LA 1899 | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Sulphur-LA-1899/Full-Time---Sales-Specialist---ProServices---Day-Bilingual-Preferred_JR-02736184?utm_source=zapply) |
+| **CVS Health** | Welcome Coordinator | RI - Woonsocket | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Welcome-Coordinator_R1121689?utm_source=zapply) |
+| **CVS Health** | Beauty Sales Consultant | HI - Kihei | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/HI---Kihei/Beauty-Sales-Consultant_R1138777?utm_source=zapply) |
+| **CVS Health** | A1A Service Supervisor | OH Work from hom | 48m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/A1A-Service-Supervisor_R1075417-1?utm_source=zapply) |
 | **Sysco** | Sales Representative | Sysco Syracuse-Buffalo Sales | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Syracuse-Buffalo-Sales/Sales-Representative_R270840?utm_source=zapply) |
 | **Sysco** | Executive Assistant | Ifg Jacksonville Facility | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Ifg-Jacksonville-Facility/Executive-Assistant_R280346?utm_source=zapply) |
 | **Sysco** | CDL A Local Delivery Truck Driver | Sysco Alaska  -  Fairbanks | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Alaska-----Fairbanks/CDL-A-Local-Delivery-Truck-Driver_R280083?utm_source=zapply) |
 | **Target** | Human Resources Expert | Dardenne Prairie, MO | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/7955-Highway-N-Dardenne-PrairieMO-63368-7382/Human-Resources-Expert_R0000484414?utm_source=zapply) |
 | **Target** | Target Security Specialist | Athens, GA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3065-Atlanta-Hwy-AthensGA-30606-3334/Target-Security-Specialist_R0000484434?utm_source=zapply) |
 | **Target** | Target Security Specialist | 130 State Route 10,Ste 1 East... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/130-State-Route-10Ste-1-East-HanoverNJ-07936-2103/Target-Security-Specialist_R0000484432-1?utm_source=zapply) |
-| **Starbucks** | machine operator I, 12-hour Rotating Shift | 11 Valencia Way, Augusta,... | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082704961?utm_source=zapply) |
+| **Starbucks** | machine operator I, 12-hour Rotating Shift | 11 Valencia Way, Augusta,... | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082704961?utm_source=zapply) |
 | **Walmart** | Technician, Facility Services, Exterior Services-DOT | Commerce, MI | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Commerce-MI/Technician--Facility-Services--Exterior-Services-DOT_R-2741961?utm_source=zapply) |
 | **Walmart** | Technician, Facility Services, HVAC-Refrigeration | Dearborn, MI | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Dearborn-MI/Technician--Facility-Services--HVAC-Refrigeration_R-2742649?utm_source=zapply) |
 | **Walmart** | Technician, Facility Services, HVAC | (USA) NJ EGG HBR TWP 03212 WM SUPER | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NJ-EGG-HBR-TWP-03212-WM-SUPERCENTER/Technician--Facility-Services--HVAC_R-2739053?utm_source=zapply) |
@@ -368,7 +368,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 25082 current opportunities from 17 companies**
+**🎯 25120 current opportunities from 17 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
