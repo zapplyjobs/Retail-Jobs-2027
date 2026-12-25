@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-23329-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5982-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-23351-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5984-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-17-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -96,9 +96,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **TJX** | Retail Sales Associate | East Islip, New York | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ158465/Retail-Sales-Associate?utm_source=zapply) |
-| **TJX** | Retail Sales Associate - Seasonal | Mount Laurel, New Jersey | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ174510/Retail-Sales-Associate-Seasonal?utm_source=zapply) |
-| **TJX** | Part-Time Sales Associate | Avondale, Arizona | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ136085/Part-Time-Sales-Associate?utm_source=zapply) |
+| **TJX** | Cashier | Jackson, Michigan | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ183032/Cashier?utm_source=zapply) |
+| **TJX** | Merchandising Associate | Stamford, Connecticut | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ173569/Merchandising-Associate?utm_source=zapply) |
+| **TJX** | Retail Sales Associate | Feasterville, Pennsylvania | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182545/Retail-Sales-Associate?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate - Womens Shoes, Green Acres - Part Time | Valley Stream, NY, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833158?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate, Boca Raton Town Center - Full Time | Boca Raton, FL, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833159?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate, Westfarms - Full Time | Farmington, CT, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833157?utm_source=zapply) |
@@ -107,12 +107,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CVS Health** | Store Associate | CA - Orange | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Orange/Store-Associate_R1139961?utm_source=zapply) |
 | **Walmart** | Liquor Cashier | Davenport, FL | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Davenport-FL/Liquor-Cashier_R-2746689?utm_source=zapply) |
 | **Walmart** | (USA) Front End Coach | (USA) FL TAMPA 02740 WM SUPER | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-TAMPA-02740-WM-SUPERCENTER/XMLNAME--USA--Front-End-Coach_R-2746670?utm_source=zapply) |
-| **Verizon** | Retail Sales Associate | 730 15th St E, Tuscaloosa, Alabama | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/730-15th-St-E-Tuscaloosa-Alabama/Retail-Sales-Associate_R-1104238?utm_source=zapply) |
-| **Verizon** | Retail Sales Associate | 4610 E Washington AVE, Madison,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/4610-E-Washington-AVE-Madison-Wisconsin/Retail-Sales-Associate_R-1105245-2?utm_source=zapply) |
-| **Verizon** | Retail Sales Associate | 5095 Kipling ST, Wheat Ridge,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/5095-Kipling-ST-Wheat-Ridge-Colorado/Retail-Sales-Associate-Spanish-Bilingual_R-1100584-1?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Associate - Building Materials - Day | Lowell, MA 2657 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Lowell-MA-2657/Full-Time---Sales-Associate---Building-Materials---Day_JR-02736253?utm_source=zapply) |
 | **Lowe's** | Full Time - Merchandising Service Associate - Day | Belleville, IL 2302 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Belleville-IL-2302/Full-Time---Merchandising-Service-Associate---Day_JR-02736246?utm_source=zapply) |
 | **Lowe's** | Yard Truck Driver Team Member Days | North Vernon, IN RDC 0992 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/North-Vernon-IN-RDC-0992/Yard-Truck-Driver-Team-Member-Days_JR-02735858?utm_source=zapply) |
+| **Verizon** | Retail Sales Associate | 730 15th St E, Tuscaloosa, Alabama | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/730-15th-St-E-Tuscaloosa-Alabama/Retail-Sales-Associate_R-1104238?utm_source=zapply) |
+| **Verizon** | Retail Sales Associate | 4610 E Washington AVE, Madison,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/4610-E-Washington-AVE-Madison-Wisconsin/Retail-Sales-Associate_R-1105245-2?utm_source=zapply) |
+| **Verizon** | Retail Sales Associate | 5095 Kipling ST, Wheat Ridge,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/5095-Kipling-ST-Wheat-Ridge-Colorado/Retail-Sales-Associate-Spanish-Bilingual_R-1100584-1?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | San Diego, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191743?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | National City, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191747?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Full Time | San Diego, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191744?utm_source=zapply) |
@@ -228,10 +228,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
+| **TJX** | Seasonal Merchandise Associate | Denver, Colorado | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ160698/Seasonal-Merchandise-Associate?utm_source=zapply) |
+| **TJX** | Retail Merchandise Associate | Kapolei, Hawaii | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ183860/Retail-Merchandise-Associate?utm_source=zapply) |
+| **TJX** | Merchandise Associate | Northbrook, Illinois | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182474/Merchandise-Associate?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Full Time | Roswell, GA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191883?utm_source=zapply) |
-| **TJX** | Seasonal Merchandise Associate | San Rafael, California | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ152309/Seasonal-Merchandise-Associate?utm_source=zapply) |
-| **TJX** | Temporary Associate | Dublin, California | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ173756/Temporary-Associate?utm_source=zapply) |
-| **TJX** | Key Carrier Coordinator | Marshall, Missouri | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182182/Key-Carrier-Coordinator?utm_source=zapply) |
 | **Macy's** | Staffing Specialist, China Grove - Full Time | China Grove, NC, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833164?utm_source=zapply) |
 | **Macy's** | Retail Selling Support Associate - Womens Clothing, SouthPark Mall - Part Time | Charlotte, NC, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833160?utm_source=zapply) |
 | **Macy's** | Beauty Advisor - Estee Lauder, Burbank Town Center - Full Time | Burbank, CA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833165?utm_source=zapply) |
@@ -247,12 +247,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sysco** | Diesel Fleet Mechanic Technician III | Sysco Allentown - Main | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Allentown---Main-Office/Diesel-Fleet-Mechanic-Technician-III_R261815-1?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Exterior Services-DOT | Moses Lake, WA | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Moses-Lake-WA/XMLNAME--USA--Technician--Facility-Services--Exterior-Services-DOT_R-2717828?utm_source=zapply) |
 | **Starbucks** | associate technical product manager - Oracle AP/AR | 2401 Utah Ave S #800, Seattle,... | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481081942302?utm_source=zapply) |
-| **Verizon** | Asst Manager-Retail | 2701 Ming AVE, Bakersfield,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/2701-Ming-AVE-Bakersfield-California/Asst-Manager-Retail_R-1102227-2?utm_source=zapply) |
-| **Verizon** | Senior Associate - Regulatory Tax | Basking Ridge New Jersey | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Consultant-State-Regulatory-Tax-Compliance_R-1096868-2?utm_source=zapply) |
-| **Verizon** | Outside Plant Technician | Smithfield, Rhode Island | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Smithfield-Rhode-Island/Outside-Plant-Technician_R-1102574?utm_source=zapply) |
 | **Lowe's** | Full Time - Scheduling Staffing Admin - Day | Pompano Beach, FL 1792 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Pompano-Beach-FL-1792/Full-Time---Scheduling-Staffing-Admin---Day_JR-02736272?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Specialist - Millwork - Day | Anchorage, AK (S Ancorage) 1633 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Anchorage-AK-S-Ancorage-1633/Full-Time---Sales-Specialist---Millwork---Day_JR-02736236-1?utm_source=zapply) |
 | **Lowe's** | Operations ASM | Chicago, IL (Chicago-Brickyard)... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Chicago-IL-Chicago-Brickyard-1845/Operations-ASM_JR-02733028-1?utm_source=zapply) |
+| **Verizon** | Asst Manager-Retail | 2701 Ming AVE, Bakersfield,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/2701-Ming-AVE-Bakersfield-California/Asst-Manager-Retail_R-1102227-2?utm_source=zapply) |
+| **Verizon** | Senior Associate - Regulatory Tax | Basking Ridge New Jersey | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Consultant-State-Regulatory-Tax-Compliance_R-1096868-2?utm_source=zapply) |
+| **Verizon** | Outside Plant Technician | Smithfield, Rhode Island | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Smithfield-Rhode-Island/Outside-Plant-Technician_R-1102574?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate - Retail Sales, Bilingual | Camarillo, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Camarillo-California/Mobile-Associate---Retail-Sales--Bilingual_REQ386890-1?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate - Retail Sales, Bilingual, Spanish | Canoga Park, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Canoga-Park-California/Mobile-Associate---Retail-Sales--Bilingual--Spanish_REQ386424-2?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate - Retail Sales, Bilingual Spanish | San Antonio, Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/San-Antonio-Texas/Mobile-Associate---Retail-Sales--Bilingual-Spanish_REQ379476-1?utm_source=zapply) |
@@ -365,7 +365,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 23329 current opportunities from 17 companies**
+**🎯 23351 current opportunities from 17 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
