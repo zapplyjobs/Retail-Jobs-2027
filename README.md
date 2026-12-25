@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-23360-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-23359-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5983-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-17-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Starbucks** | coffeehouse coach - Store #246, 30th & Arapahoe | 3033 Arapahoe, Boulder,... | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082715330?utm_source=zapply) |
+| **Starbucks** | coffeehouse coach - Store #246, 30th & Arapahoe | 3033 Arapahoe, Boulder,... | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082715330?utm_source=zapply) |
 | **Albertsons** | Starbucks Barista | Arlington, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806477?utm_source=zapply) |
 | **Albertsons** | Starbucks Barista | Portland, OR, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806509?utm_source=zapply) |
 | **Hilton** | Barista (Part-Time) | West Palm Beach, FL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/233919?utm_source=zapply) |
@@ -148,7 +148,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 47m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
 | **TJX** | Season Inventory and Stocking Associate | Greenville, North Carolina | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ175292/Season-Inventory-and-Stocking-Associate?utm_source=zapply) |
 | **Albertsons** | Overnight Stocker | Lubbock, TX, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806582?utm_source=zapply) |
 | **Walmart** | Freight Handler | (USA) GA LITHIA SPRINGS 04993... | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-GA-LITHIA-SPRINGS-04993-ECOMM-WHSE-LOGISTICS/Freight-Handler_R-1797185?utm_source=zapply) |
@@ -228,9 +228,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Walmart** | Summer 2027 Corporate Intern: Rewards, Loyalty and Engagement- Last Mile Delivery | (USA) Together | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Platform-Stability---Defect-Prevention---Last-Mile-Delivery_R-2706199?utm_source=zapply) |
-| **Walmart** | Technician, Facility Services, HVAC-Refrigeration | (USA) MN ANDOVER 01999 WM SUPER | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MN-ANDOVER-01999-WM-SUPERCENTER/Technician--Facility-Services--HVAC-Refrigeration_R-2709359?utm_source=zapply) |
-| **Walmart** | Technician, Facility Services General Maintenance | (USA) MN MONTICELLO 03624 WM SUPER | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MN-MONTICELLO-03624-WM-SUPERCENTER/Technician--Facility-Services-General-Maintenance_R-2707247?utm_source=zapply) |
+| **Walmart** | Summer 2027 Corporate Intern: Rewards, Loyalty and Engagement- Last Mile Delivery | (USA) Together | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Platform-Stability---Defect-Prevention---Last-Mile-Delivery_R-2706199?utm_source=zapply) |
+| **Walmart** | Technician, Facility Services, HVAC-Refrigeration | (USA) MN ANDOVER 01999 WM SUPER | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MN-ANDOVER-01999-WM-SUPERCENTER/Technician--Facility-Services--HVAC-Refrigeration_R-2709359?utm_source=zapply) |
+| **Walmart** | Technician, Facility Services General Maintenance | (USA) MN MONTICELLO 03624 WM SUPER | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MN-MONTICELLO-03624-WM-SUPERCENTER/Technician--Facility-Services-General-Maintenance_R-2707247?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Full Time | Roswell, GA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191883?utm_source=zapply) |
 | **TJX** | Part Time Seasonal Merchandise Associate | Denton, Texas | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182595/Part-Time-Seasonal-Merchandise-Associate?utm_source=zapply) |
 | **TJX** | Loss Prevention Associate II | Rogers, Arkansas | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182818/Loss-Prevention-Associate-II?utm_source=zapply) |
@@ -365,7 +365,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 23360 current opportunities from 17 companies**
+**🎯 23359 current opportunities from 17 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
