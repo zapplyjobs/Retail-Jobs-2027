@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-23341-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5971-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-23340-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5972-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-17-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -96,10 +96,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
+| **TJX** | Seasonal Part-Time Retail Sales Associate | Big Spring, Texas | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ181447/Seasonal-Part-Time-Retail-Sales-Associate?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate - Womens Shoes, Green Acres - Part Time | Valley Stream, NY, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833158?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate, Boca Raton Town Center - Full Time | Boca Raton, FL, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833159?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate, Westfarms - Full Time | Farmington, CT, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833157?utm_source=zapply) |
-| **TJX** | Seasonal Part-Time Retail Sales Associate | Big Spring, Texas | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ181447/Seasonal-Part-Time-Retail-Sales-Associate?utm_source=zapply) |
 | **TJX** | Retail Sales Associate | Indianapolis, Indiana | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ174806/Retail-Sales-Associate?utm_source=zapply) |
 | **TJX** | Retail Merchandising Associate | Bowie, Maryland | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ180329/Retail-Merchandising-Associate?utm_source=zapply) |
 | **CVS Health** | Store Associate | CA - Soledad | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Soledad/Store-Associate_R1140108?utm_source=zapply) |
@@ -148,7 +148,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations Openings (T0580) | Madison, AL | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/6175-GREENBRIER-PKWY-NW-MadisonAL-35756-4431/Full-Time-Hourly-Warehouse-Operations-Openings--T0580-_R0000482698-1?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations Openings (T0594) | Lugoff, SC | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/22-Corporate-Drive-LugoffSC-29078-8767/Full-Time-Hourly-Warehouse-Operations-Openings--T0594-_R0000482725?utm_source=zapply) |
 | **Albertsons** | Overnight Stocker | Lubbock, TX, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806582?utm_source=zapply) |
@@ -228,20 +228,17 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **T-Mobile** | Mobile Associate - Retail Sales | Gulf Breeze, Florida | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Gulf-Breeze-Florida/Mobile-Associate---Retail-Sales_REQ386724-1?utm_source=zapply) |
-| **T-Mobile** | Mobile Associate - Retail Sales | Spartanburg, South Carolina | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Spartanburg-South-Carolina/Mobile-Associate---Retail-Sales_REQ387017?utm_source=zapply) |
-| **T-Mobile** | Retail Associate Manager | Live Oak, Florida | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Live-Oak-Florida/Retail-Associate-Manager_REQ386248-2?utm_source=zapply) |
-| **Macy's** | Staffing Specialist, China Grove - Full Time | China Grove, NC, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833164?utm_source=zapply) |
-| **Macy's** | Retail Selling Support Associate - Womens Clothing, SouthPark Mall - Part Time | Charlotte, NC, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833160?utm_source=zapply) |
-| **Macy's** | Beauty Advisor - Estee Lauder, Burbank Town Center - Full Time | Burbank, CA, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833165?utm_source=zapply) |
+| **AutoZone** | Part Sales Manager – Full Time | Roswell, GA, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191883?utm_source=zapply) |
 | **TJX** | 70120 - Merchandise Associate | Sacramento, California | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182177/70120-Merchandise-Associate?utm_source=zapply) |
 | **TJX** | Temporary Seasonal Merchandise Associate | West Melbourne, Florida | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ160818/Temporary-Seasonal-Merchandise-Associate?utm_source=zapply) |
 | **TJX** | Merchandise Associate -Open Availability | Mission Valley, California | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ101436/Merchandise-Associate-Open-Availability?utm_source=zapply) |
-| **AutoZone** | Part Sales Manager – Full Time | Roswell, GA, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191883?utm_source=zapply) |
+| **Macy's** | Staffing Specialist, China Grove - Full Time | China Grove, NC, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833164?utm_source=zapply) |
+| **Macy's** | Retail Selling Support Associate - Womens Clothing, SouthPark Mall - Part Time | Charlotte, NC, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833160?utm_source=zapply) |
+| **Macy's** | Beauty Advisor - Estee Lauder, Burbank Town Center - Full Time | Burbank, CA, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833165?utm_source=zapply) |
 | **UPS** | 2027 Industrial Engineering Summer Intern - Bayonne NJ | BAYONNE, New Jersey | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26030793EXTERNALENGLOBAL/2027-Industrial-Engineering-Summer-Intern-Bayonne-NJ?utm_source=zapply) |
 | **UPS** | BUFORD PT PRELOAD SUPERVISOR-6 | BUFORD, Georgia | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047432EXTERNALENGLOBAL/BUFORD-PT-PRELOAD-SUPERVISOR-6?utm_source=zapply) |
-| **CVS Health** | Call Center Representative - Leave of Absence (LOA) | RI Work from home | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Work-from-home/Call-Center-Representative---Leave-of-Absence--LOA-_R1124549?utm_source=zapply) |
-| **CVS Health** | Coordinator, Financial Reporting Analysis | OH Work from hom | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Coordinator--Financial-Reporting-Analysis_R1080792?utm_source=zapply) |
+| **CVS Health** | Call Center Representative - Leave of Absence (LOA) | RI Work from home | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Work-from-home/Call-Center-Representative---Leave-of-Absence--LOA-_R1124549?utm_source=zapply) |
+| **CVS Health** | Coordinator, Financial Reporting Analysis | OH Work from hom | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Coordinator--Financial-Reporting-Analysis_R1080792?utm_source=zapply) |
 | **CVS Health** | Designer, Enterprise Brand | RI - Woonsocket | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Designer--Enterprise-Brand_R1132346?utm_source=zapply) |
 | **Walmart** | Power Equipment Operator | (USA) GA LITHIA SPRINGS 04993... | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-GA-LITHIA-SPRINGS-04993-ECOMM-WHSE-LOGISTICS/Power-Equipment-Operator-S1_R-1789814?utm_source=zapply) |
 | **Walmart** | (USA) Cake Decorator | Lincoln, NE | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Lincoln-NE/XMLNAME--USA--Cake-Decorator_R-2746525?utm_source=zapply) |
@@ -252,6 +249,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Starbucks** | associate technical product manager - Oracle AP/AR | 2401 Utah Ave S #800, Seattle,... | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481081942302?utm_source=zapply) |
 | **Target** | Maintenance Technician 1 - Regional Distribution Center - Topeka, KS | Topeka, KS | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1100-SW-57th-St-TopekaKS-66609-1261/Maintenance-Technician-1---Regional-Distribution-Center---Topeka--KS_R0000484510?utm_source=zapply) |
 | **Target** | Maintenance Technician 2 - Regional Distribution Center - Topeka, KS | Topeka, KS | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1100-SW-57th-St-TopekaKS-66609-1261/Maintenance-Technician-2---Regional-Distribution-Center---Topeka--KS_R0000483985?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual | Camarillo, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Camarillo-California/Mobile-Associate---Retail-Sales--Bilingual_REQ386890-1?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual, Spanish | Canoga Park, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Canoga-Park-California/Mobile-Associate---Retail-Sales--Bilingual--Spanish_REQ386424-2?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual Spanish | San Antonio, Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/San-Antonio-Texas/Mobile-Associate---Retail-Sales--Bilingual-Spanish_REQ379476-1?utm_source=zapply) |
 | **Lowe's** | Full Time - Scheduling Staffing Admin - Day | Pompano Beach, FL 1792 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Pompano-Beach-FL-1792/Full-Time---Scheduling-Staffing-Admin---Day_JR-02736272?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Specialist - Millwork - Day | Anchorage, AK (S Ancorage) 1633 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Anchorage-AK-S-Ancorage-1633/Full-Time---Sales-Specialist---Millwork---Day_JR-02736236-1?utm_source=zapply) |
 | **Lowe's** | Operations ASM | Chicago, IL (Chicago-Brickyard)... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Chicago-IL-Chicago-Brickyard-1845/Operations-ASM_JR-02733028-1?utm_source=zapply) |
@@ -260,11 +260,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Verizon** | Asst Manager-Retail | 2701 Ming AVE, Bakersfield,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/2701-Ming-AVE-Bakersfield-California/Asst-Manager-Retail_R-1102227-2?utm_source=zapply) |
 | **Verizon** | Senior Associate - Regulatory Tax | Basking Ridge New Jersey | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Consultant-State-Regulatory-Tax-Compliance_R-1096868-2?utm_source=zapply) |
 | **Verizon** | Outside Plant Technician | Smithfield, Rhode Island | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Smithfield-Rhode-Island/Outside-Plant-Technician_R-1102574?utm_source=zapply) |
+| **AutoZone** | Commercial Driver – Part Time | Poway, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191741?utm_source=zapply) |
+| **AutoZone** | Part Sales Manager – Full Time | Poway, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191742?utm_source=zapply) |
 | **Hilton** | Concierge - Ka La\`i Waikiki beach | Honolulu, HI, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/221074?utm_source=zapply) |
 | **Hilton** | Overnight Parking Valet / Door Attendant (Casual) - Grand Wailea, A Waldorf Astoria Resort | Wailea, HI, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/223423?utm_source=zapply) |
 | **Hilton** | Security Officer (Full-Time - Midshift & Overnight) | West Palm Beach, FL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/227492?utm_source=zapply) |
-| **AutoZone** | Commercial Driver – Part Time | Poway, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191741?utm_source=zapply) |
-| **AutoZone** | Part Sales Manager – Full Time | Poway, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191742?utm_source=zapply) |
 | **UPS** | PT Hub Supervisor-2 | DES MOINES, Iowa | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046303EXTERNALENGLOBAL/PT-Hub-Supervisor-2?utm_source=zapply) |
 | **Albertsons** | Butcher Block Supervisor | Phoenix, AZ, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/768003?utm_source=zapply) |
 | **Albertsons** | Asian Cuisine Chef | Enumclaw, WA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/783799?utm_source=zapply) |
@@ -365,7 +365,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 23341 current opportunities from 17 companies**
+**🎯 23340 current opportunities from 17 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
