@@ -16,9 +16,9 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-19340-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5332-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
-  <img src="https://img.shields.io/badge/Companies-15-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-19417-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5345-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -96,6 +96,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
+| **TJX** | Seasonal Retail Sales Associate | Annapolis, Maryland | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ173663/Seasonal-Retail-Sales-Associate?utm_source=zapply) |
+| **TJX** | Temp Sales Associate PT | Riverview, Florida | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ164837/Temp-Sales-Associate-PT?utm_source=zapply) |
+| **TJX** | Homegoods Cashier | Hyannis, Massachusetts | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ173199/Homegoods-Cashier?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate - Womens Shoes, Green Acres - Part Time | Valley Stream, NY, United States | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833158?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate, Boca Raton Town Center - Full Time | Boca Raton, FL, United States | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833159?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate, Westfarms - Full Time | Farmington, CT, United States | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833157?utm_source=zapply) |
@@ -149,10 +152,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations Hiring both Overnight and Weekend Shifts  (T0589) | Chambersburg, PA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3001-Archer-Dr-ChambersburgPA-17202-7736/Full-Time-Hourly-Warehouse-Operations-Hiring-both-Overnight-and-Weekend-Shifts---T0589-_R0000482694?utm_source=zapply) |
 | **Albertsons** | Overnight Stocker | Lubbock, TX, United States | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806582?utm_source=zapply) |
+| **TJX** | Morning Stocking Associate | Bridgeville, Pennsylvania | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ176449/Morning-Stocking-Associate?utm_source=zapply) |
+| **Sysco** | Warehouse Order Selector - Night Shift | Freshpoint Denver | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Denver/Warehouse-Order-Selector---Night-Shift_R274471?utm_source=zapply) |
 | **Lowe's** | Part Time - Fulfillment Associate - Flexible | Keller, TX 1524 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Keller-TX-1524/Part-Time---Fulfillment-Associate---Flexible_JR-02731973-1?utm_source=zapply) |
 | **Lowe's** | Part Time - Fulfillment Associate - Flexible | Bellefontaine, OH 0009 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Bellefontaine-OH-0009/Part-Time---Fulfillment-Associate---Flexible_JR-02736265?utm_source=zapply) |
 | **Lowe's** | Part Time - Fulfillment Associate - Flexible | Omaha, NE (NW Omaha) 1520 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Omaha-NE-NW-Omaha-1520/Part-Time---Fulfillment-Associate---Flexible_JR-02736252?utm_source=zapply) |
-| **Sysco** | Warehouse Order Selector - Night Shift | Freshpoint Denver | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Denver/Warehouse-Order-Selector---Night-Shift_R274471?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector | Sysco Philadelphia-Home | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Philadelphia-Home-Office/Warehouse-Order-Selector_R276573?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector | Sysco Southeast Florida | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Southeast-Florida/Warehouse-Order-Selector_R266733?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate-2 | (USA) MD SALISBURY 06383 SAM'S CLUB | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MD-SALISBURY-06383-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-2_R-2746531?utm_source=zapply) |
@@ -223,15 +227,21 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Albertsons** | In-Store Shopper | Denver, CO, United States | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806583?utm_source=zapply) |
 | **Albertsons** | In-Store Shopper | Vista, CA, United States | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806585?utm_source=zapply) |
 | **Albertsons** | Meat - Seafood Clerk | Littleton, CO, United States | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806586?utm_source=zapply) |
+| **TJX** | Retail Merchandise Associate -Seasonal | Louisville, Kentucky | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ181845/Retail-Merchandise-Associate-Seasonal?utm_source=zapply) |
+| **TJX** | merchandise Associate | Dallas, Texas | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ176987/merchandise-Associate?utm_source=zapply) |
+| **TJX** | Coordinator | San Antonio, Texas | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ183888/Coordinator?utm_source=zapply) |
 | **Macy's** | Staffing Specialist, China Grove - Full Time | China Grove, NC, United States | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833164?utm_source=zapply) |
 | **Macy's** | Retail Selling Support Associate - Womens Clothing, SouthPark Mall - Part Time | Charlotte, NC, United States | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833160?utm_source=zapply) |
 | **Macy's** | Beauty Advisor - Estee Lauder, Burbank Town Center - Full Time | Burbank, CA, United States | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833165?utm_source=zapply) |
-| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual | Camarillo, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Camarillo-California/Mobile-Associate---Retail-Sales--Bilingual_REQ386890-1?utm_source=zapply) |
-| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual, Spanish | Canoga Park, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Canoga-Park-California/Mobile-Associate---Retail-Sales--Bilingual--Spanish_REQ386424-2?utm_source=zapply) |
-| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual Spanish | San Antonio, Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/San-Antonio-Texas/Mobile-Associate---Retail-Sales--Bilingual-Spanish_REQ379476-1?utm_source=zapply) |
+| **Sysco** | Router | Sysco Chicago | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Chicago/Router_R280420?utm_source=zapply) |
+| **Sysco** | Forklift Operator | Buckhead Atlanta | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Buckhead-Atlanta/Forklift-Operator_R279020?utm_source=zapply) |
+| **Sysco** | Maintenance Technician II | FreshPoint Oahu | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/FreshPoint-Oahu/Maintenance-Technician-II_R280014?utm_source=zapply) |
 | **Lowe's** | Full Time - Scheduling Staffing Admin - Day | Pompano Beach, FL 1792 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Pompano-Beach-FL-1792/Full-Time---Scheduling-Staffing-Admin---Day_JR-02736272?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Specialist - Millwork - Day | Anchorage, AK (S Ancorage) 1633 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Anchorage-AK-S-Ancorage-1633/Full-Time---Sales-Specialist---Millwork---Day_JR-02736236-1?utm_source=zapply) |
 | **Lowe's** | Operations ASM | Chicago, IL (Chicago-Brickyard)... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Chicago-IL-Chicago-Brickyard-1845/Operations-ASM_JR-02733028-1?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual | Camarillo, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Camarillo-California/Mobile-Associate---Retail-Sales--Bilingual_REQ386890-1?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual, Spanish | Canoga Park, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Canoga-Park-California/Mobile-Associate---Retail-Sales--Bilingual--Spanish_REQ386424-2?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual Spanish | San Antonio, Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/San-Antonio-Texas/Mobile-Associate---Retail-Sales--Bilingual-Spanish_REQ379476-1?utm_source=zapply) |
 | **CVS Health** | Call Center Representative - Leave of Absence (LOA) | RI Work from home | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Work-from-home/Call-Center-Representative---Leave-of-Absence--LOA-_R1124549?utm_source=zapply) |
 | **CVS Health** | Coordinator, Financial Reporting Analysis | OH Work from hom | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Coordinator--Financial-Reporting-Analysis_R1080792?utm_source=zapply) |
 | **CVS Health** | Designer, Enterprise Brand | RI - Woonsocket | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Designer--Enterprise-Brand_R1132346?utm_source=zapply) |
@@ -242,9 +252,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Target** | Target Security Specialist | 18700 Limestone Commercial... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/18700-Limestone-Commercial-DrSte-100-PflugervilleTX-78660-6545/Target-Security-Specialist_R0000484479-1?utm_source=zapply) |
 | **Target** | Target Security Specialist | North Attleboro, MA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1205-S-Washington-St-North-AttleboroMA-02760-6251/Target-Security-Specialist_R0000484321?utm_source=zapply) |
 | **Starbucks** | associate technical product manager - Oracle AP/AR | 2401 Utah Ave S #800, Seattle,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481081942302?utm_source=zapply) |
-| **Sysco** | Router | Sysco Chicago | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Chicago/Router_R280420?utm_source=zapply) |
-| **Sysco** | Forklift Operator | Buckhead Atlanta | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Buckhead-Atlanta/Forklift-Operator_R279020?utm_source=zapply) |
-| **Sysco** | Maintenance Technician II | FreshPoint Oahu | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/FreshPoint-Oahu/Maintenance-Technician-II_R280014?utm_source=zapply) |
 | **Starbucks** | machine operator I, 12-hour Rotating Shift | 11 Valencia Way, Augusta,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082704961?utm_source=zapply) |
 | **Sherwin-Williams** | Branch Wholesale Product Specialist | Aiken, SC, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631961?utm_source=zapply) |
 | **Kroger** | Asset Protection Security Specialist (HR) | Monroe, WA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/214542?utm_source=zapply) |
@@ -345,7 +352,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 19340 current opportunities from 15 companies**
+**🎯 19417 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
