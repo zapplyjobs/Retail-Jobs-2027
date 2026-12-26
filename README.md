@@ -215,8 +215,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Kroger** | Bakery/Deli Clerk | Cincinnati, OH, United States | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265392?utm_source=zapply) |
-| **TJX** | Seasonal | Fort Myers, Florida | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ164665/Seasonal?utm_source=zapply) |
+| **Kroger** | Bakery/Deli Clerk | Cincinnati, OH, United States | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265392?utm_source=zapply) |
+| **TJX** | Seasonal | Fort Myers, Florida | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ164665/Seasonal?utm_source=zapply) |
 | **Walmart** | Summer 2027 Corporate Intern: Rewards, Loyalty and Engagement- Last Mile Delivery | (USA) Together | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Platform-Stability---Defect-Prevention---Last-Mile-Delivery_R-2706199?utm_source=zapply) |
 | **Walmart** | Technician, Facility Services, HVAC-Refrigeration | (USA) MN ANDOVER 01999 WM SUPER | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MN-ANDOVER-01999-WM-SUPERCENTER/Technician--Facility-Services--HVAC-Refrigeration_R-2709359?utm_source=zapply) |
 | **Walmart** | Technician, Facility Services General Maintenance | (USA) MN MONTICELLO 03624 WM SUPER | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MN-MONTICELLO-03624-WM-SUPERCENTER/Technician--Facility-Services-General-Maintenance_R-2707247?utm_source=zapply) |
