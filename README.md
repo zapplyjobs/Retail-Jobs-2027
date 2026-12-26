@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-18519-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-18522-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5124-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-17-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -148,9 +148,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Walmart** | (USA) Overnight Stocking Coach, Non-Complex, Management | Salem, IL | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Salem-IL/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex--Management_R-2744451-2?utm_source=zapply) |
-| **Walmart** | Overnight Stocking Coach | (USA) TX GRAPEVINE 00266 WM SUPER | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-GRAPEVINE-00266-WM-SUPERCENTER/Overnight-Stocking-Coach_R-2746663-1?utm_source=zapply) |
-| **Walmart** | (USA) Overnight Stocking Coach, Non-Complex | (USA) TX IRVING 02649 WM SUPER | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-IRVING-02649-WM-SUPERCENTER/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex_R-2744344-2?utm_source=zapply) |
+| **Walmart** | (USA) Overnight Stocking Coach, Non-Complex, Management | Salem, IL | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Salem-IL/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex--Management_R-2744451-2?utm_source=zapply) |
+| **Walmart** | Overnight Stocking Coach | (USA) TX GRAPEVINE 00266 WM SUPER | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-GRAPEVINE-00266-WM-SUPERCENTER/Overnight-Stocking-Coach_R-2746663-1?utm_source=zapply) |
+| **Walmart** | (USA) Overnight Stocking Coach, Non-Complex | (USA) TX IRVING 02649 WM SUPER | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-IRVING-02649-WM-SUPERCENTER/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex_R-2744344-2?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations Hiring both Overnight and Weekend Shifts  (T0589) | Chambersburg, PA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3001-Archer-Dr-ChambersburgPA-17202-7736/Full-Time-Hourly-Warehouse-Operations-Hiring-both-Overnight-and-Weekend-Shifts---T0589-_R0000482694?utm_source=zapply) |
@@ -192,7 +192,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|----------|
 | **Walmart** | (USA) Member Team Lead | (USA) KS LENEXA 08208 SAM'S CLUB | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-KS-LENEXA-08208-SAMS-CLUB/XMLNAME--USA--Member-Team-Lead_R-2746799?utm_source=zapply) |
 | **Walmart** | (USA) Member Team Lead | Port Huron, MI | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Port-Huron-MI/XMLNAME--USA--Member-Team-Lead_R-2746729?utm_source=zapply) |
-| **Walmart** | Member Team Lead | (USA) WI MILWAUKEE 06324 SAM'S CLUB | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WI-MILWAUKEE-06324-SAMS-CLUB/Member-Team-Lead_R-2746044?utm_source=zapply) |
+| **Walmart** | (USA) Member Team Lead | Elmsford, NY | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Elmsford-NY/XMLNAME--USA--Member-Team-Lead_R-2746157?utm_source=zapply) |
 | **Albertsons** | United Express Assistant Manager | Amarillo, TX, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806100?utm_source=zapply) |
 | **Albertsons** | Produce Assistant Manager | Lubbock, TX, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806143?utm_source=zapply) |
 | **Albertsons** | 1467 Deli Assistant Manager | Bremerton, WA, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806221?utm_source=zapply) |
@@ -215,9 +215,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Walmart** | Personal Shopper - Sam's - PT | Katy, TX | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Personal-Shopper---Sam-s---PT_R-2725303?utm_source=zapply) |
-| **Walmart** | Tire & Battery Technician - Automotive | Katy, TX | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Tire---Battery-Technician---Automotive_R-2717585?utm_source=zapply) |
-| **Walmart** | (USA) Digital Coach | (USA) MI KALAMAZOO 05065 WM SUPER | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MI-KALAMAZOO-05065-WM-SUPERCENTER/XMLNAME--USA--Digital-Coach_R-2746677-1?utm_source=zapply) |
+| **Walmart** | Personal Shopper - Sam's - PT | Katy, TX | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Personal-Shopper---Sam-s---PT_R-2725303?utm_source=zapply) |
+| **Walmart** | Tire & Battery Technician - Automotive | Katy, TX | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Tire---Battery-Technician---Automotive_R-2717585?utm_source=zapply) |
+| **Walmart** | Vision Center Manager | (USA) MN WOODBURY 02643 WM SUPER | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MN-WOODBURY-02643-WM-SUPERCENTER/Vision-Center-Manager_R-2743232?utm_source=zapply) |
 | **TJX** | Seasonal Merchandise Associate | San Rafael, California | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ152309/Seasonal-Merchandise-Associate?utm_source=zapply) |
 | **TJX** | Retail Merchandise Associate | Daphne, Alabama | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ183048/Retail-Merchandise-Associate?utm_source=zapply) |
 | **TJX** | Seasonal Retail Associate | West Valley City, Utah | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ179225/Seasonal-Retail-Associate?utm_source=zapply) |
@@ -238,10 +238,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sysco** | Router | Sysco Chicago | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Chicago/Router_R280420?utm_source=zapply) |
 | **Sysco** | Forklift Operator | Buckhead Atlanta | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Buckhead-Atlanta/Forklift-Operator_R279020?utm_source=zapply) |
 | **Sysco** | Maintenance Technician II | FreshPoint Oahu | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/FreshPoint-Oahu/Maintenance-Technician-II_R280014?utm_source=zapply) |
+| **UPS** | BUFORD PT PRELOAD SUPERVISOR-6 | BUFORD, Georgia | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047432EXTERNALENGLOBAL/BUFORD-PT-PRELOAD-SUPERVISOR-6?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Full Time | Roswell, GA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191883?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Full Time | Ledgewood, NJ, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191884?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Part Time | Sherman, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191887?utm_source=zapply) |
-| **UPS** | BUFORD PT PRELOAD SUPERVISOR-6 | BUFORD, Georgia | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047432EXTERNALENGLOBAL/BUFORD-PT-PRELOAD-SUPERVISOR-6?utm_source=zapply) |
 | **Albertsons** | In-Store Shopper | Denver, CO, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806583?utm_source=zapply) |
 | **Albertsons** | In-Store Shopper | Vista, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806585?utm_source=zapply) |
 | **Albertsons** | Meat - Seafood Clerk | Littleton, CO, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806586?utm_source=zapply) |
@@ -352,7 +352,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 18519 current opportunities from 17 companies**
+**🎯 18522 current opportunities from 17 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
