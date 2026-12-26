@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-18522-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5124-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-18499-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5103-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-17-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -148,9 +148,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Walmart** | (USA) Overnight Stocking Coach, Non-Complex, Management | Salem, IL | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Salem-IL/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex--Management_R-2744451-2?utm_source=zapply) |
-| **Walmart** | Overnight Stocking Coach | (USA) TX GRAPEVINE 00266 WM SUPER | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-GRAPEVINE-00266-WM-SUPERCENTER/Overnight-Stocking-Coach_R-2746663-1?utm_source=zapply) |
-| **Walmart** | (USA) Overnight Stocking Coach, Non-Complex | (USA) TX IRVING 02649 WM SUPER | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-IRVING-02649-WM-SUPERCENTER/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex_R-2744344-2?utm_source=zapply) |
+| **Walmart** | (USA) Overnight Stocking Coach, Non-Complex, Management | Salem, IL | 29m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Salem-IL/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex--Management_R-2744451-2?utm_source=zapply) |
+| **Walmart** | Overnight Stocking Coach | (USA) TX GRAPEVINE 00266 WM SUPER | 29m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-GRAPEVINE-00266-WM-SUPERCENTER/Overnight-Stocking-Coach_R-2746663-1?utm_source=zapply) |
+| **Walmart** | (USA) Overnight Stocking Coach, Non-Complex | (USA) TX IRVING 02649 WM SUPER | 29m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-IRVING-02649-WM-SUPERCENTER/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex_R-2744344-2?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations Hiring both Overnight and Weekend Shifts  (T0589) | Chambersburg, PA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3001-Archer-Dr-ChambersburgPA-17202-7736/Full-Time-Hourly-Warehouse-Operations-Hiring-both-Overnight-and-Weekend-Shifts---T0589-_R0000482694?utm_source=zapply) |
@@ -215,9 +215,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Walmart** | Personal Shopper - Sam's - PT | Katy, TX | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Personal-Shopper---Sam-s---PT_R-2725303?utm_source=zapply) |
-| **Walmart** | Tire & Battery Technician - Automotive | Katy, TX | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Tire---Battery-Technician---Automotive_R-2717585?utm_source=zapply) |
-| **Walmart** | Vision Center Manager | (USA) MN WOODBURY 02643 WM SUPER | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MN-WOODBURY-02643-WM-SUPERCENTER/Vision-Center-Manager_R-2743232?utm_source=zapply) |
+| **Walmart** | Personal Shopper - Sam's - PT | Katy, TX | 29m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Personal-Shopper---Sam-s---PT_R-2725303?utm_source=zapply) |
+| **Walmart** | Tire & Battery Technician - Automotive | Katy, TX | 29m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Tire---Battery-Technician---Automotive_R-2717585?utm_source=zapply) |
+| **Walmart** | Vision Center Manager | (USA) MN WOODBURY 02643 WM SUPER | 29m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MN-WOODBURY-02643-WM-SUPERCENTER/Vision-Center-Manager_R-2743232?utm_source=zapply) |
 | **TJX** | Seasonal Merchandise Associate | San Rafael, California | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ152309/Seasonal-Merchandise-Associate?utm_source=zapply) |
 | **TJX** | Retail Merchandise Associate | Daphne, Alabama | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ183048/Retail-Merchandise-Associate?utm_source=zapply) |
 | **TJX** | Seasonal Retail Associate | West Valley City, Utah | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ179225/Seasonal-Retail-Associate?utm_source=zapply) |
@@ -352,7 +352,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 18522 current opportunities from 17 companies**
+**🎯 18499 current opportunities from 17 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
