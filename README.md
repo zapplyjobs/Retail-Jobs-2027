@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-18268-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4984-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-18379-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5034-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-17-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -98,7 +98,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|----------|
 | **TJX** | Retail Merchandising Assocaite | Ventura, California | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ153906/Retail-Merchandising-Assocaite?utm_source=zapply) |
 | **TJX** | Part time Merchandise Sales Associate | Tustin, California | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ175097/Part-time-Merchandise-Sales-Associate?utm_source=zapply) |
-| **TJX** | Retail Sales Associate | Union Gap, Washington | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ172639/Retail-Sales-Associate?utm_source=zapply) |
+| **TJX** | Seasonal Retail Sales Associate | Cherry Hill, New Jersey | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ158257/Seasonal-Retail-Sales-Associate?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate - Womens Shoes, Green Acres - Part Time | Valley Stream, NY, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833158?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate, Boca Raton Town Center - Full Time | Boca Raton, FL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833159?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate, Westfarms - Full Time | Farmington, CT, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833157?utm_source=zapply) |
@@ -218,10 +218,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | Personal Shopper - Sam's - PT | Katy, TX | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Personal-Shopper---Sam-s---PT_R-2725303?utm_source=zapply) |
 | **Walmart** | Tire & Battery Technician - Automotive | Katy, TX | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Tire---Battery-Technician---Automotive_R-2717585?utm_source=zapply) |
 | **Walmart** | Vision Center Manager | (USA) MN WOODBURY 02643 WM SUPER | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MN-WOODBURY-02643-WM-SUPERCENTER/Vision-Center-Manager_R-2743232?utm_source=zapply) |
-| **Hilton** | Utility Steward/Dishwasher - Hilton Boston Logan Airport | Boston, MA, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236186?utm_source=zapply) |
-| **TJX** | Seasonal Merchandise Associate | San Rafael, California | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ152309/Seasonal-Merchandise-Associate?utm_source=zapply) |
-| **TJX** | Retail Merchandise Associate | Daphne, Alabama | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ183048/Retail-Merchandise-Associate?utm_source=zapply) |
+| **TJX** | Seasonal | Fort Myers, Florida | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ164665/Seasonal?utm_source=zapply) |
+| **TJX** | Inventory | Atlanta, Georgia | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182976/Inventory?utm_source=zapply) |
 | **TJX** | Seasonal Retail Associate | West Valley City, Utah | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ179225/Seasonal-Retail-Associate?utm_source=zapply) |
+| **Hilton** | Utility Steward/Dishwasher - Hilton Boston Logan Airport | Boston, MA, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236186?utm_source=zapply) |
 | **Kroger** | Bakery/Deli Clerk | Cincinnati, OH, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265392?utm_source=zapply) |
 | **Target** | Visual Merchandiser - Houston, TX | Houston, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/8500-Main-St-HoustonTX-77025-2703/Visual-Merchandiser---Houston--TX_R0000480969?utm_source=zapply) |
 | **Target** | Human Resources Expert | Dardenne Prairie, MO | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/7955-Highway-N-Dardenne-PrairieMO-63368-7382/Human-Resources-Expert_R0000484414?utm_source=zapply) |
@@ -352,7 +352,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 18268 current opportunities from 17 companies**
+**🎯 18379 current opportunities from 17 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
