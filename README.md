@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17932-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17931-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5028-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -96,9 +96,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Sales Associate - Inside Lawn & Garden - Day | Ballwin, MO 1503 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Inside-Lawn---Garden---Day_JR-02736340?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736339?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736338?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Inside Lawn & Garden - Day | Ballwin, MO 1503 | 5m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Inside-Lawn---Garden---Day_JR-02736340?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 5m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736339?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 5m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736338?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | Cary, NC, United States | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191933?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Full Time | Coventry, RI, United States | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191934?utm_source=zapply) |
 | **Kroger** | FRONT END/COURTESY CLERK | Eugene, OR, United States | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/253264?utm_source=zapply) |
@@ -114,9 +114,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Macy's** | Retail Sales Associate, Springfield - VA - Full Time | Springfield, VA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833208?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate - Womens Shoes, Fresno Fashion Fair - Part Time | Fresno, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833197?utm_source=zapply) |
 | **Macy's** | Retail Merchandising Support Associate, Market Place - Part Time | Champaign, IL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833198?utm_source=zapply) |
+| **CVS Health** | Store Associate | NY - Smithtown | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---Smithtown/Store-Associate_R1140022?utm_source=zapply) |
+| **CVS Health** | Store Associate | NC - Elizabeth City | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NC---Elizabeth-City/Store-Associate_R1140037-1?utm_source=zapply) |
 | **CVS Health** | Store Associate | NY - Lindenhurst | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---Lindenhurst/Store-Associate_R1140140?utm_source=zapply) |
-| **CVS Health** | Store Associate | AL - Tuscaloosa | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AL---Tuscaloosa/Store-Associate_R1140134?utm_source=zapply) |
-| **CVS Health** | Store Associate | MS - Diberville | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MS---Diberville/Store-Associate_R1139620-1?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 730 15th St E, Tuscaloosa, Alabama | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/730-15th-St-E-Tuscaloosa-Alabama/Retail-Sales-Associate_R-1104238?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 4610 E Washington AVE, Madison,... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/4610-E-Washington-AVE-Madison-Wisconsin/Retail-Sales-Associate_R-1105245-2?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 5095 Kipling ST, Wheat Ridge,... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/5095-Kipling-ST-Wheat-Ridge-Colorado/Retail-Sales-Associate-Spanish-Bilingual_R-1100584-1?utm_source=zapply) |
@@ -214,8 +214,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Sales Specialist - ProServices - Day | San Antonio, TX (NW San... | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/San-Antonio-TX-NW-San-Antonio-1088/Full-Time---Sales-Specialist---ProServices---Day_JR-02734310-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Loader/Cart Associate - Day | Hilliard, OH (West Columbus) 0037 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hilliard-OH-West-Columbus-0037/Full-Time---Loader-Cart-Associate---Day_JR-02736309?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - ProServices - Day | San Antonio, TX (NW San... | 5m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/San-Antonio-TX-NW-San-Antonio-1088/Full-Time---Sales-Specialist---ProServices---Day_JR-02734310-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Loader/Cart Associate - Day | Hilliard, OH (West Columbus) 0037 | 5m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hilliard-OH-West-Columbus-0037/Full-Time---Loader-Cart-Associate---Day_JR-02736309?utm_source=zapply) |
 | **TJX** | INVENTORY ASSOCIATE | Houston, Texas | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ183220/INVENTORY-ASSOCIATE?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191930?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191931?utm_source=zapply) |
@@ -348,7 +348,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17932 current opportunities from 16 companies**
+**🎯 17931 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
