@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-18176-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-18178-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5012-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -96,16 +96,16 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Sales Associate - Outside Lawn & Garden - Day | Manassas, VA (N Manassas) 0397 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Manassas-VA-N-Manassas-0397/Full-Time---Sales-Associate---Outside-Lawn---Garden---Day_JR-02736306?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Inside Lawn & Garden - Day | Ballwin, MO 1503 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Inside-Lawn---Garden---Day_JR-02736340?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736339?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Inside Lawn & Garden - Day | Ballwin, MO 1503 | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Inside-Lawn---Garden---Day_JR-02736340?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736339?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736338?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | Cary, NC, United States | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191933?utm_source=zapply) |
 | **Kroger** | FRONT END/COURTESY CLERK | Eugene, OR, United States | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/253264?utm_source=zapply) |
 | **Albertsons** | Front End Entry Level | McMinnville, OR, United States | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806687?utm_source=zapply) |
-| **AutoZone** | Retail Sales Associate – Part Time | Edinburg, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191889?utm_source=zapply) |
-| **AutoZone** | Retail Sales Associate – Part Time | New Orleans International, LA,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191895?utm_source=zapply) |
 | **TJX** | merchandising available morning to night/weekend | Shelby Township, Michigan | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ180746/merchandising-available-morning-to-night-weekend?utm_source=zapply) |
 | **TJX** | Part time Merchandise Sales Associate | Tustin, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ175097/Part-time-Merchandise-Sales-Associate?utm_source=zapply) |
+| **AutoZone** | Retail Sales Associate – Part Time | Edinburg, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191889?utm_source=zapply) |
+| **AutoZone** | Retail Sales Associate – Part Time | New Orleans International, LA,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191895?utm_source=zapply) |
 | **TJX** | Seasonal Retail Sales Associate | San Angelo, Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ173644/Seasonal-Retail-Sales-Associate?utm_source=zapply) |
 | **Kroger** | Cashier | Cincinnati, OH, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/216761?utm_source=zapply) |
 | **Kroger** | Courtesy Clerk | Auburn, WA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/258310?utm_source=zapply) |
@@ -145,9 +145,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
-| **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
-| **Target** | Full Time Hourly Warehouse Operations Hiring both Overnight and Weekend Shifts  (T0589) | Chambersburg, PA | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3001-Archer-Dr-ChambersburgPA-17202-7736/Full-Time-Hourly-Warehouse-Operations-Hiring-both-Overnight-and-Weekend-Shifts---T0589-_R0000482694?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Hiring both Overnight and Weekend Shifts  (T0589) | Chambersburg, PA | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3001-Archer-Dr-ChambersburgPA-17202-7736/Full-Time-Hourly-Warehouse-Operations-Hiring-both-Overnight-and-Weekend-Shifts---T0589-_R0000482694?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Openings  (T0579) | Wilton, NY | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/129-North-Rd-WiltonNY-12831-1308/Full-Time-Hourly-Warehouse-Operations-Openings---T0579-_R0000482690?utm_source=zapply) |
 | **Albertsons** | Grocery Stocker (Day or Night) | Novato, CA, United States | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806685?utm_source=zapply) |
 | **Walmart** | (USA) Overnight Stocking Coach, Non-Complex, Management | Salem, IL | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Salem-IL/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex--Management_R-2744451-2?utm_source=zapply) |
 | **Walmart** | Overnight Stocking Coach | (USA) TX GRAPEVINE 00266 WM SUPER | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-GRAPEVINE-00266-WM-SUPERCENTER/Overnight-Stocking-Coach_R-2746663-1?utm_source=zapply) |
@@ -213,8 +213,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Loader/Cart Associate - Day | Hilliard, OH (West Columbus) 0037 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hilliard-OH-West-Columbus-0037/Full-Time---Loader-Cart-Associate---Day_JR-02736309?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Specialist - ProServices - Day | San Antonio, TX (NW San... | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/San-Antonio-TX-NW-San-Antonio-1088/Full-Time---Sales-Specialist---ProServices---Day_JR-02734310-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - ProServices - Day | San Antonio, TX (NW San... | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/San-Antonio-TX-NW-San-Antonio-1088/Full-Time---Sales-Specialist---ProServices---Day_JR-02734310-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Loader/Cart Associate - Day | Hilliard, OH (West Columbus) 0037 | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hilliard-OH-West-Columbus-0037/Full-Time---Loader-Cart-Associate---Day_JR-02736309?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191930?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191931?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Full Time | Cary, NC, United States | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191929?utm_source=zapply) |
@@ -234,13 +234,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Albertsons** | Meat - Seafood Clerk | Hereford, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/803134?utm_source=zapply) |
 | **Albertsons** | Retail Sales and Store Support | Amarillo, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/804213?utm_source=zapply) |
 | **Hilton** | Utility Steward/Dishwasher - Hilton Boston Logan Airport | Boston, MA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236186?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual | Camarillo, California | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Camarillo-California/Mobile-Associate---Retail-Sales--Bilingual_REQ386890-1?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual, Spanish | Canoga Park, California | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Canoga-Park-California/Mobile-Associate---Retail-Sales--Bilingual--Spanish_REQ386424-2?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual Spanish | San Antonio, Texas | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/San-Antonio-Texas/Mobile-Associate---Retail-Sales--Bilingual-Spanish_REQ379476-1?utm_source=zapply) |
 | **Lowe's** | Full Time - Scheduling Staffing Admin - Day | Pompano Beach, FL 1792 | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Pompano-Beach-FL-1792/Full-Time---Scheduling-Staffing-Admin---Day_JR-02736272?utm_source=zapply) |
 | **Verizon** | Asst Manager-Retail | 2701 Ming AVE, Bakersfield,... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/2701-Ming-AVE-Bakersfield-California/Asst-Manager-Retail_R-1102227-2?utm_source=zapply) |
 | **Verizon** | Senior Associate - Regulatory Tax | Basking Ridge New Jersey | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Consultant-State-Regulatory-Tax-Compliance_R-1096868-2?utm_source=zapply) |
 | **Verizon** | Outside Plant Technician | Smithfield, Rhode Island | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Smithfield-Rhode-Island/Outside-Plant-Technician_R-1102574?utm_source=zapply) |
-| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual | Camarillo, California | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Camarillo-California/Mobile-Associate---Retail-Sales--Bilingual_REQ386890-1?utm_source=zapply) |
-| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual, Spanish | Canoga Park, California | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Canoga-Park-California/Mobile-Associate---Retail-Sales--Bilingual--Spanish_REQ386424-2?utm_source=zapply) |
-| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual Spanish | San Antonio, Texas | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/San-Antonio-Texas/Mobile-Associate---Retail-Sales--Bilingual-Spanish_REQ379476-1?utm_source=zapply) |
 | **Sysco** | Router | Sysco Chicago | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Chicago/Router_R280420?utm_source=zapply) |
 | **Sysco** | Forklift Operator | Buckhead Atlanta | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Buckhead-Atlanta/Forklift-Operator_R279020?utm_source=zapply) |
 | **Sysco** | Maintenance Technician II | FreshPoint Oahu | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/FreshPoint-Oahu/Maintenance-Technician-II_R280014?utm_source=zapply) |
@@ -347,7 +347,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 18176 current opportunities from 16 companies**
+**🎯 18178 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
