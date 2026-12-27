@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17873-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4992-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17878-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4994-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -67,10 +67,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|----------|
 | **Albertsons** | Starbucks Barista | Colorado Springs, CO, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806694?utm_source=zapply) |
 | **Macy's** | Seasonal Starbucks Barista, NorthPark Center | Dallas, TX, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833328?utm_source=zapply) |
+| **Albertsons** | Starbucks Barista | Lakeside, AZ, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806664?utm_source=zapply) |
 | **Kroger** | STARBUCKS/BARISTA | Newport, OR, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/252995?utm_source=zapply) |
 | **Kroger** | Starbucks Barista | Cincinnati, OH, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265919?utm_source=zapply) |
 | **Kroger** | STARBUCKS/BARISTA | Coeur d Alene, ID, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266001?utm_source=zapply) |
-| **Albertsons** | Starbucks Barista | Lakeside, AZ, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806664?utm_source=zapply) |
 | **Albertsons** | Starbucks Barista | Denver, CO, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806584?utm_source=zapply) |
 | **Starbucks** | coffeehouse coach - Store #246, 30th & Arapahoe | 3033 Arapahoe, Boulder,... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082715330?utm_source=zapply) |
 | **Starbucks** | barista - Store# 54437, FLORIDA & PROMENADE, HEMET, CA | 4552 W Florida Ave, Hemet,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082721991?utm_source=zapply) |
@@ -96,14 +96,14 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
+| **Albertsons** | Front End Entry Level | Roseville, CA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806296?utm_source=zapply) |
+| **Albertsons** | Front End Entry Level | McMinnville, OR, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806687?utm_source=zapply) |
+| **Albertsons** | Front End Entry Level | Corinth, TX, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806697?utm_source=zapply) |
 | **Kroger** | FRONT END/COURTESY CLERK | Eugene, OR, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/253264?utm_source=zapply) |
 | **Kroger** | Cashier | Denver, CO, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/264827?utm_source=zapply) |
 | **Kroger** | FRONT END/CASHIER | Oregon City, OR, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265864?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | Cary, NC, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191933?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Full Time | Coventry, RI, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191934?utm_source=zapply) |
-| **Albertsons** | Front End Entry Level | Roseville, CA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806296?utm_source=zapply) |
-| **Albertsons** | Front End Entry Level | McMinnville, OR, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806687?utm_source=zapply) |
-| **Albertsons** | Front End Entry Level | Corinth, TX, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806697?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate, Smith Haven - Full Time | Lake Grove, NY, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833318?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate, Stonebriar Centre - Full Time | Frisco, TX, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833291?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate, Santa Ana Mainplace - Full Time | Santa Ana, CA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833350?utm_source=zapply) |
@@ -118,8 +118,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CVS Health** | Store Associate | CA - Ramona | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Ramona/Store-Associate_R1140125-1?utm_source=zapply) |
 | **Walmart** | Liquor Cashier | Davenport, FL | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Davenport-FL/Liquor-Cashier_R-2746689?utm_source=zapply) |
 | **Walmart** | (USA) Front End Coach | (USA) FL TAMPA 02740 WM SUPER | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-TAMPA-02740-WM-SUPERCENTER/XMLNAME--USA--Front-End-Coach_R-2746670?utm_source=zapply) |
-| **CVS Health** | store associate | IN - Bargersville | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IN---Bargersville/store-associate_R1140322?utm_source=zapply) |
-| **CVS Health** | Store Associate | MO - Hannibal | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MO---Hannibal/Store-Associate_R1137762?utm_source=zapply) |
+| **CVS Health** | Store Associate | NY - Lindenhurst | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---Lindenhurst/Store-Associate_R1140140?utm_source=zapply) |
+| **CVS Health** | Store Associate | AL - Tuscaloosa | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AL---Tuscaloosa/Store-Associate_R1140134?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 730 15th St E, Tuscaloosa, Alabama | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/730-15th-St-E-Tuscaloosa-Alabama/Retail-Sales-Associate_R-1104238?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 4610 E Washington AVE, Madison,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/4610-E-Washington-AVE-Madison-Wisconsin/Retail-Sales-Associate_R-1105245-2?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 5095 Kipling ST, Wheat Ridge,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/5095-Kipling-ST-Wheat-Ridge-Colorado/Retail-Sales-Associate-Spanish-Bilingual_R-1100584-1?utm_source=zapply) |
@@ -218,15 +218,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | (USA) Technician, Facility Services, HVAC-Refrigeration | (USA) NY BATAVIA 02088 WM SUPER | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NY-BATAVIA-02088-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--HVAC-Refrigeration_R-2677267?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, HVAC-Refrigeration | (USA) NY WILLIAMSVILLE 02355 WM... | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NY-WILLIAMSVILLE-02355-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--HVAC-Refrigeration_R-2677275?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Low Voltage-Licensed | Traverse City, MI | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Traverse-City-MI/XMLNAME--USA--Technician--Facility-Services--Low-Voltage-Licensed_R-2674396?utm_source=zapply) |
+| **Albertsons** | Deli Clerk | Tucson, AZ, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/802319?utm_source=zapply) |
+| **Albertsons** | Deli Clerk | Roseville, CA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806298?utm_source=zapply) |
+| **Albertsons** | In-Store Shopper | Roseville, CA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806299?utm_source=zapply) |
 | **Kroger** | Bakery/Deli Clerk | Denver, CO, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/264837?utm_source=zapply) |
 | **Kroger** | Grocery Clerk | Denver, CO, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/264867?utm_source=zapply) |
 | **Kroger** | Meat Clerk | Denver, CO, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/264870?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191930?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191931?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Full Time | Cary, NC, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191929?utm_source=zapply) |
-| **Albertsons** | Deli Clerk | Roseville, CA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806298?utm_source=zapply) |
-| **Albertsons** | In-Store Shopper | Roseville, CA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806299?utm_source=zapply) |
-| **Albertsons** | Scan Coordinator | Peabody, MA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806686?utm_source=zapply) |
 | **Macy's** | Asset Protection Detective, San Francisco Union Square - Full Time | San Francisco, CA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833351?utm_source=zapply) |
 | **Macy's** | Asset Protection Officer, Ala Moana Center - Part Time | Honolulu, HI, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833294?utm_source=zapply) |
 | **Macy's** | Asset Protection Detective, Concord Sunvalley - Full Time | Concord, CA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833347?utm_source=zapply) |
@@ -348,7 +348,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17873 current opportunities from 16 companies**
+**🎯 17878 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
