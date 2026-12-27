@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17973-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17967-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5030-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -118,8 +118,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | Liquor Cashier | Davenport, FL | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Davenport-FL/Liquor-Cashier_R-2746689?utm_source=zapply) |
 | **Walmart** | (USA) Front End Coach | (USA) FL TAMPA 02740 WM SUPER | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-TAMPA-02740-WM-SUPERCENTER/XMLNAME--USA--Front-End-Coach_R-2746670?utm_source=zapply) |
 | **Walmart** | (usa) Front End Coach | (USA) MD EASTON 01715 WAL-MART | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MD-EASTON-01715-WAL-MART/XMLNAME--usa--Front-End-Coach_R-2746204-1?utm_source=zapply) |
-| **CVS Health** | Store Associate | MO - Hannibal | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MO---Hannibal/Store-Associate_R1137762?utm_source=zapply) |
-| **CVS Health** | Store Associate | VA - Stafford | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Stafford/Store-Associate_R1140161?utm_source=zapply) |
+| **CVS Health** | Store Associate | NY - Staten Island | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---Staten-Island/Store-Associate_R1140139?utm_source=zapply) |
+| **CVS Health** | Store Associate Rx | MA - Franklin | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MA---Franklin/Store-Associate-Rx_R1139807?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 730 15th St E, Tuscaloosa, Alabama | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/730-15th-St-E-Tuscaloosa-Alabama/Retail-Sales-Associate_R-1104238?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 4610 E Washington AVE, Madison,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/4610-E-Washington-AVE-Madison-Wisconsin/Retail-Sales-Associate_R-1105245-2?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 5095 Kipling ST, Wheat Ridge,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/5095-Kipling-ST-Wheat-Ridge-Colorado/Retail-Sales-Associate-Spanish-Bilingual_R-1100584-1?utm_source=zapply) |
@@ -214,7 +214,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Deli Production Expert | Mason City, IA | 59m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3450-4th-St-SW-Mason-CityIA-50401-1572/Deli-Production-Expert_R0000483850?utm_source=zapply) |
+| **Target** | Deli Production Expert | Mason City, IA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3450-4th-St-SW-Mason-CityIA-50401-1572/Deli-Production-Expert_R0000483850?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191930?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191931?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Full Time | Cary, NC, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191929?utm_source=zapply) |
@@ -244,10 +244,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sysco** | Diesel Fleet Mechanic Technician II | Sysco Virginia  -  Main | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Virginia-----Main-Office/Diesel-Fleet-Mechanic-Technician-II_R265946-1?utm_source=zapply) |
 | **CVS Health** | Employee Assistance Program Work-life Customer Support Associate | IN Work from home | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IN---Work-from-home/Employee-Assistance-Program-Work-life-Customer-Support-Associate_R1111641?utm_source=zapply) |
 | **CVS Health** | A1A Service Supervisor | OH Work from hom | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/A1A-Service-Supervisor_R1075417-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Scheduling Staffing Admin - Day | Pompano Beach, FL 1792 | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Pompano-Beach-FL-1792/Full-Time---Scheduling-Staffing-Admin---Day_JR-02736272?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate - Retail Sales, Bilingual | Camarillo, California | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Camarillo-California/Mobile-Associate---Retail-Sales--Bilingual_REQ386890-1?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate - Retail Sales, Bilingual, Spanish | Canoga Park, California | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Canoga-Park-California/Mobile-Associate---Retail-Sales--Bilingual--Spanish_REQ386424-2?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate - Retail Sales, Bilingual Spanish | San Antonio, Texas | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/San-Antonio-Texas/Mobile-Associate---Retail-Sales--Bilingual-Spanish_REQ379476-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Scheduling Staffing Admin - Day | Pompano Beach, FL 1792 | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Pompano-Beach-FL-1792/Full-Time---Scheduling-Staffing-Admin---Day_JR-02736272?utm_source=zapply) |
 | **Target** | Visual Merchandiser - Houston, TX | Houston, TX | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/8500-Main-St-HoustonTX-77025-2703/Visual-Merchandiser---Houston--TX_R0000480969?utm_source=zapply) |
 | **Target** | Human Resources Expert | Dardenne Prairie, MO | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/7955-Highway-N-Dardenne-PrairieMO-63368-7382/Human-Resources-Expert_R0000484414?utm_source=zapply) |
 | **Verizon** | Senior Associate - Regulatory Tax | Basking Ridge New Jersey | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Consultant-State-Regulatory-Tax-Compliance_R-1096868-2?utm_source=zapply) |
@@ -348,7 +348,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17973 current opportunities from 16 companies**
+**🎯 17967 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
