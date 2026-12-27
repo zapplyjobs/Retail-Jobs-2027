@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-18068-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5037-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-18073-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5038-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -145,9 +145,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Full Time Hourly Warehouse Operations Openings (T0559) | Indianapolis, IN | 42m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/7551-W-Morris-St-IndianapolisIN-46231-1358/Full-Time-Hourly-Warehouse-Operations-Openings--T0559-_R0000482756?utm_source=zapply) |
-| **Target** | Full Time Hourly Warehouse Operations Openings (T0578) | Tyler, TX | 42m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/13786-County-Rd-433-TylerTX-75706-4106/Full-Time-Hourly-Warehouse-Operations-Openings--T0578-_R0000482747?utm_source=zapply) |
-| **Target** | Full Time Hourly Warehouse Operations Openings (T3806) | Rialto, CA | 42m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3105-N-Mango-Ave-RialtoCA-92377-4901/Full-Time-Hourly-Warehouse-Operations-Openings--T3806-_R0000482734?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Openings (T0559) | Indianapolis, IN | 48m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/7551-W-Morris-St-IndianapolisIN-46231-1358/Full-Time-Hourly-Warehouse-Operations-Openings--T0559-_R0000482756?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Openings (T0578) | Tyler, TX | 48m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/13786-County-Rd-433-TylerTX-75706-4106/Full-Time-Hourly-Warehouse-Operations-Openings--T0578-_R0000482747?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Openings (T3806) | Rialto, CA | 48m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3105-N-Mango-Ave-RialtoCA-92377-4901/Full-Time-Hourly-Warehouse-Operations-Openings--T3806-_R0000482734?utm_source=zapply) |
 | **Walmart** | Freight Flow Associate - FT | Katy, TX | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Freight-Flow-Associate---FT_R-2699819?utm_source=zapply) |
 | **Albertsons** | Grocery Stocker (Day or Night) | Novato, CA, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806685?utm_source=zapply) |
 | **Albertsons** | Grocery Stocker | Plaistow, NH, United States | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806696?utm_source=zapply) |
@@ -214,7 +214,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Continuous Improvement Manager-Flow Center- Hampton GA | Hampton, GA | 42m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Site-Pkwy-HamptonGA-30228/Continuous-Improvement-Manager-Flow-Center--Hampton-GA_R0000479159?utm_source=zapply) |
+| **Target** | Continuous Improvement Manager-Flow Center- Hampton GA | Hampton, GA | 48m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Site-Pkwy-HamptonGA-30228/Continuous-Improvement-Manager-Flow-Center--Hampton-GA_R0000479159?utm_source=zapply) |
 | **Target** | Deli Production Expert | Mason City, IA | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3450-4th-St-SW-Mason-CityIA-50401-1572/Deli-Production-Expert_R0000483850?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, HVAC-Refrigeration | (USA) NY BATAVIA 02088 WM SUPER | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NY-BATAVIA-02088-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--HVAC-Refrigeration_R-2677267?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, HVAC-Refrigeration | (USA) NY WILLIAMSVILLE 02355 WM... | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NY-WILLIAMSVILLE-02355-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--HVAC-Refrigeration_R-2677275?utm_source=zapply) |
@@ -348,7 +348,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 18068 current opportunities from 16 companies**
+**🎯 18073 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
