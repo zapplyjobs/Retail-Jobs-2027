@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17928-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17940-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5027-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -106,9 +106,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736339?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736338?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | Edinburg, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191889?utm_source=zapply) |
+| **TJX** | Seasonal Sales Associate | Gilroy, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182163/Seasonal-Sales-Associate?utm_source=zapply) |
+| **TJX** | Retail Sales Associate (Seasonal) | Colorado Springs, Colorado | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ181946/Retail-Sales-Associate-Seasonal?utm_source=zapply) |
 | **TJX** | Seasonal Retail Sales Associate | San Angelo, Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ173644/Seasonal-Retail-Sales-Associate?utm_source=zapply) |
-| **TJX** | PT Front End/Register/Salesfloor Associate | San Jose, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ65836/PT-Front-End-Register-Salesfloor-Associate?utm_source=zapply) |
-| **TJX** | Retail Sales Associate | Plainville, Massachusetts | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ161993/Retail-Sales-Associate?utm_source=zapply) |
 | **Albertsons** | Front End Entry Level | Amarillo, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/801894?utm_source=zapply) |
 | **Albertsons** | Customer Service Clerk | Hereford, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/803130?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate, Springfield - VA - Full Time | Springfield, VA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833208?utm_source=zapply) |
@@ -214,7 +214,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Deli Production Expert | Mason City, IA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3450-4th-St-SW-Mason-CityIA-50401-1572/Deli-Production-Expert_R0000483850?utm_source=zapply) |
+| **Target** | Deli Production Expert | Mason City, IA | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3450-4th-St-SW-Mason-CityIA-50401-1572/Deli-Production-Expert_R0000483850?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191930?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191931?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Full Time | Cary, NC, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191929?utm_source=zapply) |
@@ -231,7 +231,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | Personal Shopper - Sam's - PT | Katy, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Personal-Shopper---Sam-s---PT_R-2725303?utm_source=zapply) |
 | **Walmart** | Tire & Battery Technician - Automotive | Katy, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Tire---Battery-Technician---Automotive_R-2717585?utm_source=zapply) |
 | **Walmart** | Vision Center Manager | (USA) MN WOODBURY 02643 WM SUPER | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MN-WOODBURY-02643-WM-SUPERCENTER/Vision-Center-Manager_R-2743232?utm_source=zapply) |
-| **TJX** | Seasonal Merchandise Associate (Temp) | Lake Worth, Florida | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ164156/Seasonal-Merchandise-Associate-Temp?utm_source=zapply) |
+| **TJX** | RETAIL Cleaning associate | State College, Pennsylvania | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ180710/RETAIL-Cleaning-associate?utm_source=zapply) |
 | **Hilton** | Utility Steward/Dishwasher - Hilton Boston Logan Airport | Boston, MA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236186?utm_source=zapply) |
 | **Macy's** | Beauty Advisor - Prestige Beauty, Kahala - Full Time | Honolulu, HI, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833205?utm_source=zapply) |
 | **Macy's** | At Your Service Center Associate, Victoria Gardens - Full Time | Rancho Cucamonga, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833199?utm_source=zapply) |
@@ -249,11 +249,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sysco** | Diesel Fleet Mechanic Technician II | Sysco Long Island  -  Home | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Long-Island-----Home-Office/Diesel-Fleet-Mechanic-Technician-II_R273575?utm_source=zapply) |
 | **Sysco** | Diesel Fleet Mechanic Technician I | Sysco Long Island  -  Home | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Long-Island-----Home-Office/Diesel-Fleet-Mechanic-Technician-I_R262179?utm_source=zapply) |
 | **Sysco** | Diesel Fleet Mechanic Technician II | Sysco Virginia  -  Main | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Virginia-----Main-Office/Diesel-Fleet-Mechanic-Technician-II_R265946-1?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual | Camarillo, California | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Camarillo-California/Mobile-Associate---Retail-Sales--Bilingual_REQ386890-1?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual, Spanish | Canoga Park, California | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Canoga-Park-California/Mobile-Associate---Retail-Sales--Bilingual--Spanish_REQ386424-2?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual Spanish | San Antonio, Texas | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/San-Antonio-Texas/Mobile-Associate---Retail-Sales--Bilingual-Spanish_REQ379476-1?utm_source=zapply) |
 | **Lowe's** | Full Time - Scheduling Staffing Admin - Day | Pompano Beach, FL 1792 | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Pompano-Beach-FL-1792/Full-Time---Scheduling-Staffing-Admin---Day_JR-02736272?utm_source=zapply) |
 | **Starbucks** | machine operator I, 12-hour Rotating Shift | 11 Valencia Way, Augusta,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082704961?utm_source=zapply) |
-| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual | Winter Park, Florida | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Winter-Park-Florida/Mobile-Associate---Retail-Sales--Bilingual_REQ386604?utm_source=zapply) |
-| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual | Winter Park, Florida | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Winter-Park-Florida/Mobile-Associate---Retail-Sales--Bilingual_REQ386603?utm_source=zapply) |
-| **T-Mobile** | Mobile Associate - Retail Sales | St. Petersburg, Florida | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/St-Petersburg-Florida/Mobile-Associate---Retail-Sales_REQ386159?utm_source=zapply) |
 | **Hilton** | Concierge - Ka La\`i Waikiki beach | Honolulu, HI, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/221074?utm_source=zapply) |
 | **Hilton** | Overnight Parking Valet / Door Attendant (Casual) - Grand Wailea, A Waldorf Astoria Resort | Wailea, HI, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/223423?utm_source=zapply) |
 | **Sherwin-Williams** | Branch Wholesale Product Specialist | Aiken, SC, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631961?utm_source=zapply) |
@@ -348,7 +348,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17928 current opportunities from 16 companies**
+**🎯 17940 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
