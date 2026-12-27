@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-18206-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5023-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-18224-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5025-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -114,9 +114,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Macy's** | Retail Sales Associate, Springfield - VA - Full Time | Springfield, VA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833208?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate - Womens Shoes, Fresno Fashion Fair - Part Time | Fresno, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833197?utm_source=zapply) |
 | **Macy's** | Retail Merchandising Support Associate, Market Place - Part Time | Champaign, IL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833198?utm_source=zapply) |
-| **CVS Health** | Store Associate | VA - Richmond | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Richmond/Store-Associate_R1139994?utm_source=zapply) |
-| **CVS Health** | Store Associate | NY - Smithtown | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---Smithtown/Store-Associate_R1140022?utm_source=zapply) |
-| **CVS Health** | Store Associate | NC - Elizabeth City | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NC---Elizabeth-City/Store-Associate_R1140037-1?utm_source=zapply) |
+| **CVS Health** | Store Associate | NY - Lindenhurst | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---Lindenhurst/Store-Associate_R1140140?utm_source=zapply) |
+| **CVS Health** | Store Associate | AL - Tuscaloosa | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AL---Tuscaloosa/Store-Associate_R1140134?utm_source=zapply) |
+| **CVS Health** | Store Associate | MS - Diberville | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MS---Diberville/Store-Associate_R1139620-1?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 730 15th St E, Tuscaloosa, Alabama | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/730-15th-St-E-Tuscaloosa-Alabama/Retail-Sales-Associate_R-1104238?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 4610 E Washington AVE, Madison,... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/4610-E-Washington-AVE-Madison-Wisconsin/Retail-Sales-Associate_R-1105245-2?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 5095 Kipling ST, Wheat Ridge,... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/5095-Kipling-ST-Wheat-Ridge-Colorado/Retail-Sales-Associate-Spanish-Bilingual_R-1100584-1?utm_source=zapply) |
@@ -145,13 +145,14 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
-| **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
-| **Target** | Full Time Hourly Warehouse Operations Hiring both Overnight and Weekend Shifts  (T0589) | Chambersburg, PA | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3001-Archer-Dr-ChambersburgPA-17202-7736/Full-Time-Hourly-Warehouse-Operations-Hiring-both-Overnight-and-Weekend-Shifts---T0589-_R0000482694?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Hiring both Overnight and Weekend Shifts  (T0589) | Chambersburg, PA | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3001-Archer-Dr-ChambersburgPA-17202-7736/Full-Time-Hourly-Warehouse-Operations-Hiring-both-Overnight-and-Weekend-Shifts---T0589-_R0000482694?utm_source=zapply) |
 | **Albertsons** | Grocery Stocker (Day or Night) | Novato, CA, United States | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806685?utm_source=zapply) |
 | **Walmart** | (USA) Overnight Stocking Coach, Non-Complex, Management | Salem, IL | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Salem-IL/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex--Management_R-2744451-2?utm_source=zapply) |
 | **Walmart** | Overnight Stocking Coach | (USA) TX GRAPEVINE 00266 WM SUPER | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-GRAPEVINE-00266-WM-SUPERCENTER/Overnight-Stocking-Coach_R-2746663-1?utm_source=zapply) |
 | **Walmart** | (USA) Overnight Stocking Coach, Non-Complex | (USA) TX IRVING 02649 WM SUPER | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-IRVING-02649-WM-SUPERCENTER/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex_R-2744344-2?utm_source=zapply) |
+| **TJX** | Overnight stocking/ processing | Las Vegas, Nevada | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ180800/Overnight-stocking-processing?utm_source=zapply) |
 | **Albertsons** | Overnight Stocker | Leadville, CO, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806592?utm_source=zapply) |
 | **Albertsons** | Overnight Stocker | Queen Creek, AZ, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806604?utm_source=zapply) |
 | **Lowe's** | Part Time - Fulfillment Associate - Flexible | Keller, TX 1524 | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Keller-TX-1524/Part-Time---Fulfillment-Associate---Flexible_JR-02731973-1?utm_source=zapply) |
@@ -215,6 +216,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|----------|
 | **Lowe's** | Full Time - Sales Specialist - ProServices - Day | San Antonio, TX (NW San... | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/San-Antonio-TX-NW-San-Antonio-1088/Full-Time---Sales-Specialist---ProServices---Day_JR-02734310-1?utm_source=zapply) |
 | **Lowe's** | Full Time - Loader/Cart Associate - Day | Hilliard, OH (West Columbus) 0037 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hilliard-OH-West-Columbus-0037/Full-Time---Loader-Cart-Associate---Day_JR-02736309?utm_source=zapply) |
+| **TJX** | INVENTORY ASSOCIATE | Houston, Texas | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ183220/INVENTORY-ASSOCIATE?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191930?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191931?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Full Time | Cary, NC, United States | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191929?utm_source=zapply) |
@@ -227,9 +229,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | Personal Shopper - Sam's - PT | Katy, TX | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Personal-Shopper---Sam-s---PT_R-2725303?utm_source=zapply) |
 | **Walmart** | Tire & Battery Technician - Automotive | Katy, TX | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Tire---Battery-Technician---Automotive_R-2717585?utm_source=zapply) |
 | **Walmart** | Vision Center Manager | (USA) MN WOODBURY 02643 WM SUPER | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MN-WOODBURY-02643-WM-SUPERCENTER/Vision-Center-Manager_R-2743232?utm_source=zapply) |
-| **TJX** | Seasonal Merchandise Associate | Tucker, Georgia | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ183293/Seasonal-Merchandise-Associate?utm_source=zapply) |
-| **TJX** | Temporary Merchandise Associate | Las Cruces, New Mexico | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182479/Temporary-Merchandise-Associate?utm_source=zapply) |
-| **TJX** | Temporary Associate | Portland, Oregon | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ180143/Temporary-Associate?utm_source=zapply) |
+| **TJX** | Part-Time Backroom Associate 6am-1pm | Alexander City, Alabama | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ159216/Part-Time-Backroom-Associate-6am-1pm?utm_source=zapply) |
+| **TJX** | Retail Merchandise Associate | Daphne, Alabama | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ183048/Retail-Merchandise-Associate?utm_source=zapply) |
 | **Macy's** | Beauty Advisor - Prestige Beauty, Kahala - Full Time | Honolulu, HI, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833205?utm_source=zapply) |
 | **Macy's** | At Your Service Center Associate, Victoria Gardens - Full Time | Rancho Cucamonga, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833199?utm_source=zapply) |
 | **Macy's** | Asset Protection Detective, Westfield Valley Fair - Part Time | Santa Clara, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833202?utm_source=zapply) |
@@ -347,7 +348,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 18206 current opportunities from 16 companies**
+**🎯 18224 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
