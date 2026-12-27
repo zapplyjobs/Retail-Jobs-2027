@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-18193-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17914-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5026-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -96,9 +96,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Sales Associate - Inside Lawn & Garden - Day | Ballwin, MO 1503 | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Inside-Lawn---Garden---Day_JR-02736340?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736339?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736338?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Inside Lawn & Garden - Day | Ballwin, MO 1503 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Inside-Lawn---Garden---Day_JR-02736340?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736339?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736338?utm_source=zapply) |
 | **Kroger** | FRONT END/COURTESY CLERK | Eugene, OR, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/253264?utm_source=zapply) |
 | **Albertsons** | Front End Entry Level | McMinnville, OR, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806687?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | Cary, NC, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191933?utm_source=zapply) |
@@ -214,8 +214,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Sales Specialist - ProServices - Day | San Antonio, TX (NW San... | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/San-Antonio-TX-NW-San-Antonio-1088/Full-Time---Sales-Specialist---ProServices---Day_JR-02734310-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Loader/Cart Associate - Day | Hilliard, OH (West Columbus) 0037 | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hilliard-OH-West-Columbus-0037/Full-Time---Loader-Cart-Associate---Day_JR-02736309?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - ProServices - Day | San Antonio, TX (NW San... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/San-Antonio-TX-NW-San-Antonio-1088/Full-Time---Sales-Specialist---ProServices---Day_JR-02734310-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Loader/Cart Associate - Day | Hilliard, OH (West Columbus) 0037 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hilliard-OH-West-Columbus-0037/Full-Time---Loader-Cart-Associate---Day_JR-02736309?utm_source=zapply) |
 | **Kroger** | MEAT/MEAT CUTTER | Juneau, AK, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266008?utm_source=zapply) |
 | **Kroger** | GROCERY/CLERK | Coeur d Alene, ID, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266011?utm_source=zapply) |
 | **Kroger** | Overnight Grocery Foreman | Arvada, CO, United States | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266010?utm_source=zapply) |
@@ -348,7 +348,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 18193 current opportunities from 16 companies**
+**🎯 17914 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
