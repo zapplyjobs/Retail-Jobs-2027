@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-18011-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5049-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17931-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5010-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -118,8 +118,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CVS Health** | Store Associate | CA - Ramona | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Ramona/Store-Associate_R1140125-1?utm_source=zapply) |
 | **Walmart** | Liquor Cashier | Davenport, FL | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Davenport-FL/Liquor-Cashier_R-2746689?utm_source=zapply) |
 | **Walmart** | (USA) Front End Coach | (USA) FL TAMPA 02740 WM SUPER | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-TAMPA-02740-WM-SUPERCENTER/XMLNAME--USA--Front-End-Coach_R-2746670?utm_source=zapply) |
-| **CVS Health** | Store Associate | NY - Staten Island | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---Staten-Island/Store-Associate_R1140139?utm_source=zapply) |
-| **CVS Health** | Store Associate Rx | MA - Franklin | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MA---Franklin/Store-Associate-Rx_R1139807?utm_source=zapply) |
+| **CVS Health** | Store Associate | NY - Lindenhurst | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---Lindenhurst/Store-Associate_R1140140?utm_source=zapply) |
+| **CVS Health** | Store Associate | AL - Tuscaloosa | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AL---Tuscaloosa/Store-Associate_R1140134?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 730 15th St E, Tuscaloosa, Alabama | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/730-15th-St-E-Tuscaloosa-Alabama/Retail-Sales-Associate_R-1104238?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 4610 E Washington AVE, Madison,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/4610-E-Washington-AVE-Madison-Wisconsin/Retail-Sales-Associate_R-1105245-2?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 5095 Kipling ST, Wheat Ridge,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/5095-Kipling-ST-Wheat-Ridge-Colorado/Retail-Sales-Associate-Spanish-Bilingual_R-1100584-1?utm_source=zapply) |
@@ -214,7 +214,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Deli Production Expert | Mason City, IA | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3450-4th-St-SW-Mason-CityIA-50401-1572/Deli-Production-Expert_R0000483850?utm_source=zapply) |
+| **Target** | Deli Production Expert | Mason City, IA | 49m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3450-4th-St-SW-Mason-CityIA-50401-1572/Deli-Production-Expert_R0000483850?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, HVAC-Refrigeration | (USA) NY BATAVIA 02088 WM SUPER | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NY-BATAVIA-02088-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--HVAC-Refrigeration_R-2677267?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, HVAC-Refrigeration | (USA) NY WILLIAMSVILLE 02355 WM... | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NY-WILLIAMSVILLE-02355-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--HVAC-Refrigeration_R-2677275?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Low Voltage-Licensed | Traverse City, MI | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Traverse-City-MI/XMLNAME--USA--Technician--Facility-Services--Low-Voltage-Licensed_R-2674396?utm_source=zapply) |
@@ -348,7 +348,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 18011 current opportunities from 16 companies**
+**🎯 17931 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
