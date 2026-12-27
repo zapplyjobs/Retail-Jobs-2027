@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17947-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5028-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17940-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5027-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -73,9 +73,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Starbucks** | coffeehouse coach - Store #246, 30th & Arapahoe | 3033 Arapahoe, Boulder,... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082715330?utm_source=zapply) |
 | **Starbucks** | barista - Store# 54437, FLORIDA & PROMENADE, HEMET, CA | 4552 W Florida Ave, Hemet,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082721991?utm_source=zapply) |
 | **Starbucks** | barista - Store# 67589, VILLAGE AT HAWK POINTE | 1 Hawk Pointe Blvd, A,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082721826?utm_source=zapply) |
-| **Albertsons** | Starbucks Barista | Arlington, TX, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806477?utm_source=zapply) |
 | **Hilton** | Barista (Part-Time) | West Palm Beach, FL, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/233919?utm_source=zapply) |
 | **Hilton** | Supervisor, Slipstream Coffee Shop- Signia by Hilton Indianapolis | Indianapolis, IN, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236155?utm_source=zapply) |
+| **Albertsons** | Starbucks Barista | Arlington, TX, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806477?utm_source=zapply) |
 | **Macy's** | Seasonal Starbucks Barista, Deerbrook Mall | Humble, TX, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833047?utm_source=zapply) |
 | **Target** | Starbucks Barista (T1190) | North Attleboro, MA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1205-S-Washington-St-North-AttleboroMA-02760-6251/Starbucks-Barista--T1190-_R0000484407-1?utm_source=zapply) |
 | **Hilton** | Cafeteria Attendant (Full-Time) | West Palm Beach, FL, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236518?utm_source=zapply) |
@@ -105,10 +105,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lowe's** | Full Time - Sales Associate - Inside Lawn & Garden - Day | Ballwin, MO 1503 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Inside-Lawn---Garden---Day_JR-02736340?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736339?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736338?utm_source=zapply) |
-| **TJX** | Seasonal Retail Sales Associate | Elizabethtown, Kentucky | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ180199/Seasonal-Retail-Sales-Associate?utm_source=zapply) |
+| **TJX** | Seasonal Retail Sales Associate | San Angelo, Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ173644/Seasonal-Retail-Sales-Associate?utm_source=zapply) |
+| **TJX** | PT Front End/Register/Salesfloor Associate | San Jose, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ65836/PT-Front-End-Register-Salesfloor-Associate?utm_source=zapply) |
+| **TJX** | Retail Sales Associate | Plainville, Massachusetts | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ161993/Retail-Sales-Associate?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | Edinburg, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191889?utm_source=zapply) |
-| **TJX** | PT Seasonal Inventory day support retail sales associate | San Antonio, Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ176056/PT-Seasonal-Inventory-day-support-retail-sales-associate?utm_source=zapply) |
-| **TJX** | Temporary Retail Merchandise Sales Associate | Maryville, Missouri | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ173280/Temporary-Retail-Merchandise-Sales-Associate?utm_source=zapply) |
 | **Albertsons** | Front End Entry Level | Amarillo, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/801894?utm_source=zapply) |
 | **Albertsons** | Customer Service Clerk | Hereford, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/803130?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate, Springfield - VA - Full Time | Springfield, VA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833208?utm_source=zapply) |
@@ -152,9 +152,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | (USA) Overnight Stocking Coach, Non-Complex, Management | Salem, IL | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Salem-IL/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex--Management_R-2744451-2?utm_source=zapply) |
 | **Walmart** | Overnight Stocking Coach | (USA) TX GRAPEVINE 00266 WM SUPER | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-GRAPEVINE-00266-WM-SUPERCENTER/Overnight-Stocking-Coach_R-2746663-1?utm_source=zapply) |
 | **Walmart** | (USA) Overnight Stocking Coach, Non-Complex | (USA) TX IRVING 02649 WM SUPER | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-IRVING-02649-WM-SUPERCENTER/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex_R-2744344-2?utm_source=zapply) |
+| **TJX** | Overnight stocking/ processing | Las Vegas, Nevada | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ180800/Overnight-stocking-processing?utm_source=zapply) |
 | **Albertsons** | Overnight Stocker | Leadville, CO, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806592?utm_source=zapply) |
 | **Albertsons** | Overnight Stocker | Queen Creek, AZ, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806604?utm_source=zapply) |
-| **TJX** | Overnight stocking/ processing | Las Vegas, Nevada | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ180800/Overnight-stocking-processing?utm_source=zapply) |
 | **TJX** | Season Inventory and Stocking Associate | Greenville, North Carolina | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ175292/Season-Inventory-and-Stocking-Associate?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector | Sysco Philadelphia-Home | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Philadelphia-Home-Office/Warehouse-Order-Selector_R276573?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector | Sysco Southeast Florida | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Southeast-Florida/Warehouse-Order-Selector_R266733?utm_source=zapply) |
@@ -173,9 +173,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sherwin-Williams** | Warehouse Technician - 2nd Shift | Romeoville, IL, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631956?utm_source=zapply) |
 | **Sherwin-Williams** | Warehouse Technician - Weekend B Shift | Romeoville, IL, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631957?utm_source=zapply) |
 | **Sherwin-Williams** | Warehouse Technician - 3rd Shift | Andover, KS, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631968?utm_source=zapply) |
+| **Hilton** | Laundry Stocker - Hilton Waikoloa Village | Waikoloa, HI, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235999?utm_source=zapply) |
 | **Kroger** | Overnight Stocker | Beaumont, TX, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/245319?utm_source=zapply) |
 | **Kroger** | A.M. Frozen Stocker | Lake Charles, LA, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/245625?utm_source=zapply) |
-| **Hilton** | Laundry Stocker - Hilton Waikoloa Village | Waikoloa, HI, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235999?utm_source=zapply) |
 | **AutoZone** | Warehouse Associate | Danville, IL, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/189289?utm_source=zapply) |
 | **AutoZone** | Warehouse Associate | Providence Forge, VA, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/189079?utm_source=zapply) |
 | **TJX** | candidates for 6 am opening stocking in backroom Monday - Sunday morningsand weekends | Cambridge, Massachusetts | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ168549/candidates-for-6-am-opening-stocking-in-backroom-Monday-Sunday-morningsand-weekends?utm_source=zapply) |
@@ -231,8 +231,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | Personal Shopper - Sam's - PT | Katy, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Personal-Shopper---Sam-s---PT_R-2725303?utm_source=zapply) |
 | **Walmart** | Tire & Battery Technician - Automotive | Katy, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Katy-TX/Tire---Battery-Technician---Automotive_R-2717585?utm_source=zapply) |
 | **Walmart** | Vision Center Manager | (USA) MN WOODBURY 02643 WM SUPER | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MN-WOODBURY-02643-WM-SUPERCENTER/Vision-Center-Manager_R-2743232?utm_source=zapply) |
-| **TJX** | Temporary Merchandise Associate | Buford, Georgia | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ168992/Temporary-Merchandise-Associate?utm_source=zapply) |
 | **Hilton** | Utility Steward/Dishwasher - Hilton Boston Logan Airport | Boston, MA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236186?utm_source=zapply) |
+| **TJX** | Seasonal Merchandise Associate (Temp) | Lake Worth, Florida | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ164156/Seasonal-Merchandise-Associate-Temp?utm_source=zapply) |
 | **Macy's** | Beauty Advisor - Prestige Beauty, Kahala - Full Time | Honolulu, HI, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833205?utm_source=zapply) |
 | **Macy's** | At Your Service Center Associate, Victoria Gardens - Full Time | Rancho Cucamonga, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833199?utm_source=zapply) |
 | **Macy's** | Asset Protection Detective, Westfield Valley Fair - Part Time | Santa Clara, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833202?utm_source=zapply) |
@@ -348,7 +348,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17947 current opportunities from 16 companies**
+**🎯 17940 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
