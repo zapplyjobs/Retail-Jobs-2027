@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17927-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17928-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5027-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -96,19 +96,19 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
+| **AutoZone** | Retail Sales Associate – Part Time | Cary, NC, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191933?utm_source=zapply) |
+| **AutoZone** | Retail Sales Associate – Full Time | Coventry, RI, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191934?utm_source=zapply) |
 | **Kroger** | FRONT END/COURTESY CLERK | Eugene, OR, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/253264?utm_source=zapply) |
 | **Kroger** | Cashier | Denver, CO, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/264827?utm_source=zapply) |
 | **Kroger** | FRONT END/CASHIER | Oregon City, OR, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265864?utm_source=zapply) |
-| **AutoZone** | Retail Sales Associate – Part Time | Cary, NC, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191933?utm_source=zapply) |
-| **AutoZone** | Retail Sales Associate – Full Time | Coventry, RI, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191934?utm_source=zapply) |
 | **Albertsons** | Front End Entry Level | McMinnville, OR, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806687?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Associate - Inside Lawn & Garden - Day | Ballwin, MO 1503 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Inside-Lawn---Garden---Day_JR-02736340?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736339?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Associate - Flooring - Day | Ballwin, MO 1503 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ballwin-MO-1503/Full-Time---Sales-Associate---Flooring---Day_JR-02736338?utm_source=zapply) |
+| **AutoZone** | Retail Sales Associate – Part Time | Edinburg, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191889?utm_source=zapply) |
 | **TJX** | Seasonal Retail Sales Associate | San Angelo, Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ173644/Seasonal-Retail-Sales-Associate?utm_source=zapply) |
 | **TJX** | PT Front End/Register/Salesfloor Associate | San Jose, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ65836/PT-Front-End-Register-Salesfloor-Associate?utm_source=zapply) |
 | **TJX** | Retail Sales Associate | Plainville, Massachusetts | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ161993/Retail-Sales-Associate?utm_source=zapply) |
-| **AutoZone** | Retail Sales Associate – Part Time | Edinburg, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191889?utm_source=zapply) |
 | **Albertsons** | Front End Entry Level | Amarillo, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/801894?utm_source=zapply) |
 | **Albertsons** | Customer Service Clerk | Hereford, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/803130?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate, Springfield - VA - Full Time | Springfield, VA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833208?utm_source=zapply) |
@@ -214,14 +214,14 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Deli Production Expert | Mason City, IA | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3450-4th-St-SW-Mason-CityIA-50401-1572/Deli-Production-Expert_R0000483850?utm_source=zapply) |
+| **Target** | Deli Production Expert | Mason City, IA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3450-4th-St-SW-Mason-CityIA-50401-1572/Deli-Production-Expert_R0000483850?utm_source=zapply) |
+| **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191930?utm_source=zapply) |
+| **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191931?utm_source=zapply) |
+| **AutoZone** | Commercial Driver – Full Time | Cary, NC, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191929?utm_source=zapply) |
 | **Kroger** | Bakery/Deli Clerk | Denver, CO, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/264837?utm_source=zapply) |
 | **Kroger** | Grocery Clerk | Denver, CO, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/264867?utm_source=zapply) |
 | **Kroger** | Meat Clerk | Denver, CO, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/264870?utm_source=zapply) |
 | **TJX** | INVENTORY ASSOCIATE | Houston, Texas | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ183220/INVENTORY-ASSOCIATE?utm_source=zapply) |
-| **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191930?utm_source=zapply) |
-| **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191931?utm_source=zapply) |
-| **AutoZone** | Commercial Driver – Full Time | Cary, NC, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191929?utm_source=zapply) |
 | **TJX** | Retail Merchandise Associate | Coeur D Alene, Idaho | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ183268/Retail-Merchandise-Associate?utm_source=zapply) |
 | **Albertsons** | Scan Coordinator | Peabody, MA, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806686?utm_source=zapply) |
 | **Albertsons** | In-Store Shopper | McKinleyville, CA, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806688?utm_source=zapply) |
@@ -348,7 +348,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17927 current opportunities from 16 companies**
+**🎯 17928 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
