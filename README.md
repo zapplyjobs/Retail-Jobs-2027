@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17184-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17183-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4671-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -98,7 +98,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|----------|
 | **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking), Starbucks (T3386) | Denver, CO | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2490-S-Colorado-Blvd-DenverCO-80222-5907/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---Starbucks--T3386-_R0000474678?utm_source=zapply) |
 | **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking) (T3279) | Denver, CO | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1600-California-St-Ste-14-DenverCO-80202-3709/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---T3279-_R0000474283?utm_source=zapply) |
-| **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking) (T3403) | Denver, CO | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/93-N-Quebec-St-DenverCO-80230/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---T3403-_R0000474755?utm_source=zapply) |
+| **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking) (T3403) | Denver, CO | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/93-N-Quebec-St-DenverCO-80230/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---T3403-_R0000474755?utm_source=zapply) |
 | **Kroger** | Courtesy Clerk/Grocery Bagger | Richland, WA, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/249917?utm_source=zapply) |
 | **Kroger** | Cashier | Indianapolis, IN, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266148?utm_source=zapply) |
 | **Kroger** | Courtesy Clerk/Grocery Bagger | Sunbury, OH, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266153?utm_source=zapply) |
@@ -145,9 +145,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | GM and Food (General Merchandise, Closing, Fulfillment, Inbound, Food and Beverage ) (T0627) | Tukwila, WA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/301-Strander-Blvd-TukwilaWA-98188-2971/GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage----T0627-_R0000456930?utm_source=zapply) |
-| **Target** | GM and Food (General Merchandise, Closing, Fulfillment, Inbound, Food and Beverage , Food... | Seattle, WA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/302-NE-Northgate-Way-SeattleWA-98125-6047/GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T1284-_R0000460225?utm_source=zapply) |
-| **Target** | GM and Food (General Merchandise, Closing, Fulfillment, Inbound, Food and Beverage , Food... | Renton, WA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1215-N-Landing-Way-Renton-WA-98057-5521/GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food-and-Beverage---Food-Service--Starbucks---T2290-_R0000470781?utm_source=zapply) |
+| **Target** | 4am Inbound (Stocking) (T1967) | Trinity, FL | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Little-Rd-TrinityFL-34655-4420/XMLNAME-4am-Inbound--Stocking---T1967-_R0000484547?utm_source=zapply) |
+| **Target** | 4am Inbound (Stocking) (T0656) | Tampa, FL | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/13658-University-Plaza-St-TampaFL-33613-4649/XMLNAME-4am-Inbound--Stocking---T0656-_R0000484546-1?utm_source=zapply) |
+| **Target** | GM and Food (General Merchandise, Closing, Fulfillment, Inbound, Food & Beverage, Starbucks) (T2926) | Denver, CO | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/18191-E-56th-Ave-DenverCO-80249-9141/GM-and-Food--General-Merchandise--Closing--Fulfillment--Inbound--Food---Beverage--Starbucks---T2926-_R0000481283-1?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate-1 | (USA) FL CLEARWATER 06420 SAM'S... | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-CLEARWATER-06420-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-1_R-2747655?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate-2 | (USA) FL CLEARWATER 06420 SAM'S... | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-CLEARWATER-06420-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-2_R-2747654?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate | Midwest City, OK | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Midwest-City-OK/XMLNAME--USA--Freight-Flow-Associate_R-2747640?utm_source=zapply) |
@@ -175,8 +175,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sherwin-Williams** | Warehouse Technician - 2nd Shift | Romeoville, IL, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631956?utm_source=zapply) |
 | **Sherwin-Williams** | Warehouse Technician - Weekend B Shift | Romeoville, IL, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631957?utm_source=zapply) |
 | **Sherwin-Williams** | Warehouse Technician - 3rd Shift | Andover, KS, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631968?utm_source=zapply) |
-| **Kroger** | Overnight Stocker | Beaumont, TX, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/245319?utm_source=zapply) |
 | **Hilton** | Laundry Stocker - Hilton Waikoloa Village | Waikoloa, HI, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235999?utm_source=zapply) |
+| **Kroger** | Overnight Stocker | Beaumont, TX, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/245319?utm_source=zapply) |
 | **AutoZone** | Warehouse Associate | Danville, IL, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/189289?utm_source=zapply) |
 | **AutoZone** | Warehouse Associate | Providence Forge, VA, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/189079?utm_source=zapply) |
 
@@ -221,13 +221,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **T-Mobile** | Mobile Associate - Retail Sales | Laredo, Texas | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Laredo-Texas/Mobile-Associate---Retail-Sales_REQ387177-1?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate - Retail Sales | Laredo, Texas | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Laredo-Texas/Mobile-Associate---Retail-Sales_REQ387176-1?utm_source=zapply) |
 | **Starbucks** | plant logistics specialist, 3rd shift | 11 Valencia Way, Augusta,... | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082732979?utm_source=zapply) |
+| **Hilton** | Human Resources Coordinator - Hilton Minneapolis | Minneapolis, MN, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235329?utm_source=zapply) |
 | **Kroger** | GROCERY/CLERK | Renton, WA, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/250253?utm_source=zapply) |
 | **Kroger** | Bakery/Deli Clerk | Boise, ID, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/255375?utm_source=zapply) |
 | **Kroger** | Bakery/Deli Clerk | Fairbanks, AK, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/257019?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Part Time | Grand Forks, ND, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191946?utm_source=zapply) |
 | **AutoZone** | Commercial Specialist | Minot, ND, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191950?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Part Time | North Brunswick, NJ, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191954?utm_source=zapply) |
-| **Hilton** | Human Resources Coordinator - Hilton Minneapolis | Minneapolis, MN, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235329?utm_source=zapply) |
 | **UPS** | Automotive Journeyman Technician-CDL Required | MEBANE, North Carolina | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047028EXTERNALENGLOBAL/Automotive-Journeyman-Technician-CDL-Required?utm_source=zapply) |
 | **UPS** | Automotive Journeyman Technician | MEBANE, North Carolina | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047026EXTERNALENGLOBAL/Automotive-Journeyman-Technician?utm_source=zapply) |
 | **Albertsons** | Meat - Seafood Clerk | Honolulu, HI, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806822?utm_source=zapply) |
@@ -346,7 +346,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17184 current opportunities from 16 companies**
+**🎯 17183 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
