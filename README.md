@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-18466-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-5090-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17069-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4673-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -145,7 +145,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Kahului, HI 3279 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kahului-HI-3279/Full-Time---Receiver-Stocker---Overnight_JR-02736371?utm_source=zapply) |
+| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Kahului, HI 3279 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kahului-HI-3279/Full-Time---Receiver-Stocker---Overnight_JR-02736371?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations Hiring both Overnight and Weekend Shifts  (T0589) | Chambersburg, PA | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3001-Archer-Dr-ChambersburgPA-17202-7736/Full-Time-Hourly-Warehouse-Operations-Hiring-both-Overnight-and-Weekend-Shifts---T0589-_R0000482694?utm_source=zapply) |
@@ -201,8 +201,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sherwin-Williams** | Assistant Manager Trainee | Ankeny, IA, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2629158?utm_source=zapply) |
 | **CVS Health** | Outreach Executive Team Lead | AZ - Sun City | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Sun-City/Outreach-Executive-Team-Lead_R1127431?utm_source=zapply) |
 | **Sherwin-Williams** | Assistant Manager Trainee - Store 705779 | Westbrook, ME, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631392?utm_source=zapply) |
-| **Hilton** | Team Lead US OTC Hotel | Memphis, TN, United States | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/233890?utm_source=zapply) |
-| **Sherwin-Williams** | Assistant Manager Trainee | Airway Heights, WA, United States | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2628225?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -214,19 +212,19 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Welcome Coordinator | IL - Oak Park | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Oak-Park/Welcome-Coordinator_R1137538?utm_source=zapply) |
+| **CVS Health** | Welcome Coordinator | IL - Oak Park | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Oak-Park/Welcome-Coordinator_R1137538?utm_source=zapply) |
 | **Target** | Continuous Improvement Manager-Flow Center- Hampton GA | Hampton, GA | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Site-Pkwy-HamptonGA-30228/Continuous-Improvement-Manager-Flow-Center--Hampton-GA_R0000479159?utm_source=zapply) |
 | **Target** | Deli Production Expert | Mason City, IA | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3450-4th-St-SW-Mason-CityIA-50401-1572/Deli-Production-Expert_R0000483850?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, HVAC-Refrigeration | (USA) NY BATAVIA 02088 WM SUPER | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NY-BATAVIA-02088-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--HVAC-Refrigeration_R-2677267?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, HVAC-Refrigeration | (USA) NY WILLIAMSVILLE 02355 WM... | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NY-WILLIAMSVILLE-02355-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--HVAC-Refrigeration_R-2677275?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Low Voltage-Licensed | Traverse City, MI | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Traverse-City-MI/XMLNAME--USA--Technician--Facility-Services--Low-Voltage-Licensed_R-2674396?utm_source=zapply) |
+| **TJX** | Merchandise Associate | Hollister, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ181347/Merchandise-Associate?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191930?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Part Time | Cary, NC, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191931?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Full Time | Cary, NC, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191929?utm_source=zapply) |
 | **Albertsons** | Meat Manager Assistant | Laurel, MT, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/788864?utm_source=zapply) |
 | **Albertsons** | Retail Sales and Store Support | Truckee, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/796350?utm_source=zapply) |
 | **Albertsons** | Deli Clerk | Tucson, AZ, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/802319?utm_source=zapply) |
-| **TJX** | Merchandise Associate | Hollister, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ181347/Merchandise-Associate?utm_source=zapply) |
 | **Kroger** | SEAFOOD/CLERK | Tigard, OR, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/222013?utm_source=zapply) |
 | **Kroger** | CHEESE SHOP/MURRAY'S CHEESE | Tigard, OR, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/222493?utm_source=zapply) |
 | **Kroger** | Bakery/Deli Clerk | Derby, KS, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/231759?utm_source=zapply) |
@@ -348,7 +346,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 18466 current opportunities from 16 companies**
+**🎯 17069 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
