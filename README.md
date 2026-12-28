@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17188-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17186-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4692-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -127,8 +127,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sherwin-Williams** | Bilingual Multi-Location Customer Service Specialist (Spanish) | Baton Rouge, LA, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631965?utm_source=zapply) |
 | **Sherwin-Williams** | Bilingual Multi-Location Customer Service Specialist (Spanish) | Baton Rouge, LA, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631967?utm_source=zapply) |
 | **Sysco** | Customer Service Representative - SYGMA - Charlotte, NC | Sygma Carolina | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sygma-Carolina/Customer-Service-Representative---SYGMA---Charlotte--NC_R280116?utm_source=zapply) |
-| **Hilton** | In-Room Dining Cashier (Overnight, Part-Time) - Waldorf Astoria Orlando | Orlando, FL, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/232172?utm_source=zapply) |
 | **Sherwin-Williams** | Customer Service Specialist | Salisbury, NC, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2626765?utm_source=zapply) |
+| **Hilton** | In-Room Dining Cashier (Overnight, Part-Time) - Waldorf Astoria Orlando | Orlando, FL, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/232172?utm_source=zapply) |
 | **Hilton** | Food and Beverage Cashier (Graveyard, Part-Time) - Grand Wailea, A Waldorf Astoria Resort | Wailea, HI, United States | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235097?utm_source=zapply) |
 | **Hilton** | Food and Beverage Cashier (Casual, Part-Time) - Grand Wailea, A Waldorf Astoria Resort | Wailea, HI, United States | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235098?utm_source=zapply) |
 | **Target** | B2 Team Member Trainer | Upper Marlboro, MD | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/16070-Leeland-Rd-Upper-MarlboroMD-20774-8528/B2-Team-Member-Trainer_R0000479871?utm_source=zapply) |
@@ -145,9 +145,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Warehouse Worker - Food Distribution Center (T3712) | Sacramento, CA | 42m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/7450-Metro-Air-Pkwy-SacramentoCA-95837-9120/Warehouse-Worker---Food-Distribution-Center--T3712-_R0000482704?utm_source=zapply) |
-| **Target** | Full Time Hourly Warehouse Operations Openings (T0580) | Madison, AL | 42m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/6175-GREENBRIER-PKWY-NW-MadisonAL-35756-4431/Full-Time-Hourly-Warehouse-Operations-Openings--T0580-_R0000482698-1?utm_source=zapply) |
-| **Target** | Full Time Hourly Warehouse Worker Openings (T0590) | Cedar Falls, IA | 42m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2200-Viking-Rd-Cedar-FallsIA-50613-9526/Full-Time-Hourly-Warehouse-Worker-Openings--T0590-_R0000482688?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Openings (T0594) | Lugoff, SC | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/22-Corporate-Drive-LugoffSC-29078-8767/Full-Time-Hourly-Warehouse-Operations-Openings--T0594-_R0000482725?utm_source=zapply) |
+| **Target** | Warehouse Worker - Food Distribution Center (T3712) | Sacramento, CA | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/7450-Metro-Air-Pkwy-SacramentoCA-95837-9120/Warehouse-Worker---Food-Distribution-Center--T3712-_R0000482704?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Openings (T0580) | Madison, AL | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/6175-GREENBRIER-PKWY-NW-MadisonAL-35756-4431/Full-Time-Hourly-Warehouse-Operations-Openings--T0580-_R0000482698-1?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate-1 | (USA) FL CLEARWATER 06420 SAM'S... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-CLEARWATER-06420-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-1_R-2747655?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate-2 | (USA) FL CLEARWATER 06420 SAM'S... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-CLEARWATER-06420-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-2_R-2747654?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate | Midwest City, OK | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Midwest-City-OK/XMLNAME--USA--Freight-Flow-Associate_R-2747640?utm_source=zapply) |
@@ -171,10 +171,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Kroger** | GROCERY CLERK/Day Stocker | Avondale, AZ, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265856?utm_source=zapply) |
 | **CVS Health** | Fulfillment Packaging Assistant | NC - Raleigh | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NC---Raleigh/Fulfillment-Packaging-Assistant_R1122858?utm_source=zapply) |
 | **CVS Health** | General Warehouse - 1st Shift - PT | NY - Waverly | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---Waverly/General-Warehouse---1st-Shift---PT_R1138366?utm_source=zapply) |
-| **AutoZone** | Fulfillment Center Order Puller/Processor Full-Time | Memphis, TN, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191661?utm_source=zapply) |
 | **Sherwin-Williams** | Warehouse Technician - 2nd Shift | Romeoville, IL, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631956?utm_source=zapply) |
 | **Sherwin-Williams** | Warehouse Technician - Weekend B Shift | Romeoville, IL, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631957?utm_source=zapply) |
 | **Sherwin-Williams** | Warehouse Technician - 3rd Shift | Andover, KS, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631968?utm_source=zapply) |
+| **AutoZone** | Fulfillment Center Order Puller/Processor Full-Time | Memphis, TN, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191661?utm_source=zapply) |
 | **Hilton** | Laundry Stocker - Hilton Waikoloa Village | Waikoloa, HI, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235999?utm_source=zapply) |
 | **Kroger** | Overnight Stocker | Beaumont, TX, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/245319?utm_source=zapply) |
 | **AutoZone** | Warehouse Associate | Danville, IL, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/189289?utm_source=zapply) |
@@ -212,9 +212,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Target Security Specialist | Allentown, PA | 42m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1600-N-Cedar-Crest-Blvd-AllentownPA-18104-2318/Target-Security-Specialist_R0000484254?utm_source=zapply) |
-| **Target** | Inbound Expert | Norfolk, NE | 42m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1510-Market-Ln-NorfolkNE-68701-7328/Inbound-Expert_R0000484246?utm_source=zapply) |
-| **Target** | Target Security Specialist | Chubbuck, ID | 42m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4155-Yellowstone-Ave-ChubbuckID-83202-2385/Target-Security-Specialist_R0000484316?utm_source=zapply) |
+| **Target** | Target Security Specialist | Allentown, PA | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1600-N-Cedar-Crest-Blvd-AllentownPA-18104-2318/Target-Security-Specialist_R0000484254?utm_source=zapply) |
+| **Target** | Inbound Expert | Norfolk, NE | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1510-Market-Ln-NorfolkNE-68701-7328/Inbound-Expert_R0000484246?utm_source=zapply) |
+| **Target** | Target Security Specialist | Chubbuck, ID | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4155-Yellowstone-Ave-ChubbuckID-83202-2385/Target-Security-Specialist_R0000484316?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Food Equipment | Watertown, NY | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Watertown-NY/XMLNAME--USA--Technician--Facility-Services--Food-Equipment_R-2689309?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Food Equipment | (USA) OH MASON 01441 WM SUPER | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-OH-MASON-01441-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Food-Equipment_R-2690542?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Food Equipment | (USA) VA HAYMARKET 03077 WM SUPER | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-VA-HAYMARKET-03077-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Food-Equipment_R-2690841?utm_source=zapply) |
@@ -256,7 +256,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CVS Health** | Coordinator, Financial Reporting Analysis | OH Work from hom | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Coordinator--Financial-Reporting-Analysis_R1080792?utm_source=zapply) |
 | **Starbucks** | associate technical product manager - Oracle AP/AR | 2401 Utah Ave S #800, Seattle,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481081942302?utm_source=zapply) |
 | **CVS Health** | Employee Assistance Program Work-life Customer Support Associate | IN Work from home | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IN---Work-from-home/Employee-Assistance-Program-Work-life-Customer-Support-Associate_R1111641?utm_source=zapply) |
-| **Starbucks** | machine operator I, 12-hour Rotating Shift | 11 Valencia Way, Augusta,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082704961?utm_source=zapply) |
+| **Starbucks** | machine operator I, 12-hour Rotating Shift | 11 Valencia Way, Augusta,... | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082704961?utm_source=zapply) |
 | **Sherwin-Williams** | Branch Wholesale Product Specialist | Aiken, SC, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631961?utm_source=zapply) |
 | **Sherwin-Williams** | Bilingual Branch Wholesale Product Specialist (Spanish) | Pineville, NC, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2627215?utm_source=zapply) |
 | **Sherwin-Williams** | Batchmaker - 3rd Shift | South Holland, IL, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2628217?utm_source=zapply) |
@@ -346,7 +346,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17188 current opportunities from 16 companies**
+**🎯 17186 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
