@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17198-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4675-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17197-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4676-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Starbucks Barista (T1967) | Trinity, FL | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Little-Rd-TrinityFL-34655-4420/Starbucks-Barista--T1967-_R0000484549-1?utm_source=zapply) |
-| **Target** | Starbucks Barista (T0656) | Tampa, FL | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/13658-University-Plaza-St-TampaFL-33613-4649/Starbucks-Barista--T0656-_R0000484548?utm_source=zapply) |
+| **Target** | Starbucks Barista (T1967) | Trinity, FL | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Little-Rd-TrinityFL-34655-4420/Starbucks-Barista--T1967-_R0000484549-1?utm_source=zapply) |
+| **Target** | Starbucks Barista (T0656) | Tampa, FL | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/13658-University-Plaza-St-TampaFL-33613-4649/Starbucks-Barista--T0656-_R0000484548?utm_source=zapply) |
 | **Albertsons** | Starbucks Barista | Monument, CO, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806817?utm_source=zapply) |
 | **Target** | Starbucks Barista | San Jose, CA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/95-Holger-Way-San-JoseCA-95134-1377/Starbucks-Barista_R0000484509?utm_source=zapply) |
 | **Albertsons** | Starbucks Barista | Colorado Springs, CO, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806694?utm_source=zapply) |
@@ -96,15 +96,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking), Starbucks (T3386) | Denver, CO | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2490-S-Colorado-Blvd-DenverCO-80222-5907/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---Starbucks--T3386-_R0000474678?utm_source=zapply) |
-| **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking) (T3279) | Denver, CO | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1600-California-St-Ste-14-DenverCO-80202-3709/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---T3279-_R0000474283?utm_source=zapply) |
+| **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking), Starbucks (T3386) | Denver, CO | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2490-S-Colorado-Blvd-DenverCO-80222-5907/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---Starbucks--T3386-_R0000474678?utm_source=zapply) |
+| **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking) (T3279) | Denver, CO | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1600-California-St-Ste-14-DenverCO-80202-3709/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---T3279-_R0000474283?utm_source=zapply) |
 | **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking) (T3403) | Denver, CO | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/93-N-Quebec-St-DenverCO-80230/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---T3403-_R0000474755?utm_source=zapply) |
+| **Kroger** | Courtesy Clerk/Grocery Bagger | Richland, WA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/249917?utm_source=zapply) |
+| **Kroger** | LOGISTICS/TEAM MEMBER | KY, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265487?utm_source=zapply) |
+| **Kroger** | Cashier | Indianapolis, IN, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266148?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | Clio, MI, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191963?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Full Time | Clio, MI, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191962?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | Farmerville, LA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191968?utm_source=zapply) |
-| **Kroger** | Courtesy Clerk/Grocery Bagger | Richland, WA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/249917?utm_source=zapply) |
-| **Kroger** | Cashier | Indianapolis, IN, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266148?utm_source=zapply) |
-| **Kroger** | Courtesy Clerk/Grocery Bagger | Sunbury, OH, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266153?utm_source=zapply) |
 | **Albertsons** | Front End Entry Level | Bolingbrook, IL, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806816?utm_source=zapply) |
 | **Walmart** | (USA) Liquor Cashier | North Charleston, SC | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/North-Charleston-SC/XMLNAME--USA--Liquor-Cashier_R-2747196?utm_source=zapply) |
 | **TJX** | Cashier Part Time | South Plainfield, New Jersey | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ178276/Cashier-Part-Time?utm_source=zapply) |
@@ -145,9 +145,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | 4am Inbound (Stocking) (T2884) | Prosper, TX | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/401-Gates-Pkwy-ProsperTX-75078-3535/XMLNAME-4am-Inbound--Stocking---T2884-_R0000484550?utm_source=zapply) |
-| **Target** | 4am Inbound (Stocking) (T1967) | Trinity, FL | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Little-Rd-TrinityFL-34655-4420/XMLNAME-4am-Inbound--Stocking---T1967-_R0000484547?utm_source=zapply) |
-| **Target** | 4am Inbound (Stocking) (T0656) | Tampa, FL | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/13658-University-Plaza-St-TampaFL-33613-4649/XMLNAME-4am-Inbound--Stocking---T0656-_R0000484546-1?utm_source=zapply) |
+| **Target** | 4am Inbound (Stocking) (T2884) | Prosper, TX | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/401-Gates-Pkwy-ProsperTX-75078-3535/XMLNAME-4am-Inbound--Stocking---T2884-_R0000484550?utm_source=zapply) |
+| **Target** | 4am Inbound (Stocking) (T1967) | Trinity, FL | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Little-Rd-TrinityFL-34655-4420/XMLNAME-4am-Inbound--Stocking---T1967-_R0000484547?utm_source=zapply) |
+| **Target** | 4am Inbound (Stocking) (T0656) | Tampa, FL | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/13658-University-Plaza-St-TampaFL-33613-4649/XMLNAME-4am-Inbound--Stocking---T0656-_R0000484546-1?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate-1 | (USA) FL CLEARWATER 06420 SAM'S... | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-CLEARWATER-06420-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-1_R-2747655?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate-2 | (USA) FL CLEARWATER 06420 SAM'S... | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-CLEARWATER-06420-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-2_R-2747654?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate | Midwest City, OK | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Midwest-City-OK/XMLNAME--USA--Freight-Flow-Associate_R-2747640?utm_source=zapply) |
@@ -212,25 +212,25 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Food and Beverage, Starbucks, Deli, Bakery (T2052) | Denver, CO | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/7930-Northfield-Blvd-DenverCO-80238-3527/Food-and-Beverage---Food-Service--Starbucks--Deli--Bakery--T2052-_R0000468314?utm_source=zapply) |
-| **Target** | Food and Beverage , Starbucks, Deli, Bakery (T1806) | Glendale, CO | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4301-E-Virginia-Ave-GlendaleCO-80246-1510/Food-and-Beverage---Starbucks--Deli--Bakery--T1806-_R0000467043?utm_source=zapply) |
-| **Target** | Food and Beverage , Starbucks (T2786) | Seattle, WA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1401-2nd-Ave-SeattleWA-98101-2007/Food-and-Beverage---Starbucks--T2786-_R0000473062?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Specialist - Millwork - Day | Washington, PA 0671 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Washington-PA-0671/Full-Time---Sales-Specialist---Millwork---Day_JR-02735286-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Specialist - Flooring - Day | Richmond, VA (N Richmond) 0247 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Richmond-VA-N-Richmond-0247/Full-Time---Sales-Specialist---Flooring---Day_JR-02736389-1?utm_source=zapply) |
-| **CVS Health** | Palletizer - 1st Shift | MI - Novi | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MI---Novi/Palletizer-Distribution_R1133369?utm_source=zapply) |
+| **Target** | Food and Beverage, Starbucks, Deli, Bakery (T2052) | Denver, CO | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/7930-Northfield-Blvd-DenverCO-80238-3527/Food-and-Beverage---Food-Service--Starbucks--Deli--Bakery--T2052-_R0000468314?utm_source=zapply) |
+| **Target** | Food and Beverage , Starbucks, Deli, Bakery (T1806) | Glendale, CO | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4301-E-Virginia-Ave-GlendaleCO-80246-1510/Food-and-Beverage---Starbucks--Deli--Bakery--T1806-_R0000467043?utm_source=zapply) |
+| **Target** | Food and Beverage , Starbucks (T2786) | Seattle, WA | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1401-2nd-Ave-SeattleWA-98101-2007/Food-and-Beverage---Starbucks--T2786-_R0000473062?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - Millwork - Day | Washington, PA 0671 | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Washington-PA-0671/Full-Time---Sales-Specialist---Millwork---Day_JR-02735286-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - Flooring - Day | Richmond, VA (N Richmond) 0247 | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Richmond-VA-N-Richmond-0247/Full-Time---Sales-Specialist---Flooring---Day_JR-02736389-1?utm_source=zapply) |
+| **CVS Health** | Palletizer - 1st Shift | MI - Novi | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MI---Novi/Palletizer-Distribution_R1133369?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Food Equipment | Watertown, NY | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Watertown-NY/XMLNAME--USA--Technician--Facility-Services--Food-Equipment_R-2689309?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Food Equipment | (USA) OH MASON 01441 WM SUPER | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-OH-MASON-01441-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Food-Equipment_R-2690542?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Food Equipment | (USA) VA HAYMARKET 03077 WM SUPER | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-VA-HAYMARKET-03077-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Food-Equipment_R-2690841?utm_source=zapply) |
 | **Starbucks** | plant logistics specialist, 3rd shift | 11 Valencia Way, Augusta,... | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082732979?utm_source=zapply) |
 | **Hilton** | Human Resources Coordinator - Hilton Minneapolis | Minneapolis, MN, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235329?utm_source=zapply) |
+| **Kroger** | GROCERY/CLERK | Renton, WA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/250253?utm_source=zapply) |
+| **Kroger** | Bakery/Deli Clerk | Boise, ID, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/255375?utm_source=zapply) |
+| **Kroger** | Bakery/Deli Clerk | Fairbanks, AK, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/257019?utm_source=zapply) |
 | **TJX** | Merchandise Associate | Fort Lauderdale, Florida | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ173469/Merchandise-Associate?utm_source=zapply) |
 | **TJX** | Merchandise Associate | Jacksonville, Florida | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ174241/Merchandise-Associate?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Part Time | Grand Forks, ND, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191946?utm_source=zapply) |
 | **AutoZone** | Commercial Specialist | Minot, ND, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191950?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Part Time | North Brunswick, NJ, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/191954?utm_source=zapply) |
-| **Kroger** | GROCERY/CLERK | Renton, WA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/250253?utm_source=zapply) |
-| **Kroger** | Bakery/Deli Clerk | Boise, ID, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/255375?utm_source=zapply) |
-| **Kroger** | Bakery/Deli Clerk | Fairbanks, AK, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/257019?utm_source=zapply) |
 | **UPS** | Automotive Journeyman Technician-CDL Required | MEBANE, North Carolina | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047028EXTERNALENGLOBAL/Automotive-Journeyman-Technician-CDL-Required?utm_source=zapply) |
 | **UPS** | Automotive Journeyman Technician | MEBANE, North Carolina | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047026EXTERNALENGLOBAL/Automotive-Journeyman-Technician?utm_source=zapply) |
 | **Albertsons** | Meat - Seafood Clerk | Honolulu, HI, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806822?utm_source=zapply) |
@@ -346,7 +346,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17198 current opportunities from 16 companies**
+**🎯 17197 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
