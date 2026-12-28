@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17162-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4680-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17098-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4647-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Starbucks Barista (T1967) | Trinity, FL | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Little-Rd-TrinityFL-34655-4420/Starbucks-Barista--T1967-_R0000484549-1?utm_source=zapply) |
-| **Target** | Starbucks Barista (T0656) | Tampa, FL | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/13658-University-Plaza-St-TampaFL-33613-4649/Starbucks-Barista--T0656-_R0000484548?utm_source=zapply) |
+| **Target** | Starbucks Barista (T1967) | Trinity, FL | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Little-Rd-TrinityFL-34655-4420/Starbucks-Barista--T1967-_R0000484549-1?utm_source=zapply) |
+| **Target** | Starbucks Barista (T0656) | Tampa, FL | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/13658-University-Plaza-St-TampaFL-33613-4649/Starbucks-Barista--T0656-_R0000484548?utm_source=zapply) |
 | **Albertsons** | Starbucks Barista | Monument, CO, United States | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806817?utm_source=zapply) |
 | **Target** | Starbucks Barista | San Jose, CA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/95-Holger-Way-San-JoseCA-95134-1377/Starbucks-Barista_R0000484509?utm_source=zapply) |
 | **Macy's** | Seasonal Starbucks Barista, NorthPark Center | Dallas, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833328?utm_source=zapply) |
@@ -96,11 +96,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Head Cashier - Day | Waldorf, MD (Charles County) 0402 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Waldorf-MD-Charles-County-0402/Full-Time---Head-Cashier---Day_JR-02736006-1?utm_source=zapply) |
-| **Lowe's** | Part Time - Head Cashier - Flexible | Waldorf, MD (Charles County) 0402 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Waldorf-MD-Charles-County-0402/Part-Time---Head-Cashier---Flexible_JR-02736003-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Outside Lawn & Garden - Day | Warren, OH (Trumbull County) 0244 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Warren-OH-Trumbull-County-0244/Full-Time---Sales-Associate---Outside-Lawn---Garden---Day_JR-02736402?utm_source=zapply) |
 | **CVS Health** | Store Associate | PA - Wayne | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/PA---Wayne/Store-Associate_R1141244?utm_source=zapply) |
 | **CVS Health** | Store Associate - Overnight | CA - Aliso Viejo | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Aliso-Viejo/Store-Associate---Overnight_R1140770?utm_source=zapply) |
+| **Lowe's** | Full Time - Head Cashier - Day | Waldorf, MD (Charles County) 0402 | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Waldorf-MD-Charles-County-0402/Full-Time---Head-Cashier---Day_JR-02736006-1?utm_source=zapply) |
+| **Lowe's** | Part Time - Head Cashier - Flexible | Waldorf, MD (Charles County) 0402 | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Waldorf-MD-Charles-County-0402/Part-Time---Head-Cashier---Flexible_JR-02736003-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Outside Lawn & Garden - Day | Warren, OH (Trumbull County) 0244 | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Warren-OH-Trumbull-County-0244/Full-Time---Sales-Associate---Outside-Lawn---Garden---Day_JR-02736402?utm_source=zapply) |
 | **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking), Starbucks (T3386) | Denver, CO | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2490-S-Colorado-Blvd-DenverCO-80222-5907/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---Starbucks--T3386-_R0000474678?utm_source=zapply) |
 | **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking) (T3279) | Denver, CO | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1600-California-St-Ste-14-DenverCO-80202-3709/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---T3279-_R0000474283?utm_source=zapply) |
 | **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking) (T3403) | Denver, CO | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/93-N-Quebec-St-DenverCO-80230/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---T3403-_R0000474755?utm_source=zapply) |
@@ -145,11 +145,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Fulfillment Associate - Day | Wilkesboro, NC 0701 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Wilkesboro-NC-0701/Full-Time---Fulfillment-Associate---Day_JR-02735910-1?utm_source=zapply) |
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Pittsburgh, PA (Robinson... | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Pittsburgh-PA-Robinson-Township-1200/Part-Time---Fulfillment-Associate---Flexible_JR-02736392?utm_source=zapply) |
-| **Target** | 4am Inbound (Stocking) (T2884) | Prosper, TX | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/401-Gates-Pkwy-ProsperTX-75078-3535/XMLNAME-4am-Inbound--Stocking---T2884-_R0000484550?utm_source=zapply) |
-| **Target** | 4am Inbound (Stocking) (T1967) | Trinity, FL | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Little-Rd-TrinityFL-34655-4420/XMLNAME-4am-Inbound--Stocking---T1967-_R0000484547?utm_source=zapply) |
-| **Target** | 4am Inbound (Stocking) (T0656) | Tampa, FL | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/13658-University-Plaza-St-TampaFL-33613-4649/XMLNAME-4am-Inbound--Stocking---T0656-_R0000484546-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Fulfillment Associate - Day | Wilkesboro, NC 0701 | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Wilkesboro-NC-0701/Full-Time---Fulfillment-Associate---Day_JR-02735910-1?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Pittsburgh, PA (Robinson... | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Pittsburgh-PA-Robinson-Township-1200/Part-Time---Fulfillment-Associate---Flexible_JR-02736392?utm_source=zapply) |
+| **Target** | 4am Inbound (Stocking) (T2884) | Prosper, TX | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/401-Gates-Pkwy-ProsperTX-75078-3535/XMLNAME-4am-Inbound--Stocking---T2884-_R0000484550?utm_source=zapply) |
+| **Target** | 4am Inbound (Stocking) (T1967) | Trinity, FL | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Little-Rd-TrinityFL-34655-4420/XMLNAME-4am-Inbound--Stocking---T1967-_R0000484547?utm_source=zapply) |
+| **Target** | 4am Inbound (Stocking) (T0656) | Tampa, FL | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/13658-University-Plaza-St-TampaFL-33613-4649/XMLNAME-4am-Inbound--Stocking---T0656-_R0000484546-1?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate-1 | (USA) FL CLEARWATER 06420 SAM'S... | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-CLEARWATER-06420-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-1_R-2747655?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate-2 | (USA) FL CLEARWATER 06420 SAM'S... | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-CLEARWATER-06420-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-2_R-2747654?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate | Midwest City, OK | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Midwest-City-OK/XMLNAME--USA--Freight-Flow-Associate_R-2747640?utm_source=zapply) |
@@ -212,13 +212,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Loader/Cart Associate - Day | Delran, NJ 1670 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Delran-NJ-1670/Full-Time---Loader-Cart-Associate---Day_JR-02736396?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Specialist - Millwork - Day | Washington, PA 0671 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Washington-PA-0671/Full-Time---Sales-Specialist---Millwork---Day_JR-02735286-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Specialist - Flooring - Day | Richmond, VA (N Richmond) 0247 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Richmond-VA-N-Richmond-0247/Full-Time---Sales-Specialist---Flooring---Day_JR-02736389-1?utm_source=zapply) |
 | **CVS Health** | Palletizer - 1st Shift | MI - Novi | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MI---Novi/Palletizer-Distribution_R1133369?utm_source=zapply) |
-| **Target** | Food and Beverage, Starbucks, Deli, Bakery (T2052) | Denver, CO | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/7930-Northfield-Blvd-DenverCO-80238-3527/Food-and-Beverage---Food-Service--Starbucks--Deli--Bakery--T2052-_R0000468314?utm_source=zapply) |
-| **Target** | Food and Beverage , Starbucks, Deli, Bakery (T1806) | Glendale, CO | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4301-E-Virginia-Ave-GlendaleCO-80246-1510/Food-and-Beverage---Starbucks--Deli--Bakery--T1806-_R0000467043?utm_source=zapply) |
-| **Target** | Food and Beverage , Starbucks (T2786) | Seattle, WA | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1401-2nd-Ave-SeattleWA-98101-2007/Food-and-Beverage---Starbucks--T2786-_R0000473062?utm_source=zapply) |
+| **Lowe's** | Full Time - Loader/Cart Associate - Day | Delran, NJ 1670 | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Delran-NJ-1670/Full-Time---Loader-Cart-Associate---Day_JR-02736396?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - Millwork - Day | Washington, PA 0671 | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Washington-PA-0671/Full-Time---Sales-Specialist---Millwork---Day_JR-02735286-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - Flooring - Day | Richmond, VA (N Richmond) 0247 | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Richmond-VA-N-Richmond-0247/Full-Time---Sales-Specialist---Flooring---Day_JR-02736389-1?utm_source=zapply) |
+| **Target** | Food and Beverage, Starbucks, Deli, Bakery (T2052) | Denver, CO | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/7930-Northfield-Blvd-DenverCO-80238-3527/Food-and-Beverage---Food-Service--Starbucks--Deli--Bakery--T2052-_R0000468314?utm_source=zapply) |
+| **Target** | Food and Beverage , Starbucks, Deli, Bakery (T1806) | Glendale, CO | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4301-E-Virginia-Ave-GlendaleCO-80246-1510/Food-and-Beverage---Starbucks--Deli--Bakery--T1806-_R0000467043?utm_source=zapply) |
+| **Target** | Food and Beverage , Starbucks (T2786) | Seattle, WA | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1401-2nd-Ave-SeattleWA-98101-2007/Food-and-Beverage---Starbucks--T2786-_R0000473062?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Food Equipment | Watertown, NY | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Watertown-NY/XMLNAME--USA--Technician--Facility-Services--Food-Equipment_R-2689309?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Food Equipment | (USA) OH MASON 01441 WM SUPER | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-OH-MASON-01441-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Food-Equipment_R-2690542?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Food Equipment | (USA) VA HAYMARKET 03077 WM SUPER | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-VA-HAYMARKET-03077-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Food-Equipment_R-2690841?utm_source=zapply) |
@@ -346,7 +346,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17162 current opportunities from 16 companies**
+**🎯 17098 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
