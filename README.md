@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17183-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17178-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4671-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Starbucks Barista (T1967) | Trinity, FL | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Little-Rd-TrinityFL-34655-4420/Starbucks-Barista--T1967-_R0000484549-1?utm_source=zapply) |
-| **Target** | Starbucks Barista (T0656) | Tampa, FL | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/13658-University-Plaza-St-TampaFL-33613-4649/Starbucks-Barista--T0656-_R0000484548?utm_source=zapply) |
+| **Target** | Starbucks Barista (T1967) | Trinity, FL | 39m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Little-Rd-TrinityFL-34655-4420/Starbucks-Barista--T1967-_R0000484549-1?utm_source=zapply) |
+| **Target** | Starbucks Barista (T0656) | Tampa, FL | 39m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/13658-University-Plaza-St-TampaFL-33613-4649/Starbucks-Barista--T0656-_R0000484548?utm_source=zapply) |
 | **Albertsons** | Starbucks Barista | Monument, CO, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806817?utm_source=zapply) |
 | **Target** | Starbucks Barista | San Jose, CA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/95-Holger-Way-San-JoseCA-95134-1377/Starbucks-Barista_R0000484509?utm_source=zapply) |
 | **Albertsons** | Starbucks Barista | Colorado Springs, CO, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806694?utm_source=zapply) |
@@ -96,8 +96,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking), Starbucks (T3386) | Denver, CO | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2490-S-Colorado-Blvd-DenverCO-80222-5907/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---Starbucks--T3386-_R0000474678?utm_source=zapply) |
-| **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking) (T3279) | Denver, CO | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1600-California-St-Ste-14-DenverCO-80202-3709/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---T3279-_R0000474283?utm_source=zapply) |
+| **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking), Starbucks (T3386) | Denver, CO | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2490-S-Colorado-Blvd-DenverCO-80222-5907/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---Starbucks--T3386-_R0000474678?utm_source=zapply) |
+| **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking) (T3279) | Denver, CO | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1600-California-St-Ste-14-DenverCO-80202-3709/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---T3279-_R0000474283?utm_source=zapply) |
 | **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking) (T3403) | Denver, CO | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/93-N-Quebec-St-DenverCO-80230/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---T3403-_R0000474755?utm_source=zapply) |
 | **Kroger** | Courtesy Clerk/Grocery Bagger | Richland, WA, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/249917?utm_source=zapply) |
 | **Kroger** | Cashier | Indianapolis, IN, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266148?utm_source=zapply) |
@@ -145,9 +145,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | 4am Inbound (Stocking) (T2884) | Prosper, TX | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/401-Gates-Pkwy-ProsperTX-75078-3535/XMLNAME-4am-Inbound--Stocking---T2884-_R0000484550?utm_source=zapply) |
-| **Target** | 4am Inbound (Stocking) (T1967) | Trinity, FL | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Little-Rd-TrinityFL-34655-4420/XMLNAME-4am-Inbound--Stocking---T1967-_R0000484547?utm_source=zapply) |
-| **Target** | 4am Inbound (Stocking) (T0656) | Tampa, FL | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/13658-University-Plaza-St-TampaFL-33613-4649/XMLNAME-4am-Inbound--Stocking---T0656-_R0000484546-1?utm_source=zapply) |
+| **Target** | 4am Inbound (Stocking) (T2884) | Prosper, TX | 39m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/401-Gates-Pkwy-ProsperTX-75078-3535/XMLNAME-4am-Inbound--Stocking---T2884-_R0000484550?utm_source=zapply) |
+| **Target** | 4am Inbound (Stocking) (T1967) | Trinity, FL | 39m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Little-Rd-TrinityFL-34655-4420/XMLNAME-4am-Inbound--Stocking---T1967-_R0000484547?utm_source=zapply) |
+| **Target** | 4am Inbound (Stocking) (T0656) | Tampa, FL | 39m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/13658-University-Plaza-St-TampaFL-33613-4649/XMLNAME-4am-Inbound--Stocking---T0656-_R0000484546-1?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate-1 | (USA) FL CLEARWATER 06420 SAM'S... | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-CLEARWATER-06420-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-1_R-2747655?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate-2 | (USA) FL CLEARWATER 06420 SAM'S... | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-CLEARWATER-06420-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-2_R-2747654?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate | Midwest City, OK | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Midwest-City-OK/XMLNAME--USA--Freight-Flow-Associate_R-2747640?utm_source=zapply) |
@@ -212,15 +212,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Palletizer - 1st Shift | MI - Novi | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MI---Novi/Palletizer-Distribution_R1133369?utm_source=zapply) |
-| **Target** | Food and Beverage, Starbucks, Deli, Bakery (T2052) | Denver, CO | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/7930-Northfield-Blvd-DenverCO-80238-3527/Food-and-Beverage---Food-Service--Starbucks--Deli--Bakery--T2052-_R0000468314?utm_source=zapply) |
-| **Target** | Food and Beverage , Starbucks, Deli, Bakery (T1806) | Glendale, CO | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4301-E-Virginia-Ave-GlendaleCO-80246-1510/Food-and-Beverage---Starbucks--Deli--Bakery--T1806-_R0000467043?utm_source=zapply) |
-| **Target** | Food and Beverage , Starbucks (T2786) | Seattle, WA | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1401-2nd-Ave-SeattleWA-98101-2007/Food-and-Beverage---Starbucks--T2786-_R0000473062?utm_source=zapply) |
+| **CVS Health** | Palletizer - 1st Shift | MI - Novi | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MI---Novi/Palletizer-Distribution_R1133369?utm_source=zapply) |
+| **Target** | Food and Beverage, Starbucks, Deli, Bakery (T2052) | Denver, CO | 39m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/7930-Northfield-Blvd-DenverCO-80238-3527/Food-and-Beverage---Food-Service--Starbucks--Deli--Bakery--T2052-_R0000468314?utm_source=zapply) |
+| **Target** | Food and Beverage , Starbucks, Deli, Bakery (T1806) | Glendale, CO | 39m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4301-E-Virginia-Ave-GlendaleCO-80246-1510/Food-and-Beverage---Starbucks--Deli--Bakery--T1806-_R0000467043?utm_source=zapply) |
+| **Target** | Food and Beverage , Starbucks (T2786) | Seattle, WA | 39m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1401-2nd-Ave-SeattleWA-98101-2007/Food-and-Beverage---Starbucks--T2786-_R0000473062?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Food Equipment | Watertown, NY | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Watertown-NY/XMLNAME--USA--Technician--Facility-Services--Food-Equipment_R-2689309?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Food Equipment | (USA) OH MASON 01441 WM SUPER | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-OH-MASON-01441-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Food-Equipment_R-2690542?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Food Equipment | (USA) VA HAYMARKET 03077 WM SUPER | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-VA-HAYMARKET-03077-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Food-Equipment_R-2690841?utm_source=zapply) |
-| **T-Mobile** | Mobile Associate - Retail Sales | Laredo, Texas | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Laredo-Texas/Mobile-Associate---Retail-Sales_REQ387177-1?utm_source=zapply) |
-| **T-Mobile** | Mobile Associate - Retail Sales | Laredo, Texas | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Laredo-Texas/Mobile-Associate---Retail-Sales_REQ387176-1?utm_source=zapply) |
 | **Starbucks** | plant logistics specialist, 3rd shift | 11 Valencia Way, Augusta,... | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082732979?utm_source=zapply) |
 | **Hilton** | Human Resources Coordinator - Hilton Minneapolis | Minneapolis, MN, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235329?utm_source=zapply) |
 | **Kroger** | GROCERY/CLERK | Renton, WA, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/250253?utm_source=zapply) |
@@ -237,6 +235,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **TJX** | Seasonal Help | Porterville, California | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ181533/Seasonal-Help?utm_source=zapply) |
 | **TJX** | Temp Merchandise Associate | Commack, New York | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ177613/Temp-Merchandise-Associate?utm_source=zapply) |
 | **TJX** | Merchandise Associate | Jacksonville, Florida | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ174241/Merchandise-Associate?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales | Laredo, Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Laredo-Texas/Mobile-Associate---Retail-Sales_REQ387177-1?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales | Laredo, Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Laredo-Texas/Mobile-Associate---Retail-Sales_REQ387176-1?utm_source=zapply) |
 | **Lowe's** | Full Time - Back End Clerk - Day | Jacksonville, FL (S Central... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Jacksonville-FL-S-Central-Jacksonville-1842/Full-Time---Back-End-Clerk---Day_JR-02734769-1?utm_source=zapply) |
 | **Lowe's** | Part Time - Back End Clerk - Flexible | Jacksonville, FL (S... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Jacksonville-FL-S-Jacksonville-0502/Part-Time---Back-End-Clerk---Flexible_JR-02736373-1?utm_source=zapply) |
 | **CVS Health** | Welcome Coordinator | IL - Oak Park | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Oak-Park/Welcome-Coordinator_R1137538?utm_source=zapply) |
@@ -252,7 +252,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Verizon** | Senior Associate - Regulatory Tax | Basking Ridge New Jersey | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Consultant-State-Regulatory-Tax-Compliance_R-1096868-2?utm_source=zapply) |
 | **Verizon** | Outside Plant Technician | Smithfield, Rhode Island | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Smithfield-Rhode-Island/Outside-Plant-Technician_R-1102574?utm_source=zapply) |
 | **Verizon** | Asst Manager-Retail | 2701 Ming AVE, Bakersfield,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/2701-Ming-AVE-Bakersfield-California/Asst-Manager-Retail_R-1102227-2?utm_source=zapply) |
-| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual | Winter Park, Florida | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Winter-Park-Florida/Mobile-Associate---Retail-Sales--Bilingual_REQ386604?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales | Gulf Breeze, Florida | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Gulf-Breeze-Florida/Mobile-Associate---Retail-Sales_REQ386724-1?utm_source=zapply) |
 | **UPS** | BUFORD PT PRELOAD SUPERVISOR-6 | BUFORD, Georgia | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047432EXTERNALENGLOBAL/BUFORD-PT-PRELOAD-SUPERVISOR-6?utm_source=zapply) |
 | **CVS Health** | Coordinator, Financial Reporting Analysis | OH Work from hom | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Coordinator--Financial-Reporting-Analysis_R1080792?utm_source=zapply) |
 | **Starbucks** | associate technical product manager - Oracle AP/AR | 2401 Utah Ave S #800, Seattle,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481081942302?utm_source=zapply) |
@@ -346,7 +346,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17183 current opportunities from 16 companies**
+**🎯 17178 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
