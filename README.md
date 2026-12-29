@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17081-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4688-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17079-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4687-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Starbucks Barista | Redwood City, CA | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2485-El-Camino-Real-Redwood-CityCA-94063-2849/Starbucks-Barista_R0000484667?utm_source=zapply) |
+| **Target** | Starbucks Barista | Redwood City, CA | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2485-El-Camino-Real-Redwood-CityCA-94063-2849/Starbucks-Barista_R0000484667?utm_source=zapply) |
 | **Target** | Starbucks Barista | Hollister, CA | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1790-Airline-Hwy-HollisterCA-95023-5621/Starbucks-Barista_R0000484638?utm_source=zapply) |
 | **Target** | Starbucks Barista (T1967) | Trinity, FL | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Little-Rd-TrinityFL-34655-4420/Starbucks-Barista--T1967-_R0000484549-1?utm_source=zapply) |
 | **Kroger** | STARBUCKS/BARISTA | Brighton, MI, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266187?utm_source=zapply) |
@@ -96,8 +96,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Sales Associate - Internet Fulfillment - Day | Waipahu, HI 0119 | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Waipahu-HI-0119/Full-Time---Sales-Associate---Internet-Fulfillment---Day_JR-02737009?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Paint - Opening | Prosper, TX 3104 | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Prosper-TX-3104/Full-Time---Sales-Associate---Paint---Opening_JR-02737008?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Internet Fulfillment - Day | Waipahu, HI 0119 | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Waipahu-HI-0119/Full-Time---Sales-Associate---Internet-Fulfillment---Day_JR-02737009?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Paint - Opening | Prosper, TX 3104 | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Prosper-TX-3104/Full-Time---Sales-Associate---Paint---Opening_JR-02737008?utm_source=zapply) |
 | **Target** | Back Half Days Team Member Trainer | Elmhurst, IL | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/615-W-Lake-St-ElmhurstIL-60126-1409/Back-Half-Days-Team-Member-Trainer_R0000484264-1?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 6227 N Division St, Spokane,... | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/6227-N-Division-St-Spokane-Washington/Retail-Sales-Associate_R-1100811-1?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 2201 Louisiana Blvd NE,... | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/2201-Louisiana-Blvd-NE-Albuquerque-New-Mexico/Retail-Sales-Associate_R-1103998?utm_source=zapply) |
@@ -145,9 +145,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | 4am Inbound (Stocking) (T1253) | Homestead, PA | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/360-Waterfront-Dr-E-HomesteadPA-15120-5004/XMLNAME-4am-Inbound--Stocking---T1253-_R0000484688?utm_source=zapply) |
-| **Target** | 4am Inbound (Stocking) (T1828) | Bridgeport, WV | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2800-Meadowbrook-Mall-BridgeportWV-26330-9795/XMLNAME-4am-Inbound--Stocking---T1828-_R0000484687?utm_source=zapply) |
-| **Target** | 4am Inbound (Stocking) (T2375) | Bessemer, AL | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4889-Promenade-Pkwy-Bessemer-AL-35022-7305/XMLNAME-4am-Inbound--Stocking---T2375-_R0000484685?utm_source=zapply) |
+| **Target** | 4am Inbound (Stocking) (T1253) | Homestead, PA | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/360-Waterfront-Dr-E-HomesteadPA-15120-5004/XMLNAME-4am-Inbound--Stocking---T1253-_R0000484688?utm_source=zapply) |
+| **Target** | 4am Inbound (Stocking) (T1828) | Bridgeport, WV | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2800-Meadowbrook-Mall-BridgeportWV-26330-9795/XMLNAME-4am-Inbound--Stocking---T1828-_R0000484687?utm_source=zapply) |
+| **Target** | 4am Inbound (Stocking) (T2375) | Bessemer, AL | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4889-Promenade-Pkwy-Bessemer-AL-35022-7305/XMLNAME-4am-Inbound--Stocking---T2375-_R0000484685?utm_source=zapply) |
 | **Lowe's** | Full Time - Fulfillment Associate - Day | Ozark, MO 2226 | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Ozark-MO-2226/Full-Time---Fulfillment-Associate---Day_JR-02736776?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector - Day Shift | Freshpoint Dallas | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Dallas/Warehouse-Order-Selector---Day-Shift_R268177?utm_source=zapply) |
 | **Sysco** | Warehouse Clerk | Sysco Connecticut  -  Inwood  -... | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Connecticut-----Inwood-----Rocky-Hill/Warehouse-Clerk_R280114?utm_source=zapply) |
@@ -155,8 +155,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lowe's** | Full Time - Receiver/Stocker - Overnight | Fort Wayne, IN (N Ft Wayne) 1105 | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Fort-Wayne-IN-N-Ft-Wayne-1105/Full-Time---Receiver-Stocker---Overnight_JR-02736774-1?utm_source=zapply) |
 | **Lowe's** | Part Time - Fulfillment Associate - Flexible | West Hazleton, PA 0292 | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/West-Hazleton-PA-0292/Part-Time---Fulfillment-Associate---Flexible_JR-02736763?utm_source=zapply) |
 | **CVS Health** | General Warehouse- 2nd shift | NY - Waverly | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---Waverly/General-Warehouse--2nd-shift_R1141536?utm_source=zapply) |
-| **CVS Health** | General Warehouse - 2nd Shift | NY - Waverly | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---Waverly/General-Warehouse---2nd-Shift_R1141491?utm_source=zapply) |
-| **Sysco** | Warehouse Order Selector, Nights | Freshpoint Bix Produce | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Bix-Produce/Warehouse-Order-Selector--Nights_R280449?utm_source=zapply) |
+| **CVS Health** | General Warehouse - 2nd Shift | NY - Waverly | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---Waverly/General-Warehouse---2nd-Shift_R1141491?utm_source=zapply) |
+| **Sysco** | Warehouse Order Selector, Nights | Freshpoint Bix Produce | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Bix-Produce/Warehouse-Order-Selector--Nights_R280449?utm_source=zapply) |
 | **CVS Health** | Pharmacy Warehouse Associate- Materials D-Shift (Overnight Cycle Counting) | PA - Wilkes Barre | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/PA---Wilkes-Barre/Pharmacy-Warehouse-Associate--Materials-D-Shift--Overnight-Cycle-Counting-_R1089963?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate-1 | (USA) FL CLEARWATER 06420 SAM'S... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-CLEARWATER-06420-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-1_R-2747655?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate-2 | (USA) FL CLEARWATER 06420 SAM'S... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-CLEARWATER-06420-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-2_R-2747654?utm_source=zapply) |
@@ -213,9 +213,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Target Security Specialist | Spokane, WA | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/9770-N-Newport-Hwy-SpokaneWA-99218-1249/Target-Security-Specialist_R0000484607?utm_source=zapply) |
-| **Target** | Target Security Specialist | Bakersfield, CA | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2901-Ming-Ave-Bakersfield-CA-93304-4144/Target-Security-Specialist_R0000484627?utm_source=zapply) |
-| **Target** | Human Resources Expert | Morgan Hill, CA | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1061-Cochrane-Rd-Morgan-HillCA-95037-9305/Human-Resources-Expert_R0000484657?utm_source=zapply) |
+| **Target** | Target Security Specialist | Spokane, WA | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/9770-N-Newport-Hwy-SpokaneWA-99218-1249/Target-Security-Specialist_R0000484607?utm_source=zapply) |
+| **Target** | Target Security Specialist | Bakersfield, CA | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2901-Ming-Ave-Bakersfield-CA-93304-4144/Target-Security-Specialist_R0000484627?utm_source=zapply) |
+| **Target** | Human Resources Expert | Morgan Hill, CA | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1061-Cochrane-Rd-Morgan-HillCA-95037-9305/Human-Resources-Expert_R0000484657?utm_source=zapply) |
 | **Verizon** | Account Manager SMB- Business Sales | 1330 S Yuma Palms PKWY, Yuma,... | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/1330-S-Yuma-Palms-PKWY-Yuma-Arizona/Account-Manager-SMB--Business-Sales_R-1103385?utm_source=zapply) |
 | **Verizon** | Account Manager SMB- Business Sales | 2209 N Jackson St, Tullahoma,... | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/2209-N-Jackson-St-Tullahoma-Tennessee/Account-Manager-SMB--Business-Sales_R-1105238-1?utm_source=zapply) |
 | **Verizon** | Account Manager SMB- Business Sales | 1220 17th St, Miami Beach, Florida | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/1220-17th-St-Miami-Beach-Florida/Account-Manager-SMB--Business-Sales_R-1105236-1?utm_source=zapply) |
@@ -240,8 +240,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CVS Health** | Maintenance Mechanic | VA - Fredericksburg | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Fredericksburg/Maintenance-Mechanic_R1139345?utm_source=zapply) |
 | **CVS Health** | District Compliance Audit CA | Field-California | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Field-California/District-Compliance-Audit-CA_R1132174-1?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate, Store in Store - Retail Sales | Fresno, California | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Fresno-California/Mobile-Associate--Store-in-Store---Retail-Sales_REQ386673?utm_source=zapply) |
-| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual Spanish | Tampa, Florida | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Tampa-Florida/Mobile-Associate---Retail-Sales--Bilingual-Spanish_REQ386881-1?utm_source=zapply) |
-| **T-Mobile** | Mobile Associate, Store-in-Store - Retail Sales | Lutz, Florida | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Lutz-Florida/Mobile-Associate--Store-in-Store---Retail-Sales_REQ387080-2?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual Spanish | Tampa, Florida | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Tampa-Florida/Mobile-Associate---Retail-Sales--Bilingual-Spanish_REQ386881-1?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate, Store-in-Store - Retail Sales | Lutz, Florida | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Lutz-Florida/Mobile-Associate--Store-in-Store---Retail-Sales_REQ387080-2?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Specialist - Flooring - Day | Richmond, VA (Central Richmond)... | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Richmond-VA-Central-Richmond-1037/Full-Time---Sales-Specialist---Flooring---Day_JR-02736188-1?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Specialist - Flooring - Day | North Chesterfield, VA... | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/North-Chesterfield-VA-Midlothian-0113/Full-Time---Sales-Specialist---Flooring---Day_JR-02736429-1?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Specialist - Millwork - Day | North Chesterfield, VA... | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/North-Chesterfield-VA-Midlothian-0113/Full-Time---Sales-Specialist---Millwork---Day_JR-02735812-1?utm_source=zapply) |
@@ -347,7 +347,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17081 current opportunities from 16 companies**
+**🎯 17079 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
