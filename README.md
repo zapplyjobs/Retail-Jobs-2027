@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17077-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4686-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17074-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4684-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Starbucks Barista | Redwood City, CA | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2485-El-Camino-Real-Redwood-CityCA-94063-2849/Starbucks-Barista_R0000484667?utm_source=zapply) |
+| **Target** | Starbucks Barista | Redwood City, CA | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2485-El-Camino-Real-Redwood-CityCA-94063-2849/Starbucks-Barista_R0000484667?utm_source=zapply) |
 | **Target** | Starbucks Barista | Hollister, CA | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1790-Airline-Hwy-HollisterCA-95023-5621/Starbucks-Barista_R0000484638?utm_source=zapply) |
 | **Target** | Starbucks Barista (T1967) | Trinity, FL | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2900-Little-Rd-TrinityFL-34655-4420/Starbucks-Barista--T1967-_R0000484549-1?utm_source=zapply) |
 | **Kroger** | STARBUCKS/BARISTA | Brighton, MI, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266187?utm_source=zapply) |
@@ -96,7 +96,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Sales Associate - Paint - Opening | Prosper, TX 3104 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Prosper-TX-3104/Full-Time---Sales-Associate---Paint---Opening_JR-02737008?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Paint - Opening | Prosper, TX 3104 | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Prosper-TX-3104/Full-Time---Sales-Associate---Paint---Opening_JR-02737008?utm_source=zapply) |
 | **Target** | Back Half Days Team Member Trainer | Elmhurst, IL | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/615-W-Lake-St-ElmhurstIL-60126-1409/Back-Half-Days-Team-Member-Trainer_R0000484264-1?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 6227 N Division St, Spokane,... | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/6227-N-Division-St-Spokane-Washington/Retail-Sales-Associate_R-1100811-1?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 2201 Louisiana Blvd NE,... | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/2201-Louisiana-Blvd-NE-Albuquerque-New-Mexico/Retail-Sales-Associate_R-1103998?utm_source=zapply) |
@@ -116,9 +116,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **AutoZone** | Retail Sales Associate – Part Time | North Atlanta, GA, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/192406?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Full Time | North Atlanta, GA, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/192402?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | Salinas, CA, United States | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/192407?utm_source=zapply) |
-| **CVS Health** | Store Associate | TX - Houston | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Houston/Store-Associate_R1141369?utm_source=zapply) |
-| **CVS Health** | Store Associate | TX - League City | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---League-City/Store-Associate_R1141364?utm_source=zapply) |
-| **CVS Health** | Store Associate | PA - Richeyville | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/PA---Richeyville/Store-Associate_R1140775?utm_source=zapply) |
+| **CVS Health** | Store Associate | TX - Houston | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Houston/Store-Associate_R1141369?utm_source=zapply) |
+| **CVS Health** | Store Associate | TX - League City | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---League-City/Store-Associate_R1141364?utm_source=zapply) |
+| **CVS Health** | Store Associate | PA - Richeyville | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/PA---Richeyville/Store-Associate_R1140775?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Associate - Building Materials - Day | Findlay, OH 1045 | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Findlay-OH-1045/Full-Time---Sales-Associate---Building-Materials---Day_JR-02736773?utm_source=zapply) |
 | **TJX** | Seasonal sales associate | Nanuet, New York | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182130/Seasonal-sales-associate?utm_source=zapply) |
 | **Sherwin-Williams** | Bilingual Customer Service Specialist (Spanish) | Sandston, VA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2627029?utm_source=zapply) |
@@ -213,9 +213,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Human Resources Expert | Cleveland, OH | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3535-Steelyard-Dr-Cleveland-OH-44109-2387/Human-Resources-Expert_R0000484614-1?utm_source=zapply) |
-| **Target** | Target Security Specialist | 130 State Route 10,Ste 1 East... | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/130-State-Route-10Ste-1-East-HanoverNJ-07936-2103/Target-Security-Specialist_R0000484501-1?utm_source=zapply) |
-| **Target** | Target Security Specialist | Spokane, WA | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/9770-N-Newport-Hwy-SpokaneWA-99218-1249/Target-Security-Specialist_R0000484607?utm_source=zapply) |
+| **Target** | Human Resources Expert | Cleveland, OH | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3535-Steelyard-Dr-Cleveland-OH-44109-2387/Human-Resources-Expert_R0000484614-1?utm_source=zapply) |
+| **Target** | Target Security Specialist | 130 State Route 10,Ste 1 East... | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/130-State-Route-10Ste-1-East-HanoverNJ-07936-2103/Target-Security-Specialist_R0000484501-1?utm_source=zapply) |
+| **Target** | Target Security Specialist | Spokane, WA | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/9770-N-Newport-Hwy-SpokaneWA-99218-1249/Target-Security-Specialist_R0000484607?utm_source=zapply) |
 | **Verizon** | Account Manager SMB- Business Sales | 1330 S Yuma Palms PKWY, Yuma,... | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/1330-S-Yuma-Palms-PKWY-Yuma-Arizona/Account-Manager-SMB--Business-Sales_R-1103385?utm_source=zapply) |
 | **Verizon** | Account Manager SMB- Business Sales | 2209 N Jackson St, Tullahoma,... | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/2209-N-Jackson-St-Tullahoma-Tennessee/Account-Manager-SMB--Business-Sales_R-1105238-1?utm_source=zapply) |
 | **Verizon** | Account Manager SMB- Business Sales | 1220 17th St, Miami Beach, Florida | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/1220-17th-St-Miami-Beach-Florida/Account-Manager-SMB--Business-Sales_R-1105236-1?utm_source=zapply) |
@@ -347,7 +347,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17077 current opportunities from 16 companies**
+**🎯 17074 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
