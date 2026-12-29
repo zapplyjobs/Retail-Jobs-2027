@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17143-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4692-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17145-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4696-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -97,12 +97,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Cashier - Opening | Tampa, FL (Central Tampa) 0564 | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Tampa-FL-Central-Tampa-0564/Full-Time---Cashier---Opening_JR-02737076?utm_source=zapply) |
-| **Lowe's** | Part Time - Head Cashier - Flexible | Macon, GA 0546 | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Macon-GA-0546/Part-Time---Head-Cashier---Flexible_JR-02736733-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Building Materials - Closing | Abbeville, LA 3015 | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Abbeville-LA-3015/Full-Time---Sales-Associate---Building-Materials---Closing_JR-02737062?utm_source=zapply) |
-| **CVS Health** | Store Associate | CA - San Diego | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---San-Diego/Store-Associate_R1142037?utm_source=zapply) |
-| **CVS Health** | Store Associate Rx | TX - Terrell | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Terrell/Store-Associate-Rx_R1141870?utm_source=zapply) |
-| **CVS Health** | Store Associate | TX - Red Oak | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Red-Oak/Store-Associate_R1141792-1?utm_source=zapply) |
+| **CVS Health** | Store Associate | CA - Chula Vista | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Chula-Vista/Store-Associate_R1142040?utm_source=zapply) |
+| **CVS Health** | Store Associate | CA - San Diego | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---San-Diego/Store-Associate_R1142037?utm_source=zapply) |
+| **CVS Health** | Store Associate Rx | TX - Terrell | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Terrell/Store-Associate-Rx_R1141870?utm_source=zapply) |
+| **Lowe's** | Full Time - Cashier - Opening | Tampa, FL (Central Tampa) 0564 | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Tampa-FL-Central-Tampa-0564/Full-Time---Cashier---Opening_JR-02737076?utm_source=zapply) |
+| **Lowe's** | Part Time - Head Cashier - Flexible | Macon, GA 0546 | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Macon-GA-0546/Part-Time---Head-Cashier---Flexible_JR-02736733-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Building Materials - Closing | Abbeville, LA 3015 | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Abbeville-LA-3015/Full-Time---Sales-Associate---Building-Materials---Closing_JR-02737062?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | North Atlanta, GA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/192406?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Full Time | North Atlanta, GA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/192402?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | Salinas, CA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/192407?utm_source=zapply) |
@@ -145,9 +145,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Wilkes Barre, PA 0652 | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Wilkes-Barre-PA-0652/Part-Time---Fulfillment-Associate---Flexible_JR-02737078-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Fulfillment Associate - Day | Summerville, SC 0358 | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Summerville-SC-0358/Full-Time---Fulfillment-Associate---Day_JR-02737074?utm_source=zapply) |
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | West Bridgewater, MA 2752 | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/West-Bridgewater-MA-2752/Part-Time---Fulfillment-Associate---Flexible_JR-02737067-1?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Wilkes Barre, PA 0652 | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Wilkes-Barre-PA-0652/Part-Time---Fulfillment-Associate---Flexible_JR-02737078-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Fulfillment Associate - Day | Summerville, SC 0358 | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Summerville-SC-0358/Full-Time---Fulfillment-Associate---Day_JR-02737074?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | West Bridgewater, MA 2752 | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/West-Bridgewater-MA-2752/Part-Time---Fulfillment-Associate---Flexible_JR-02737067-1?utm_source=zapply) |
 | **Target** | Overnight Inbound (Stocking) (T2888) | Kaneohe, HI | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/46-056-Kamehameha-Hwy-KaneoheHI-96744-3755/Overnight-Inbound--Stocking---T2888-_R0000484703?utm_source=zapply) |
 | **Target** | 4am Inbound (Stocking) (T1933) | Fort Wayne, IN | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/6119-Stellhorn-Rd-Fort-WayneIN-46815-5357/XMLNAME-4am-Inbound--Stocking---T1933-_R0000484696?utm_source=zapply) |
 | **Target** | 4am Inbound (Stocking) (T1952) | Chesterfield, MO | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1272-Town-and-Country-Crossing-Dr-Chesterfield-MO-63017-0605/XMLNAME-4am-Inbound--Stocking---T1952-_R0000484695?utm_source=zapply) |
@@ -213,18 +213,17 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Sales Specialist - ProServices - Day | Port Orange, FL 0741 | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Port-Orange-FL-0741/Full-Time---Sales-Specialist---ProServices---Day_JR-02736946-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Specialist - Flooring - Day | Muskogee, OK 0124 | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Muskogee-OK-0124/Full-Time---Sales-Specialist---Flooring---Day_JR-02736986-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Specialist - Flooring - Day | Kathleen, GA (S Warner Robins) 2478 | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kathleen-GA-S-Warner-Robins-2478/Full-Time---Sales-Specialist---Flooring---Day_JR-02728937-1?utm_source=zapply) |
-| **CVS Health** | Rep I Clinical Support | MD - Work from home | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MD---Work-from-home/Rep-I-Clinical-Support_R1125902?utm_source=zapply) |
-| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual Spanish Preferred | Austin, Texas | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Austin-Texas/Mobile-Associate---Retail-Sales--Bilingual--Spanish-Preferred_REQ385550?utm_source=zapply) |
-| **CVS Health** | Truck Driver - CDL Class A   Starting at $35.79+/Hour | VA - Fredericksburg | 26m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Fredericksburg/Truck-Driver---CDL-Class-A---Starting-at--3579--Hour_R1142220?utm_source=zapply) |
+| **CVS Health** | Truck Driver - CDL Class A   Starting at $35.79+/Hour | VA - Fredericksburg | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Fredericksburg/Truck-Driver---CDL-Class-A---Starting-at--3579--Hour_R1142220?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - ProServices - Day | Port Orange, FL 0741 | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Port-Orange-FL-0741/Full-Time---Sales-Specialist---ProServices---Day_JR-02736946-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - Flooring - Day | Muskogee, OK 0124 | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Muskogee-OK-0124/Full-Time---Sales-Specialist---Flooring---Day_JR-02736986-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - Flooring - Day | Kathleen, GA (S Warner Robins) 2478 | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kathleen-GA-S-Warner-Robins-2478/Full-Time---Sales-Specialist---Flooring---Day_JR-02728937-1?utm_source=zapply) |
+| **T-Mobile** | Mobile Associate - Retail Sales, Bilingual Spanish Preferred | Austin, Texas | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Austin-Texas/Mobile-Associate---Retail-Sales--Bilingual--Spanish-Preferred_REQ385550?utm_source=zapply) |
 | **Target** | Target Security Specialist | Spokane, WA | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/9770-N-Newport-Hwy-SpokaneWA-99218-1249/Target-Security-Specialist_R0000484607?utm_source=zapply) |
 | **Target** | Target Security Specialist | Bakersfield, CA | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2901-Ming-Ave-Bakersfield-CA-93304-4144/Target-Security-Specialist_R0000484627?utm_source=zapply) |
 | **Target** | Human Resources Expert | Morgan Hill, CA | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1061-Cochrane-Rd-Morgan-HillCA-95037-9305/Human-Resources-Expert_R0000484657?utm_source=zapply) |
-| **Sysco** | Diesel Fleet Mechanic Technician II - SIGN ON BONUS UPTO $7,500 | Sysco Chicago | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Chicago/Diesel-Fleet-Mechanic-Technician-II---SIGN-ON-BONUS-UPTO--7-500_R268659?utm_source=zapply) |
-| **Sysco** | Facility Technician II - SIGN ON BONUS FOR NEW HIRES UPTO  $7,500 | Sysco Chicago | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Chicago/Facility-Technician-II_R223040?utm_source=zapply) |
-| **Sysco** | Refrigeration Technician III | Sysco Chicago | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Chicago/Refrigeration-Technician-III_R280188?utm_source=zapply) |
+| **Sysco** | Diesel Fleet Mechanic Technician II - SIGN ON BONUS UPTO $7,500 | Sysco Chicago | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Chicago/Diesel-Fleet-Mechanic-Technician-II---SIGN-ON-BONUS-UPTO--7-500_R268659?utm_source=zapply) |
+| **Sysco** | Facility Technician II - SIGN ON BONUS FOR NEW HIRES UPTO  $7,500 | Sysco Chicago | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Chicago/Facility-Technician-II_R223040?utm_source=zapply) |
+| **Sysco** | Refrigeration Technician III | Sysco Chicago | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Chicago/Refrigeration-Technician-III_R280188?utm_source=zapply) |
 | **Hilton** | Credit and Collections Clerk - Hilton Hawaiian Village Waikiki Beach Resort | Honolulu, HI, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236233?utm_source=zapply) |
 | **Hilton** | Front Office Manager (Temporary) - Grand Wailea, A Waldorf Astoria Resort | Wailea, HI, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236553?utm_source=zapply) |
 | **Hilton** | Engineer 1 - Hilton Santa Barbara Beachfront Resort | Santa Barbara, CA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236803?utm_source=zapply) |
@@ -245,6 +244,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **TJX** | Temporary Merchandise Associate | Brandon, Florida | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ168085/Temporary-Merchandise-Associate?utm_source=zapply) |
 | **Sherwin-Williams** | Production Operator - Blender I | Jeffersonville, IN, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2632035?utm_source=zapply) |
 | **CVS Health** | Maintenance Mechanic | VA - Fredericksburg | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Fredericksburg/Maintenance-Mechanic_R1139345?utm_source=zapply) |
+| **CVS Health** | District Compliance Audit CA | Field-California | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Field-California/District-Compliance-Audit-CA_R1132174-1?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate, Store in Store - Retail Sales | Fresno, California | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Fresno-California/Mobile-Associate--Store-in-Store---Retail-Sales_REQ386673?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate - Retail Sales, Bilingual Spanish | Tampa, Florida | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Tampa-Florida/Mobile-Associate---Retail-Sales--Bilingual-Spanish_REQ386881-1?utm_source=zapply) |
 | **Starbucks** | social strategist (New York City or Seattle – U.S.) | 2401 Utah Ave S #800, Seattle,... | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481081503028?utm_source=zapply) |
@@ -347,7 +347,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17143 current opportunities from 16 companies**
+**🎯 17145 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
