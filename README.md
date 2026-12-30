@@ -97,7 +97,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Verizon** | Retail Sales Associate | 4747 Wilson AVE SW, Grandville,... | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/4747-Wilson-AVE-SW-Grandville-Michigan/Retail-Sales-Associate_R-1099290-2?utm_source=zapply) |
+| **Verizon** | Retail Sales Associate | 4747 Wilson AVE SW, Grandville,... | 45m | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/4747-Wilson-AVE-SW-Grandville-Michigan/Retail-Sales-Associate_R-1099290-2?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Associate - Outside Lawn & Garden - Day | Amarillo, TX 0270 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Amarillo-TX-0270/Full-Time---Sales-Associate---Outside-Lawn---Garden---Day_JR-02734573?utm_source=zapply) |
 | **Lowe's** | Full Time - Cashier - Day | Gulfport, MS 0466 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Gulfport-MS-0466/Full-Time---Cashier---Day_JR-02737400?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Associate - Building Materials - Closing | New Hartford, NY 2726 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/New-Hartford-NY-2726/Full-Time---Sales-Associate---Building-Materials---Closing_JR-02737399-1?utm_source=zapply) |
@@ -146,8 +146,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Mesa, AZ (E Mesa) 0714 | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mesa-AZ-E-Mesa-0714/Part-Time---Fulfillment-Associate---Flexible_JR-02737574?utm_source=zapply) |
-| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Odessa, TX 2962 | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Odessa-TX-2962/Full-Time---Receiver-Stocker---Overnight_JR-02737583?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Mesa, AZ (E Mesa) 0714 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mesa-AZ-E-Mesa-0714/Part-Time---Fulfillment-Associate---Flexible_JR-02737574?utm_source=zapply) |
+| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Odessa, TX 2962 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Odessa-TX-2962/Full-Time---Receiver-Stocker---Overnight_JR-02737583?utm_source=zapply) |
 | **Lowe's** | Warehouse Associate - Temporary Employee - Days | Shippnesburg, PA Lowe's FC 3474 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Shippnesburg-PA-Lowes-FC-3474/Warehouse-Associate---Temporary-Employee--Weekends---Days_JR-02733770?utm_source=zapply) |
 | **Sysco** | Receiver | Freshpoint Chicago | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Chicago/Receiver_R280643?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector | Sysco Albany | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Albany/Warehouse-Order-Selector_R267784?utm_source=zapply) |
