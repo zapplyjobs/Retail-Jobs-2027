@@ -146,8 +146,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Mesa, AZ (E Mesa) 0714 | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mesa-AZ-E-Mesa-0714/Part-Time---Fulfillment-Associate---Flexible_JR-02737574?utm_source=zapply) |
-| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Odessa, TX 2962 | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Odessa-TX-2962/Full-Time---Receiver-Stocker---Overnight_JR-02737583?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Mesa, AZ (E Mesa) 0714 | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mesa-AZ-E-Mesa-0714/Part-Time---Fulfillment-Associate---Flexible_JR-02737574?utm_source=zapply) |
+| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Odessa, TX 2962 | 30m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Odessa-TX-2962/Full-Time---Receiver-Stocker---Overnight_JR-02737583?utm_source=zapply) |
 | **Sysco** | Receiver | Freshpoint Chicago | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Chicago/Receiver_R280643?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector | Sysco Albany | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Albany/Warehouse-Order-Selector_R267784?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector | Sysco Central Illinois | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Central-Illinois/Warehouse-Order-Selector_R280015?utm_source=zapply) |
