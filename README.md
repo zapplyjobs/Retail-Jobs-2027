@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17622-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17624-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4621-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -148,9 +148,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|----------|
 | **Lowe's** | Part Time - Fulfillment Associate - Flexible | Mesa, AZ (E Mesa) 0714 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mesa-AZ-E-Mesa-0714/Part-Time---Fulfillment-Associate---Flexible_JR-02737574?utm_source=zapply) |
 | **Lowe's** | Full Time - Receiver/Stocker - Overnight | Odessa, TX 2962 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Odessa-TX-2962/Full-Time---Receiver-Stocker---Overnight_JR-02737583?utm_source=zapply) |
-| **Sysco** | Receiver | Freshpoint Chicago | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Chicago/Receiver_R280643?utm_source=zapply) |
-| **Sysco** | Warehouse Order Selector | Sysco Albany | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Albany/Warehouse-Order-Selector_R267784?utm_source=zapply) |
-| **Sysco** | Warehouse Order Selector | Sysco Central Illinois | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Central-Illinois/Warehouse-Order-Selector_R280015?utm_source=zapply) |
+| **Sysco** | Receiver | Freshpoint Chicago | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Chicago/Receiver_R280643?utm_source=zapply) |
+| **Sysco** | Warehouse Order Selector | Sysco Albany | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Albany/Warehouse-Order-Selector_R267784?utm_source=zapply) |
+| **Sysco** | Warehouse Order Selector | Sysco Central Illinois | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Central-Illinois/Warehouse-Order-Selector_R280015?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate | Shreveport, LA | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Shreveport-LA/XMLNAME--USA--Freight-Flow-Associate_R-2749402?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate | (USA) MO RAYMORE 08243 SAM'S CLUB | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MO-RAYMORE-08243-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2748585?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate | (USA) PA HARRISBURG 08175 SAM'S... | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-PA-HARRISBURG-08175-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2749515?utm_source=zapply) |
@@ -213,12 +213,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Target Security Specialist | Wyoming, MI | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/5455-Clyde-Park-Ave-SW-WyomingMI-49509-9722/Target-Security-Specialist_R0000484572?utm_source=zapply) |
-| **Target** | Human Resources Expert | Ridgewood, NY | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1607-Woodbine-St-RidgewoodNY-11385/Human-Resources-Expert_R0000484709?utm_source=zapply) |
-| **Target** | Target Security Specialist | Tallahassee, FL | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1861-W-Tennessee-St-TallahasseeFL-32304-3356/Target-Security-Specialist_R0000483749?utm_source=zapply) |
-| **Sysco** | CDL A Local Delivery Truck Driver-Earn up to $105k/year | Sysco Iowa  -  Cedar Rapids -... | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Iowa-----Cedar-Rapids---Domicile/CDL-A-Local-Delivery-Truck-Driver-Earn-up-to--105k-year_R275194?utm_source=zapply) |
-| **Sysco** | Special Local Delivery Truck Driver | Sysco Allentown - Main | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Allentown---Main-Office/Special-Local-Delivery-Truck-Driver_R280495?utm_source=zapply) |
-| **Sysco** | Supply Chain Analyst | Edward Don & Company -... | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Edward-Don--Company---Woodridge---IL/Supply-Chain-Analyst_R280046?utm_source=zapply) |
+| **Target** | Target Security Specialist | Wyoming, MI | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/5455-Clyde-Park-Ave-SW-WyomingMI-49509-9722/Target-Security-Specialist_R0000484572?utm_source=zapply) |
+| **Target** | Human Resources Expert | Ridgewood, NY | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1607-Woodbine-St-RidgewoodNY-11385/Human-Resources-Expert_R0000484709?utm_source=zapply) |
+| **Target** | Target Security Specialist | Tallahassee, FL | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1861-W-Tennessee-St-TallahasseeFL-32304-3356/Target-Security-Specialist_R0000483749?utm_source=zapply) |
+| **Sysco** | CDL A Local Delivery Truck Driver-Earn up to $105k/year | Sysco Iowa  -  Cedar Rapids -... | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Iowa-----Cedar-Rapids---Domicile/CDL-A-Local-Delivery-Truck-Driver-Earn-up-to--105k-year_R275194?utm_source=zapply) |
+| **Sysco** | Special Local Delivery Truck Driver | Sysco Allentown - Main | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Allentown---Main-Office/Special-Local-Delivery-Truck-Driver_R280495?utm_source=zapply) |
+| **Sysco** | Supply Chain Analyst | Edward Don & Company -... | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Edward-Don--Company---Woodridge---IL/Supply-Chain-Analyst_R280046?utm_source=zapply) |
 | **Walmart** | (USA) Personal Shopper - Sam's | Cookeville, TN | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Cookeville-TN/XMLNAME--USA--Personal-Shopper---Sam-s_R-2749427?utm_source=zapply) |
 | **Walmart** | (USA) Personal Shopper - Sam's) | (USA) CA SAN BERNARDINO 06624... | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-CA-SAN-BERNARDINO-06624-SAMS-CLUB/XMLNAME--USA--Personal-Shopper---Sam-s-_R-2749419?utm_source=zapply) |
 | **Walmart** | (USA) Member Specialist | Shreveport, LA | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Shreveport-LA/XMLNAME--USA--Member-Specialist_R-2749416?utm_source=zapply) |
@@ -249,7 +249,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lowe's** | Part Time - Loader/Cart Associate - Flexible | Citrus Heights, CA 1540 | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Citrus-Heights-CA-1540/Part-Time---Loader-Cart-Associate---Flexible_JR-02737354?utm_source=zapply) |
 | **CVS Health** | Welcome Coordinator | NC - Raleigh | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NC---Raleigh/Welcome-Coordinator_R1094623?utm_source=zapply) |
 | **CVS Health** | Beauty Sales Consultant, Lic | CA - Los Angeles | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Los-Angeles/Beauty-Sales-Consultant--Lic_R1142745?utm_source=zapply) |
-| **Starbucks** | machine operator I, 2nd shift | 3000 Espresso Way, York,... | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082698091?utm_source=zapply) |
+| **Starbucks** | machine operator I, 2nd shift | 3000 Espresso Way, York,... | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082698091?utm_source=zapply) |
 | **Starbucks** | plant logistics specialist, 3rd shift | 11 Valencia Way, Augusta,... | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082732979?utm_source=zapply) |
 | **Verizon** | Advanced Technician Network Operations | Houston, Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Houston-Texas/Advanced-Technician-Network-Operations_R-1105062-1?utm_source=zapply) |
 | **Verizon** | Executive Assistant | Basking Ridge New Jersey | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Executive-Assistant_R-1104690?utm_source=zapply) |
@@ -347,7 +347,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17622 current opportunities from 16 companies**
+**🎯 17624 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
