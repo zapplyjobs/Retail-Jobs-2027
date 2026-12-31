@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17834-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4698-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17829-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4697-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -97,12 +97,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Merchandising Service Associate - Day | Roseburg, OR 1741 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Roseburg-OR-1741/Full-Time---Merchandising-Service-Associate---Day_JR-02737961?utm_source=zapply) |
-| **Lowe's** | Part Time - Head Cashier - Flexible | Mckinney, TX 2825 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mckinney-TX-2825/Part-Time---Head-Cashier---Flexible_JR-02730306-1?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Plumbing - Day | Hatfield, PA (Hatfield... | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hatfield-PA-Hatfield-Township-2706/Full-Time---Sales-Associate---Plumbing---Day_JR-02737952?utm_source=zapply) |
-| **CVS Health** | Store Associate | AL - Vestavia Hills | 57m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AL---Vestavia-Hills/Store-Associate_R1143483?utm_source=zapply) |
-| **CVS Health** | Store Associate | TX - Fort Worth | 57m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Fort-Worth/Store-Associate_R1143479?utm_source=zapply) |
-| **CVS Health** | Store Associate | TX - McKinney | 57m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---McKinney/Store-Associate_R1143222?utm_source=zapply) |
+| **CVS Health** | Store Associate | LA - La Place | 6m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/LA---La-Place/Store-Associate_R1143459?utm_source=zapply) |
+| **CVS Health** | Store Associate | TX - Seguin | 6m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Seguin/Store-Associate_R1143291?utm_source=zapply) |
+| **CVS Health** | Store Associate | AL - Vestavia Hills | 6m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AL---Vestavia-Hills/Store-Associate_R1143483?utm_source=zapply) |
+| **Lowe's** | Full Time - Merchandising Service Associate - Day | Roseburg, OR 1741 | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Roseburg-OR-1741/Full-Time---Merchandising-Service-Associate---Day_JR-02737961?utm_source=zapply) |
+| **Lowe's** | Part Time - Head Cashier - Flexible | Mckinney, TX 2825 | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mckinney-TX-2825/Part-Time---Head-Cashier---Flexible_JR-02730306-1?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Plumbing - Day | Hatfield, PA (Hatfield... | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hatfield-PA-Hatfield-Township-2706/Full-Time---Sales-Associate---Plumbing---Day_JR-02737952?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 755 NW Gilman BLVD, Issaquah,... | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/755-NW-Gilman-BLVD-Issaquah-Washington/Retail-Sales-Associate_R-1101471-2?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 1134 N Miller AVE, Wenatchee,... | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/1134-N-Miller-AVE-Wenatchee-Washington/Retail-Sales-Associate_R-1098072-1?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 2071 Westheimer RD, Houston, Texas | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/2071-Westheimer-RD-Houston-Texas/Retail-Sales-Associate_R-1104281-1?utm_source=zapply) |
@@ -147,10 +147,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Kansas City, MO (East Kansas... | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kansas-City-MO-East-Kansas-City-2943/Part-Time---Fulfillment-Associate---Flexible_JR-02737964?utm_source=zapply) |
-| **Lowe's** | Full Time - Fulfillment Associate - Day | Fairview Heights, IL 0643 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Fairview-Heights-IL-0643/Full-Time---Fulfillment-Associate---Day_JR-02737945?utm_source=zapply) |
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Jackson, MS (W Jackson) 2369 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Jackson-MS-W-Jackson-2369/Part-Time---Fulfillment-Associate---Flexible_JR-02737942?utm_source=zapply) |
-| **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Kansas City, MO (East Kansas... | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kansas-City-MO-East-Kansas-City-2943/Part-Time---Fulfillment-Associate---Flexible_JR-02737964?utm_source=zapply) |
+| **Lowe's** | Full Time - Fulfillment Associate - Day | Fairview Heights, IL 0643 | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Fairview-Heights-IL-0643/Full-Time---Fulfillment-Associate---Day_JR-02737945?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Jackson, MS (W Jackson) 2369 | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Jackson-MS-W-Jackson-2369/Part-Time---Fulfillment-Associate---Flexible_JR-02737942?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector, Night - Upto $1000 Sign On Bonus | Greco PennMac | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Greco-PennMac/Warehouse-Order-Selector--Night---Upto--1000-Sign-On-Bonus_R274158?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector | Sysco Albany | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Albany/Warehouse-Order-Selector_R280723?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector | Sysco North Texas | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-North-Texas/Warehouse-Order-Selector_R273936-1?utm_source=zapply) |
@@ -214,13 +214,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - CDL Delivery Driver | Dallas, TX (W Dallas) 1771 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Dallas-TX-W-Dallas-1771/Full-Time---CDL-Delivery-Driver_JR-02737978?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Specialist - Cabinets - Day | Arlington, TX (S Arlington) 0520 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Arlington-TX-S-Arlington-0520/Full-Time---Sales-Specialist---Cabinets---Day_JR-02737976-1?utm_source=zapply) |
-| **Lowe's** | Supply Chain HR Advisor | Perris CA RDC 0966 | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Perris-CA-RDC-0966/Supply-Chain-HR-Advisor_JR-02729062?utm_source=zapply) |
-| **Target** | Target Security Specialist | Philadelphia, PA | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/7162-Ridge-Ave-PhiladelphiaPA-19128-3250/Target-Security-Specialist_R0000484858?utm_source=zapply) |
-| **Target** | Human Resources Expert | Monroe, NY | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/128-Bailey-Farm-Rd-MonroeNY-10950-4949/Human-Resources-Expert_R0000484819?utm_source=zapply) |
-| **Target** | Engineering and Facilities Maintenance Manager   Flow Center   Hampton, GA | Hampton, GA | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Site-Pkwy-HamptonGA-30228/Engineering-and-Facilities-Maintenance-Manager---Flow-Center---Hampton--GA_R0000484842-1?utm_source=zapply) |
-| **CVS Health** | Care Management Associate - Work From Home | GA - Work from home | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/GA---Work-from-home/Care-Management-Associate---Work-From-Home_R1143172?utm_source=zapply) |
+| **CVS Health** | Care Management Associate - Work From Home | GA - Work from home | 6m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/GA---Work-from-home/Care-Management-Associate---Work-From-Home_R1143172?utm_source=zapply) |
+| **Lowe's** | Full Time - CDL Delivery Driver | Dallas, TX (W Dallas) 1771 | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Dallas-TX-W-Dallas-1771/Full-Time---CDL-Delivery-Driver_JR-02737978?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - Cabinets - Day | Arlington, TX (S Arlington) 0520 | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Arlington-TX-S-Arlington-0520/Full-Time---Sales-Specialist---Cabinets---Day_JR-02737976-1?utm_source=zapply) |
+| **Lowe's** | Supply Chain HR Advisor | Perris CA RDC 0966 | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Perris-CA-RDC-0966/Supply-Chain-HR-Advisor_JR-02729062?utm_source=zapply) |
+| **Target** | Target Security Specialist | Philadelphia, PA | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/7162-Ridge-Ave-PhiladelphiaPA-19128-3250/Target-Security-Specialist_R0000484858?utm_source=zapply) |
+| **Target** | Human Resources Expert | Monroe, NY | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/128-Bailey-Farm-Rd-MonroeNY-10950-4949/Human-Resources-Expert_R0000484819?utm_source=zapply) |
+| **Target** | Engineering and Facilities Maintenance Manager   Flow Center   Hampton, GA | Hampton, GA | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Site-Pkwy-HamptonGA-30228/Engineering-and-Facilities-Maintenance-Manager---Flow-Center---Hampton--GA_R0000484842-1?utm_source=zapply) |
 | **CVS Health** | Welcome Coordinator | OH - Columbus | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Columbus/Welcome-Coordinator_R1130441?utm_source=zapply) |
 | **T-Mobile** | Client Success Manager | Frisco Texas | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Client-Success-Manager_REQ387493-1?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate - Retail Sales | Fond du Lac, Wisconsin | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Fond-du-Lac-Wisconsin/Mobile-Associate---Retail-Sales_REQ369903-1?utm_source=zapply) |
@@ -348,7 +348,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17834 current opportunities from 16 companies**
+**🎯 17829 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
