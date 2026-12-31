@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17571-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17575-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4518-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -66,6 +66,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
 | **Target** | Starbucks Barista | Norman, OK | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4005-Armstrong-Ave-NormanOK-73071/Starbucks-Barista_R0000484861?utm_source=zapply) |
+| **Target** | Starbucks Barista (T0752) | Jefferson City, MO | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/735-W-Stadium-Blvd-Jefferson-CityMO-65109-4753/Starbucks-Barista--T0752-_R0000484919?utm_source=zapply) |
 | **Albertsons** | Starbucks Barista | Anchorage, AK, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808153?utm_source=zapply) |
 | **Kroger** | Starbucks Barista | Arvada, CO, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/267398?utm_source=zapply) |
 | **Kroger** | STARBUCKS/BARISTA | Palmer, AK, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/267419?utm_source=zapply) |
@@ -78,7 +79,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Macy's** | Starbucks Barista Trainer, Del Amo Fashion Center - Part Time | Torrance, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833877?utm_source=zapply) |
 | **Albertsons** | Starbucks Barista | Waldorf, MD, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807779?utm_source=zapply) |
 | **Albertsons** | Starbucks Barista | Fort Worth, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807775?utm_source=zapply) |
-| **Target** | Starbucks Barista (T0665) | Sarasota, FL | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/8401-S-Tamiami-Trl-SarasotaFL-34238-2927/Starbucks-Barista--T0665-_R0000484702?utm_source=zapply) |
 | **Walmart** | Cafe Associate — New Club Opening Davenport, FL! | Davenport, FL | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Davenport-FL/Cafe-Associate---New-Club-Opening-Davenport--FL-_R-2736998?utm_source=zapply) |
 | **Starbucks** | barista - Store# 10277, I80 & S HWY 83 | 2020 S Jeffers ST, North... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082792411?utm_source=zapply) |
 | **Starbucks** | barista - Store# 11792, SCHILLER PARK-IRVING PARK & 25TH | 9801 Irving Park Rd, Schiller... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082792483?utm_source=zapply) |
@@ -123,7 +123,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | Manager, Visual Merchandising - Fashion | Bentonville, AR | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Manager--Visual-Merchandising---Fashion_R-2554634-1?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 755 NW Gilman BLVD, Issaquah,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/755-NW-Gilman-BLVD-Issaquah-Washington/Retail-Sales-Associate_R-1101471-2?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 1134 N Miller AVE, Wenatchee,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/1134-N-Miller-AVE-Wenatchee-Washington/Retail-Sales-Associate_R-1098072-1?utm_source=zapply) |
-| **TJX** | Part time Retail Sales Associate | Brighton, Michigan | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ172853/Part-time-Retail-Sales-Associate?utm_source=zapply) |
+| **TJX** | Retail Sales Associate | Orleans, Massachusetts | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ145743/Retail-Sales-Associate?utm_source=zapply) |
 | **Albertsons** | Front End Entry Level | Oakley, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/788418?utm_source=zapply) |
 | **Albertsons** | Front End Entry Level | Melrose, MA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/805827?utm_source=zapply) |
 | **Sherwin-Williams** | Customer Service Associate - Automotive Finishes | Chattanooga, TN, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2627452?utm_source=zapply) |
@@ -147,9 +147,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Overnight Inbound (Stocking) (T2267) | South Easton, MA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/41-Robert-DR-South-Easton-MA-02375-1352/Overnight-Inbound--Stocking---T2267-_R0000484918?utm_source=zapply) |
-| **Target** | 4am Inbound (Stocking) (T2267) | South Easton, MA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/41-Robert-DR-South-Easton-MA-02375-1352/XMLNAME-4am-Inbound--Stocking---T2267-_R0000484917?utm_source=zapply) |
-| **Target** | 4am Inbound (Stocking) (T1500) | Lakewood, CO | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/14500-W-Colfax-Ave-Unit-B1-LakewoodCO-80401-3203/XMLNAME-4am-Inbound--Stocking---T1500-_R0000484916?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Openings (T3806) | Rialto, CA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3105-N-Mango-Ave-RialtoCA-92377-4901/Full-Time-Hourly-Warehouse-Operations-Openings--T3806-_R0000482734?utm_source=zapply) |
+| **Target** | Seasonal Full Time Hourly Warehouse Operations Openings Only (T3840) | Rialto, CA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3110-N-Alder-Ave-RialtoCA-92377-4902/Seasonal-Full-Time-Hourly-Warehouse-Operations-Openings-Only--T3840-_R0000482758?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Openings (T3888) | Upper Marlboro, MD | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/16070-Leeland-Rd-Upper-MarlboroMD-20774-8528/Full-Time-Hourly-Warehouse-Operations-Openings--T3888-_R0000482759?utm_source=zapply) |
 | **Lowe's** | Full Time - Receiver/Stocker - Overnight | Anchorage, AK (NE Anchorage) 2955 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Anchorage-AK-NE-Anchorage-2955/Full-Time---Receiver-Stocker---Overnight_JR-02738156?utm_source=zapply) |
 | **Lowe's** | Part Time - Fulfillment Associate - Flexible | Shakopee, MN 2628 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Shakopee-MN-2628/Part-Time---Fulfillment-Associate---Flexible_JR-02738145?utm_source=zapply) |
 | **Lowe's** | Part Time - Fulfillment Associate - Flexible | Shakopee, MN 2628 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Shakopee-MN-2628/Part-Time---Fulfillment-Associate---Flexible_JR-02738146?utm_source=zapply) |
@@ -214,9 +214,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Target Security Specialist | 3401 N Miami Ave, Ste 100Miami,... | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3401-N-Miami-Ave-Ste-100Miami-FL-33127-3500/Target-Security-Specialist_R0000484722?utm_source=zapply) |
 | **Target** | Target Security Specialist | Whitehall, OH | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3955-E-Broad-St-WhitehallOH-43213-1130/Target-Security-Specialist_R0000484561?utm_source=zapply) |
 | **Target** | Target Security Specialist | Charleston, SC | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2070-Sam-Rittenberg-Blvd-CharlestonSC-29407-4605/Target-Security-Specialist_R0000484871?utm_source=zapply) |
+| **Target** | Target Security Specialist | San Diego, CA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3424-College-Ave-San-DiegoCA-92115-7134/Target-Security-Specialist_R0000484901?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Specialist - Millwork - Day | Lewistown, PA 2216 | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Lewistown-PA-2216/Full-Time---Sales-Specialist---Millwork---Day_JR-02735816-1?utm_source=zapply) |
 | **Lowe's** | Full Time - Asset Protection Agent - Day | Chicago, IL (Chicago-Brickyard)... | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Chicago-IL-Chicago-Brickyard-1845/Full-Time---Asset-Protection-Agent---Day_JR-02737830-1?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Specialist - Millwork - Day | Carnegie, PA (Scott Township) 2417 | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Carnegie-PA-Scott-Township-2417/Full-Time---Sales-Specialist---Millwork---Day_JR-02736460-1?utm_source=zapply) |
@@ -234,6 +234,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Hilton** | Housekeeping Houseperson (Full Time) *Free Parking* | New Orleans, LA, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/230284?utm_source=zapply) |
 | **Hilton** | Steward - Hilton Waikoloa Village | Waikoloa, HI, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/233430?utm_source=zapply) |
 | **Hilton** | Laundry Attendant (Full Time) * Free Parking* $15.00 rate of pay | New Orleans, LA, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235068?utm_source=zapply) |
+| **TJX** | Merchandise Associate | Casper, Wyoming | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ181768/Merchandise-Associate?utm_source=zapply) |
+| **TJX** | Merchandise Associate | Bishop, California | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ181783/Merchandise-Associate?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Part Time | South Denver, CO, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/193149?utm_source=zapply) |
 | **AutoZone** | Commercial Driver – Part Time | San Bernardino, CA, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/193153?utm_source=zapply) |
 | **AutoZone** | Part Sales Manager – Full Time | Saint Charles, MO, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/193155?utm_source=zapply) |
@@ -254,8 +256,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Verizon** | Account Manager SMB - Business Sales | Richmond, Virginia | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Richmond-Virginia/Account-Manager-SMB---Business-Sales_R-1105301-1?utm_source=zapply) |
 | **Verizon** | Business Sales Account Executive - Field Sales | South San Francisco, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/South-San-Francisco-California/Senior-Account-Manager---Business-Sales_R-1099805-1?utm_source=zapply) |
 | **Verizon** | Business Sales Account Manager-Business Sls | 235 Skokie Blvd, Northbrook,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/235-Skokie-Blvd-Northbrook-Illinois/Business-Sales-Account-Manager-Business-Sls_R-1104497?utm_source=zapply) |
-| **TJX** | Retail Merchandise Associate | Gloucester, Massachusetts | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ48035/Retail-Merchandise-Associate?utm_source=zapply) |
-| **TJX** | Inventory Associate for Wednesday January 6th 3:45a - 1pm | Tinley Park, Illinois | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ183166/Inventory-Associate-for-Wednesday-January-6th-3-45a-1pm?utm_source=zapply) |
 | **UPS** | Part Time Preload Supervisor | VIRGINIA BEACH, Virginia | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26033233EXTERNALENGLOBAL/Part-Time-Preload-Supervisor?utm_source=zapply) |
 | **UPS** | PT Hub Supervisor | WEST SACRAMENTO, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26030808EXTERNALENGLOBAL/PT-Hub-Supervisor?utm_source=zapply) |
 | **Sherwin-Williams** | Delivery Driver II | Mobile, AL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2627559?utm_source=zapply) |
@@ -348,7 +348,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17571 current opportunities from 16 companies**
+**🎯 17575 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
