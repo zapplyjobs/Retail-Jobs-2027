@@ -16,7 +16,7 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17781-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17782-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
   <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4667-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -97,8 +97,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Merchandising Service Associate - Day | Searcy, AR 1775 | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Searcy-AR-1775/Full-Time---Merchandising-Service-Associate---Day_JR-02738154?utm_source=zapply) |
-| **CVS Health** | Store Associate | TX - McKinney | 57m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---McKinney/Store-Associate_R1143222?utm_source=zapply) |
+| **Lowe's** | Full Time - Merchandising Service Associate - Day | Searcy, AR 1775 | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Searcy-AR-1775/Full-Time---Merchandising-Service-Associate---Day_JR-02738154?utm_source=zapply) |
+| **CVS Health** | Store Associate | TX - McKinney | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---McKinney/Store-Associate_R1143222?utm_source=zapply) |
 | **Lowe's** | Part Time - Head Cashier - Flexible | Mckinney, TX 2825 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mckinney-TX-2825/Part-Time---Head-Cashier---Flexible_JR-02730306-1?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Associate - Plumbing - Day | Hatfield, PA (Hatfield... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Hatfield-PA-Hatfield-Township-2706/Full-Time---Sales-Associate---Plumbing---Day_JR-02737952?utm_source=zapply) |
 | **CVS Health** | Store Associate | LA - La Place | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/LA---La-Place/Store-Associate_R1143459?utm_source=zapply) |
@@ -119,6 +119,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | Manager, Visual Merchandising - Fashion | Bentonville, AR | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Manager--Visual-Merchandising---Fashion_R-2554634-1?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 755 NW Gilman BLVD, Issaquah,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/755-NW-Gilman-BLVD-Issaquah-Washington/Retail-Sales-Associate_R-1101471-2?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 1134 N Miller AVE, Wenatchee,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/1134-N-Miller-AVE-Wenatchee-Washington/Retail-Sales-Associate_R-1098072-1?utm_source=zapply) |
+| **TJX** | Seasonal Retail Sales Associate | Cherry Hill, New Jersey | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ158257/Seasonal-Retail-Sales-Associate?utm_source=zapply) |
 | **Sherwin-Williams** | Customer Service Associate - Automotive Finishes | Chattanooga, TN, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2627452?utm_source=zapply) |
 | **Sherwin-Williams** | Customer Service Specialist - Automotive Finishes | Huntingdon Valley, PA, United... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2627629?utm_source=zapply) |
 | **Albertsons** | Front End Entry Level | Oakley, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/788418?utm_source=zapply) |
@@ -127,7 +128,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Macy's** | Retail Sales Associate, Northshore - Part Time | Peabody, MA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833659?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate - Womens Shoes, West Dade Miami International - Full Time | Doral, FL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833797?utm_source=zapply) |
 | **TJX** | Cashier Part Time | South Plainfield, New Jersey | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ178276/Cashier-Part-Time?utm_source=zapply) |
-| **TJX** | Seasonal Sales Associate | La Canada Flintridge, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ157006/Seasonal-Sales-Associate?utm_source=zapply) |
 | **Target** | Back Half Days Team Member Trainer | Elmhurst, IL | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/615-W-Lake-St-ElmhurstIL-60126-1409/Back-Half-Days-Team-Member-Trainer_R0000484264-1?utm_source=zapply) |
 | **Target** | Back Half Nights Team Member Trainer | Elmhurst, IL | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/615-W-Lake-St-ElmhurstIL-60126-1409/Back-Half-Nights-Team-Member-Trainer_R0000484267-1?utm_source=zapply) |
 | **Target** | Guest Advocate (Cashier), General Merchandise, Inbound (Stocking), Starbucks (T3386) | Denver, CO | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2490-S-Colorado-Blvd-DenverCO-80222-5907/Guest-Advocate--Cashier---General-Merchandise--Inbound--Stocking---Starbucks--T3386-_R0000474678?utm_source=zapply) |
@@ -147,9 +147,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Shakopee, MN 2628 | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Shakopee-MN-2628/Part-Time---Fulfillment-Associate---Flexible_JR-02738145?utm_source=zapply) |
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Shakopee, MN 2628 | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Shakopee-MN-2628/Part-Time---Fulfillment-Associate---Flexible_JR-02738146?utm_source=zapply) |
-| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Latrobe, PA 1687 | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Latrobe-PA-1687/Full-Time---Receiver-Stocker---Overnight_JR-02738155?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Shakopee, MN 2628 | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Shakopee-MN-2628/Part-Time---Fulfillment-Associate---Flexible_JR-02738145?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Shakopee, MN 2628 | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Shakopee-MN-2628/Part-Time---Fulfillment-Associate---Flexible_JR-02738146?utm_source=zapply) |
+| **Lowe's** | Full Time - Receiver/Stocker - Overnight | Latrobe, PA 1687 | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Latrobe-PA-1687/Full-Time---Receiver-Stocker---Overnight_JR-02738155?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector, Night - Upto $1000 Sign On Bonus | Greco PennMac | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Greco-PennMac/Warehouse-Order-Selector--Night---Upto--1000-Sign-On-Bonus_R274158?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector | Sysco Albany | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Albany/Warehouse-Order-Selector_R280723?utm_source=zapply) |
@@ -159,6 +159,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | (USA) Freight Flow Associate | (USA) TX TEMPLE 06336 SAM'S CLUB | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-TEMPLE-06336-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2750417?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate | (USA) TX TEMPLE 06336 SAM'S CLUB | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-TEMPLE-06336-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2750416?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations Openings  (T0579) | Wilton, NY | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/129-North-Rd-WiltonNY-12831-1308/Full-Time-Hourly-Warehouse-Operations-Openings---T0579-_R0000482690?utm_source=zapply) |
+| **UPS** | Warehouse operative days | Birmingham | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047934EXTERNALENGLOBAL/Warehouse-operative-days?utm_source=zapply) |
 | **CVS Health** | Fulfillment Packaging Assistant | NV - Las Vegas | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NV---Las-Vegas/Fulfillment-Packaging-Assistant_R1100808-1?utm_source=zapply) |
 | **Sherwin-Williams** | DSC Warehouse Technician | Moreno Valley, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2632049?utm_source=zapply) |
 | **Kroger** | WAREHOUSE/LIFT TRUCK OPERATOR (3rd SHIFT) | Layton, UT, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/267263?utm_source=zapply) |
@@ -177,7 +178,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **UPS** | Warehouse Operative | Birmingham | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046917EXTERNALENGLOBAL/Warehouse-Operative?utm_source=zapply) |
 | **CVS Health** | Pharmacy Warehouse Associate- Materials D-Shift (Overnight Cycle Counting) | PA - Wilkes Barre | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/PA---Wilkes-Barre/Pharmacy-Warehouse-Associate--Materials-D-Shift--Overnight-Cycle-Counting-_R1089963?utm_source=zapply) |
 | **Kroger** | Warehouse Case Selector | Phoenix, AZ, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265817?utm_source=zapply) |
-| **UPS** | Ground Freight Pricing Business Development - Chicago, IL | CHICAGO, Illinois | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26045572EXTERNALENGLOBAL/Ground-Freight-Pricing-Business-Development-Chicago-IL?utm_source=zapply) |
 | **TJX** | Holiday Stocking Associate | Gaylord, Michigan | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ178597/Holiday-Stocking-Associate?utm_source=zapply) |
 | **TJX** | Overnight stocking/ processing | Las Vegas, Nevada | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ180800/Overnight-stocking-processing?utm_source=zapply) |
 | **TJX** | Freight Runners 4pm-10pm | State College, Pennsylvania | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ177669/Freight-Runners-4pm-10pm?utm_source=zapply) |
@@ -250,17 +250,17 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Verizon** | Account Manager SMB - Business Sales | Richmond, Virginia | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Richmond-Virginia/Account-Manager-SMB---Business-Sales_R-1105301-1?utm_source=zapply) |
 | **Verizon** | Business Sales Account Executive - Field Sales | South San Francisco, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/South-San-Francisco-California/Senior-Account-Manager---Business-Sales_R-1099805-1?utm_source=zapply) |
 | **Verizon** | Business Sales Account Manager-Business Sls | 235 Skokie Blvd, Northbrook,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/235-Skokie-Blvd-Northbrook-Illinois/Business-Sales-Account-Manager-Business-Sls_R-1104497?utm_source=zapply) |
+| **TJX** | Seasonal Part Time Merchadise Associate | Hollywood, Florida | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ167332/Seasonal-Part-Time-Merchadise-Associate?utm_source=zapply) |
+| **TJX** | Merchandise Associate | Titusville, Florida | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ173611/Merchandise-Associate?utm_source=zapply) |
+| **TJX** | Merchandise Associste | Gilbert, Arizona | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ107966/Merchandise-Associste?utm_source=zapply) |
+| **UPS** | PT Hub Supervisor | CHELMSFORD, Massachusetts | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047741EXTERNALENGLOBAL/PT-Hub-Supervisor?utm_source=zapply) |
+| **UPS** | PT Hub Dispatch Sup | CERRITOS, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26042888EXTERNALENGLOBAL/PT-Hub-Dispatch-Sup?utm_source=zapply) |
+| **UPS** | Part time hub supervisor-4 | ONTARIO, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26045270EXTERNALENGLOBAL/Part-time-hub-supervisor-4?utm_source=zapply) |
 | **Sherwin-Williams** | Delivery Driver II | Mobile, AL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2627559?utm_source=zapply) |
 | **Sherwin-Williams** | Delivery Driver II | Summerville, SC, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2627656?utm_source=zapply) |
 | **Sherwin-Williams** | Store Sales Representative - Chandler, AZ | Chandler, AZ, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631169?utm_source=zapply) |
 | **Macy's** | Retail Recovery Associate, Warwick Mall - Part Time | Warwick, RI, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832938?utm_source=zapply) |
 | **Macy's** | Beauty Advisor - Lancome, Warwick Mall - Full Time | Warwick, RI, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833554?utm_source=zapply) |
-| **TJX** | Merchandise Associate | Hillsboro, Oregon | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ183666/Merchandise-Associate?utm_source=zapply) |
-| **TJX** | merchandise associate | Irvine, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ177995/merchandise-associate?utm_source=zapply) |
-| **TJX** | Seasonal Backroom Associate | Pico Rivera, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ181650/Seasonal-Backroom-Associate?utm_source=zapply) |
-| **UPS** | PT Hub Dispatch Sup | CERRITOS, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26042888EXTERNALENGLOBAL/PT-Hub-Dispatch-Sup?utm_source=zapply) |
-| **UPS** | Part-Time Night Hub Supervisor | OAK CREEK, Wisconsin | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047911EXTERNALENGLOBAL/Part-Time-Night-Hub-Supervisor?utm_source=zapply) |
-| **UPS** | Part time Yard Control Supervisor | HODGKINS, Illinois | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26037914EXTERNALENGLOBAL/Part-time-Yard-Control-Supervisor?utm_source=zapply) |
 | **Starbucks** | construction manager - Mid Atlantic Region | North Carolina, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082547296?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
@@ -348,7 +348,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17781 current opportunities from 16 companies**
+**🎯 17782 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
