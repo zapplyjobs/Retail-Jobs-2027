@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17532-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4433-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17643-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4484-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -147,9 +147,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Warehouse Worker - Food Distribution Center (T3899) | Rialto, CA | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2245-W-Renaissance-Pkwy-RialtoCA-92376-2401/Warehouse-Worker---Food-Distribution-Center--T3899-_R0000482750?utm_source=zapply) |
-| **Target** | Overnight Inbound (Stocking) (T0146) | Nashville, TN | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/26-White-Bridge-Pike-NashvilleTN-37205-1411/Overnight-Inbound--Stocking---T0146-_R0000484805?utm_source=zapply) |
-| **Target** | Overnight Inbound (Stocking) (T0695) | Franklin, TN | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1701-Galleria-Blvd-FranklinTN-37067-1602/Overnight-Inbound--Stocking---T0695-_R0000484807?utm_source=zapply) |
+| **Target** | Warehouse Worker - Food Distribution Center (T3899) | Rialto, CA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2245-W-Renaissance-Pkwy-RialtoCA-92376-2401/Warehouse-Worker---Food-Distribution-Center--T3899-_R0000482750?utm_source=zapply) |
+| **Target** | Overnight Inbound (Stocking) (T0146) | Nashville, TN | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/26-White-Bridge-Pike-NashvilleTN-37205-1411/Overnight-Inbound--Stocking---T0146-_R0000484805?utm_source=zapply) |
+| **Target** | Overnight Inbound (Stocking) (T0695) | Franklin, TN | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1701-Galleria-Blvd-FranklinTN-37067-1602/Overnight-Inbound--Stocking---T0695-_R0000484807?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate | (USA) ND GRAND FORKS 06385... | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ND-GRAND-FORKS-06385-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2750612?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate-2 | (USA) FL JACKSONVILLE 08253... | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-JACKSONVILLE-08253-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-2_R-2750566?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate | (USA) FL LADY LAKE 04998 SAM'S CLUB | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-LADY-LAKE-04998-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2750494?utm_source=zapply) |
@@ -212,10 +212,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Retail Pharmacy Resident | FL - Kissimmee | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Kissimmee/Retail-Pharmacy-Resident_R1051222-1?utm_source=zapply) |
-| **CVS Health** | Retail Pharmacy Resident | FL - Orlando | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Orlando/Retail-Pharmacy-Resident_R1051228?utm_source=zapply) |
-| **CVS Health** | Retail Pharmacy Resident | NC - Smithfield | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NC---Smithfield/Retail-Pharmacy-Resident_R1052087?utm_source=zapply) |
-| **Target** | Target Security Specialist | 3401 N Miami Ave, Ste 100Miami,... | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3401-N-Miami-Ave-Ste-100Miami-FL-33127-3500/Target-Security-Specialist_R0000484722?utm_source=zapply) |
+| **CVS Health** | Retail Pharmacy Resident | FL - Kissimmee | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Kissimmee/Retail-Pharmacy-Resident_R1051222-1?utm_source=zapply) |
+| **CVS Health** | Retail Pharmacy Resident | FL - Orlando | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Orlando/Retail-Pharmacy-Resident_R1051228?utm_source=zapply) |
+| **CVS Health** | Retail Pharmacy Resident | NC - Smithfield | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NC---Smithfield/Retail-Pharmacy-Resident_R1052087?utm_source=zapply) |
+| **Target** | Target Security Specialist | 3401 N Miami Ave, Ste 100Miami,... | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3401-N-Miami-Ave-Ste-100Miami-FL-33127-3500/Target-Security-Specialist_R0000484722?utm_source=zapply) |
 | **Sysco** | Sales Representative - Philadelphia, PA | Edward Don & Company -... | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Edward-Don--Company---Philadelphia---Westampton---NJ/Sales-Representative---Philadelphia--PA_R280516?utm_source=zapply) |
 | **Walmart** | (USA) Cake Decorator | Des Plaines, IL | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Des-Plaines-IL/XMLNAME--USA--Cake-Decorator_R-2750663?utm_source=zapply) |
 | **Walmart** | (USA) Backroom Associate - Sam's Club | (USA) TX GRAPEVINE 04795 SAM'S CLUB | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-GRAPEVINE-04795-SAMS-CLUB/XMLNAME--USA--Backroom-Associate---Sam-s-Club_R-2750630?utm_source=zapply) |
@@ -346,7 +346,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17532 current opportunities from 16 companies**
+**🎯 17643 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
