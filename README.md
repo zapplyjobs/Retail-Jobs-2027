@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17735-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4551-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17676-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4509-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -104,9 +104,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CVS Health** | Store Associate | SC - Charleston | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Charleston/Store-Associate_R1144102?utm_source=zapply) |
 | **CVS Health** | Store Associate | SC - Charleston | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Charleston/Store-Associate_R1144152?utm_source=zapply) |
 | **CVS Health** | Store Associate | VA - Fairfax Station | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Fairfax-Station/Store-Associate_R1144117?utm_source=zapply) |
-| **Verizon** | Retail Sales Associate | 11511 Parkside DR, Knoxville,... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/11511-Parkside-DR-Knoxville-Tennessee/Retail-Sales-Associate_R-1105318?utm_source=zapply) |
-| **Verizon** | Retail Sales Associate Spanish Bilingual | 12603 Towne | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/12603-Towne-Center-DR-Cerritos-California/Retail-Sales-Associate-Spanish-Bilingual_R-1101544?utm_source=zapply) |
-| **Verizon** | Retail Sales Associate | 110 N El Camino Real,... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/110-N-El-Camino-Real-Encinitas-California/Retail-Sales-Associate_R-1104071-1?utm_source=zapply) |
+| **Verizon** | Retail Sales Associate | 11511 Parkside DR, Knoxville,... | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/11511-Parkside-DR-Knoxville-Tennessee/Retail-Sales-Associate_R-1105318?utm_source=zapply) |
+| **Verizon** | Retail Sales Associate Spanish Bilingual | 12603 Towne | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/12603-Towne-Center-DR-Cerritos-California/Retail-Sales-Associate-Spanish-Bilingual_R-1101544?utm_source=zapply) |
+| **Verizon** | Retail Sales Associate | 110 N El Camino Real,... | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/110-N-El-Camino-Real-Encinitas-California/Retail-Sales-Associate_R-1104071-1?utm_source=zapply) |
 | **Walmart** | (USA) Front End Coach | (USA) IN EVANSVILLE 01341 WM SUPER | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IN-EVANSVILLE-01341-WM-SUPERCENTER/XMLNAME--USA--Front-End-Coach_R-2750951-1?utm_source=zapply) |
 | **Walmart** | Merchandising | (USA) CA VISALIA 07718 SAM'S CLUB | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-CA-VISALIA-07718-SAMS-CLUB/Merchandising_R-2750846?utm_source=zapply) |
 | **TJX** | Holiday Merchandising Associate -NOW HIRING | Huntsville, Alabama | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ180331/Holiday-Merchandising-Associate-NOW-HIRING?utm_source=zapply) |
@@ -147,9 +147,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Overnight Inbound (Stocking) (T0146) | Nashville, TN | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/26-White-Bridge-Pike-NashvilleTN-37205-1411/Overnight-Inbound--Stocking---T0146-_R0000484805?utm_source=zapply) |
-| **Target** | Overnight Inbound (Stocking) (T0695) | Franklin, TN | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1701-Galleria-Blvd-FranklinTN-37067-1602/Overnight-Inbound--Stocking---T0695-_R0000484807?utm_source=zapply) |
-| **Target** | Overnight Inbound (Stocking) (T1126) | Murfreesboro, TN | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1851-Old-Fort-Pkwy-MurfreesboroTN-37129-3364/Overnight-Inbound--Stocking---T1126-_R0000484804?utm_source=zapply) |
+| **Target** | Overnight Inbound (Stocking) (T0146) | Nashville, TN | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/26-White-Bridge-Pike-NashvilleTN-37205-1411/Overnight-Inbound--Stocking---T0146-_R0000484805?utm_source=zapply) |
+| **Target** | Overnight Inbound (Stocking) (T0695) | Franklin, TN | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1701-Galleria-Blvd-FranklinTN-37067-1602/Overnight-Inbound--Stocking---T0695-_R0000484807?utm_source=zapply) |
+| **Target** | Overnight Inbound (Stocking) (T1126) | Murfreesboro, TN | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1851-Old-Fort-Pkwy-MurfreesboroTN-37129-3364/Overnight-Inbound--Stocking---T1126-_R0000484804?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector | Sysco West Coast Florida | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-West-Coast-Florida/Warehouse-Order-Selector_R280880?utm_source=zapply) |
 | **Sysco** | Warehouse Night Selector | Freshpoint Central California | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Central-California/Warehouse-Night-Selector_R280867-1?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate | (USA) ND GRAND FORKS 06385... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ND-GRAND-FORKS-06385-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2750612?utm_source=zapply) |
@@ -211,9 +211,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Retail Pharmacy Resident | TX - Houston | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Houston/Retail-Pharmacy-Resident_R1037783?utm_source=zapply) |
-| **CVS Health** | Retail Pharmacy Resident | TX - Pearland | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Pearland/Retail-Pharmacy-Resident_R1043848?utm_source=zapply) |
-| **CVS Health** | Retail Pharmacy Resident | TX - Houston | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Houston/Retail-Pharmacy-Resident_R1050903?utm_source=zapply) |
+| **CVS Health** | Retail Pharmacy Resident | TX - Houston | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Houston/Retail-Pharmacy-Resident_R1037783?utm_source=zapply) |
+| **CVS Health** | Retail Pharmacy Resident | TX - Pearland | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Pearland/Retail-Pharmacy-Resident_R1043848?utm_source=zapply) |
+| **CVS Health** | Retail Pharmacy Resident | TX - Houston | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Houston/Retail-Pharmacy-Resident_R1050903?utm_source=zapply) |
 | **Target** | Human Resource Expert | Katy, TX | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/22165-FM-529-KatyTX-77493-5094/Human-Resource-Expert_R0000484894?utm_source=zapply) |
 | **Target** | Human Resources Expert | King of Prussia, PA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/160-W-Dekalb-Pike-King-of-PrussiaPA-19406-2327/Human-Resources-Expert_R0000484814?utm_source=zapply) |
 | **Target** | Target Security Specialist | 3401 N Miami Ave, Ste 100Miami,... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3401-N-Miami-Ave-Ste-100Miami-FL-33127-3500/Target-Security-Specialist_R0000484722?utm_source=zapply) |
@@ -223,7 +223,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | (USA) Cake Decorator | Des Plaines, IL | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Des-Plaines-IL/XMLNAME--USA--Cake-Decorator_R-2750663?utm_source=zapply) |
 | **Walmart** | (USA) Backroom Associate - Sam's Club | (USA) TX GRAPEVINE 04795 SAM'S CLUB | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-GRAPEVINE-04795-SAMS-CLUB/XMLNAME--USA--Backroom-Associate---Sam-s-Club_R-2750630?utm_source=zapply) |
 | **Walmart** | (USA) Member Specialist | (USA) NM FARMINGTON 06347 SAM'S... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NM-FARMINGTON-06347-SAMS-CLUB/XMLNAME--USA--Member-Specialist_R-2750610?utm_source=zapply) |
-| **Verizon** | Account Manager SMB - Business Sales | Richmond, Virginia | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Richmond-Virginia/Account-Manager-SMB---Business-Sales_R-1105301-1?utm_source=zapply) |
+| **Verizon** | Account Manager SMB - Business Sales | Richmond, Virginia | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Richmond-Virginia/Account-Manager-SMB---Business-Sales_R-1105301-1?utm_source=zapply) |
 | **Verizon** | Account Manager SMB-Business Sales (Field Sales / Home Office) | Lone Tree, Colorado | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Lone-Tree-Colorado/Account-Manager-SMB-Business-Sales_R-1100518?utm_source=zapply) |
 | **Verizon** | Account Manager- SMB Business Sales | 2207 Crocker Rd, Westlake, Ohio | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/2207-Crocker-Rd-Westlake-Ohio/Account-Manager--SMB-Business-Sales_R-1102502-2?utm_source=zapply) |
 | **TJX** | Merchandise Associate | Fairfax, Virginia | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182862/Merchandise-Associate?utm_source=zapply) |
@@ -345,7 +345,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17735 current opportunities from 16 companies**
+**🎯 17676 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
