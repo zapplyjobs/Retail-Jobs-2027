@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17521-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4423-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17522-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4424-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -96,7 +96,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Merchandising Service Associate - Day | Du Bois, PA 1010 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Du-Bois-PA-1010/Full-Time---Merchandising-Service-Associate---Day_JR-02738471?utm_source=zapply) |
+| **Lowe's** | Full Time - Merchandising Service Associate - Day | Du Bois, PA 1010 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Du-Bois-PA-1010/Full-Time---Merchandising-Service-Associate---Day_JR-02738471?utm_source=zapply) |
 | **Sysco** | Cashier - Bilingual (Spanish speaking) Preferred | Sysco West Houston Cash & Carry | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-West-Houston-Cash--Carry/Cashier_R274470?utm_source=zapply) |
 | **Walmart** | Front End Coach | (USA) AR PINE BLUFF 03331 WM SUPER | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-PINE-BLUFF-03331-WM-SUPERCENTER/Front-End-Coach_R-2749935-1?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 11511 Parkside DR, Knoxville,... | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/11511-Parkside-DR-Knoxville-Tennessee/Retail-Sales-Associate_R-1105318?utm_source=zapply) |
@@ -147,9 +147,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Warehouse Worker - Food Distribution Center (T3899) | Rialto, CA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2245-W-Renaissance-Pkwy-RialtoCA-92376-2401/Warehouse-Worker---Food-Distribution-Center--T3899-_R0000482750?utm_source=zapply) |
-| **Target** | Overnight Inbound (Stocking) (T0146) | Nashville, TN | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/26-White-Bridge-Pike-NashvilleTN-37205-1411/Overnight-Inbound--Stocking---T0146-_R0000484805?utm_source=zapply) |
-| **Target** | Overnight Inbound (Stocking) (T0695) | Franklin, TN | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1701-Galleria-Blvd-FranklinTN-37067-1602/Overnight-Inbound--Stocking---T0695-_R0000484807?utm_source=zapply) |
+| **Target** | Warehouse Worker - Food Distribution Center (T3899) | Rialto, CA | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2245-W-Renaissance-Pkwy-RialtoCA-92376-2401/Warehouse-Worker---Food-Distribution-Center--T3899-_R0000482750?utm_source=zapply) |
+| **Target** | Overnight Inbound (Stocking) (T0146) | Nashville, TN | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/26-White-Bridge-Pike-NashvilleTN-37205-1411/Overnight-Inbound--Stocking---T0146-_R0000484805?utm_source=zapply) |
+| **Target** | Overnight Inbound (Stocking) (T0695) | Franklin, TN | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1701-Galleria-Blvd-FranklinTN-37067-1602/Overnight-Inbound--Stocking---T0695-_R0000484807?utm_source=zapply) |
 | **Sysco** | Warehouse Order Selector | Sysco West Coast Florida | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-West-Coast-Florida/Warehouse-Order-Selector_R280880?utm_source=zapply) |
 | **Sysco** | Warehouse Night Selector | Freshpoint Central California | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Central-California/Warehouse-Night-Selector_R280867-1?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate | (USA) ND GRAND FORKS 06385... | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ND-GRAND-FORKS-06385-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2750612?utm_source=zapply) |
@@ -212,9 +212,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Retail Pharmacy Resident | TX - Houston | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Houston/Retail-Pharmacy-Resident_R1037783?utm_source=zapply) |
-| **CVS Health** | Retail Pharmacy Resident | TX - Pearland | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Pearland/Retail-Pharmacy-Resident_R1043848?utm_source=zapply) |
-| **CVS Health** | Retail Pharmacy Resident | TX - Houston | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Houston/Retail-Pharmacy-Resident_R1050903?utm_source=zapply) |
+| **CVS Health** | Retail Pharmacy Resident | TX - Houston | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Houston/Retail-Pharmacy-Resident_R1037783?utm_source=zapply) |
+| **CVS Health** | Retail Pharmacy Resident | TX - Pearland | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Pearland/Retail-Pharmacy-Resident_R1043848?utm_source=zapply) |
+| **CVS Health** | Retail Pharmacy Resident | TX - Houston | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Houston/Retail-Pharmacy-Resident_R1050903?utm_source=zapply) |
 | **Target** | Target Security Specialist | 3401 N Miami Ave, Ste 100Miami,... | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3401-N-Miami-Ave-Ste-100Miami-FL-33127-3500/Target-Security-Specialist_R0000484722?utm_source=zapply) |
 | **Sysco** | Forklift Operator | Ifg Jacksonville Facility | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Ifg-Jacksonville-Facility/Forklift-Operator_R280463?utm_source=zapply) |
 | **Sysco** | Day Selector | Freshpoint Connecticut | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Freshpoint-Connecticut/Day-Selector_R280886?utm_source=zapply) |
@@ -223,8 +223,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | (USA) Backroom Associate - Sam's Club | (USA) TX GRAPEVINE 04795 SAM'S CLUB | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-GRAPEVINE-04795-SAMS-CLUB/XMLNAME--USA--Backroom-Associate---Sam-s-Club_R-2750630?utm_source=zapply) |
 | **Walmart** | (USA) Member Specialist | (USA) NM FARMINGTON 06347 SAM'S... | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NM-FARMINGTON-06347-SAMS-CLUB/XMLNAME--USA--Member-Specialist_R-2750610?utm_source=zapply) |
 | **Verizon** | Account Manager SMB - Business Sales | Richmond, Virginia | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Richmond-Virginia/Account-Manager-SMB---Business-Sales_R-1105301-1?utm_source=zapply) |
-| **Verizon** | Account Manager SMB-Business Sales (Field Sales / Home Office) | Lone Tree, Colorado | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Lone-Tree-Colorado/Account-Manager-SMB-Business-Sales_R-1100518?utm_source=zapply) |
-| **Verizon** | Account Manager- SMB Business Sales | 2207 Crocker Rd, Westlake, Ohio | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/2207-Crocker-Rd-Westlake-Ohio/Account-Manager--SMB-Business-Sales_R-1102502-2?utm_source=zapply) |
+| **Verizon** | Account Manager SMB-Business Sales (Field Sales / Home Office) | Lone Tree, Colorado | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Lone-Tree-Colorado/Account-Manager-SMB-Business-Sales_R-1100518?utm_source=zapply) |
+| **Verizon** | Account Manager- SMB Business Sales | 2207 Crocker Rd, Westlake, Ohio | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/2207-Crocker-Rd-Westlake-Ohio/Account-Manager--SMB-Business-Sales_R-1102502-2?utm_source=zapply) |
 | **Target** | Target Security Specialist | Whitehall, OH | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3955-E-Broad-St-WhitehallOH-43213-1130/Target-Security-Specialist_R0000484561?utm_source=zapply) |
 | **Target** | Target Security Specialist | Charleston, SC | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2070-Sam-Rittenberg-Blvd-CharlestonSC-29407-4605/Target-Security-Specialist_R0000484871?utm_source=zapply) |
 | **AutoZone** | Commercial Sales Manager | Marlborough, MA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/193380?utm_source=zapply) |
@@ -244,7 +244,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **T-Mobile** | Mobile Associate, Store in Store - Retail Sales | Kentwood, Michigan | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Kentwood-Michigan/Mobile-Associate--Store-in-Store---Retail-Sales_REQ387056-1?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate - Retail Sales | Pawtucket, Rhode Island | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Pawtucket-Rhode-Island/Mobile-Associate---Retail-Sales_REQ387553-1?utm_source=zapply) |
 | **T-Mobile** | Mobile Associate - Retail Sales | Providence, Rhode Island | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Providence-Rhode-Island/Mobile-Associate---Retail-Sales_REQ387552?utm_source=zapply) |
-| **Starbucks** | maintenance mechanic | 114 Siren Lane, Gaston, South... | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481081305512?utm_source=zapply) |
+| **Starbucks** | maintenance mechanic | 114 Siren Lane, Gaston, South... | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481081305512?utm_source=zapply) |
 | **Lowe's** | Full Time - Sales Specialist - Flooring - Day | Statesville, NC 0458 | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Statesville-NC-0458/Full-Time---Sales-Specialist---Flooring---Day_JR-02736706-1?utm_source=zapply) |
 | **Lowe's** | Full Time - Loader/Cart Associate - Opening | Athens, GA 0506 | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Athens-GA-0506/Full-Time---Loader-Cart-Associate---Opening_JR-02704903-1?utm_source=zapply) |
 | **Lowe's** | Full Time - CDL Delivery Driver | Du Bois, PA 1010 | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Du-Bois-PA-1010/Full-Time---CDL-Delivery-Driver_JR-02738180?utm_source=zapply) |
@@ -346,7 +346,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17521 current opportunities from 16 companies**
+**🎯 17522 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
