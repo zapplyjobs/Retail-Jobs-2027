@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17514-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4424-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17532-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4433-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Walmart** | Cafe Associate | (USA) CA VISALIA 07718 SAM'S CLUB | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-CA-VISALIA-07718-SAMS-CLUB/Cafe-Associate_R-2750863?utm_source=zapply) |
+| **Walmart** | Cafe Associate | (USA) CA VISALIA 07718 SAM'S CLUB | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-CA-VISALIA-07718-SAMS-CLUB/Cafe-Associate_R-2750863?utm_source=zapply) |
 | **Target** | Starbucks Barista | Norman, OK | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4005-Armstrong-Ave-NormanOK-73071/Starbucks-Barista_R0000484861?utm_source=zapply) |
 | **Hilton** | Barista, Starbucks - Hilton Anaheim | Anaheim, CA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/233603?utm_source=zapply) |
 | **Hilton** | Barista - Hilton Santa Barbara Beachfront Resort | Santa Barbara, CA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236230?utm_source=zapply) |
@@ -97,14 +97,14 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
 | **Lowe's** | Full Time - Merchandising Service Associate - Day | Du Bois, PA 1010 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Du-Bois-PA-1010/Full-Time---Merchandising-Service-Associate---Day_JR-02738471?utm_source=zapply) |
-| **Walmart** | Front End Coach | (USA) AR PINE BLUFF 03331 WM SUPER | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-PINE-BLUFF-03331-WM-SUPERCENTER/Front-End-Coach_R-2749935-1?utm_source=zapply) |
+| **Walmart** | Front End Coach | (USA) AR PINE BLUFF 03331 WM SUPER | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-PINE-BLUFF-03331-WM-SUPERCENTER/Front-End-Coach_R-2749935-1?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 11511 Parkside DR, Knoxville,... | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/11511-Parkside-DR-Knoxville-Tennessee/Retail-Sales-Associate_R-1105318?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate Spanish Bilingual | 12603 Towne | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/12603-Towne-Center-DR-Cerritos-California/Retail-Sales-Associate-Spanish-Bilingual_R-1101544?utm_source=zapply) |
 | **Verizon** | Retail Sales Associate | 110 N El Camino Real,... | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/110-N-El-Camino-Real-Encinitas-California/Retail-Sales-Associate_R-1104071-1?utm_source=zapply) |
 | **CVS Health** | Store Associate | IN - Logansport | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IN---Logansport/Store-Associate_R1127718?utm_source=zapply) |
 | **CVS Health** | Store Associate | CA - Los Angeles | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Los-Angeles/Store-Associate_R1143777?utm_source=zapply) |
-| **Walmart** | (USA) Front End Coach | (USA) IN EVANSVILLE 01341 WM SUPER | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IN-EVANSVILLE-01341-WM-SUPERCENTER/XMLNAME--USA--Front-End-Coach_R-2750951-1?utm_source=zapply) |
-| **Walmart** | Merchandising | (USA) CA VISALIA 07718 SAM'S CLUB | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-CA-VISALIA-07718-SAMS-CLUB/Merchandising_R-2750846?utm_source=zapply) |
+| **Walmart** | (USA) Front End Coach | (USA) IN EVANSVILLE 01341 WM SUPER | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IN-EVANSVILLE-01341-WM-SUPERCENTER/XMLNAME--USA--Front-End-Coach_R-2750951-1?utm_source=zapply) |
+| **Walmart** | Merchandising | (USA) CA VISALIA 07718 SAM'S CLUB | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-CA-VISALIA-07718-SAMS-CLUB/Merchandising_R-2750846?utm_source=zapply) |
 | **CVS Health** | Store Associate | NY - North Babylon | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---North-Babylon/Store-Associate_R1144198?utm_source=zapply) |
 | **TJX** | Seasonal Retail Merchandising Associate | Dallas, Texas | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ182428/Seasonal-Retail-Merchandising-Associate?utm_source=zapply) |
 | **TJX** | Part Time Sales Associate | Tyler, Texas | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ115726/Part-Time-Sales-Associate?utm_source=zapply) |
@@ -147,12 +147,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Warehouse Worker - Food Distribution Center (T3899) | Rialto, CA | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2245-W-Renaissance-Pkwy-RialtoCA-92376-2401/Warehouse-Worker---Food-Distribution-Center--T3899-_R0000482750?utm_source=zapply) |
-| **Target** | Overnight Inbound (Stocking) (T0146) | Nashville, TN | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/26-White-Bridge-Pike-NashvilleTN-37205-1411/Overnight-Inbound--Stocking---T0146-_R0000484805?utm_source=zapply) |
-| **Target** | Overnight Inbound (Stocking) (T0695) | Franklin, TN | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1701-Galleria-Blvd-FranklinTN-37067-1602/Overnight-Inbound--Stocking---T0695-_R0000484807?utm_source=zapply) |
-| **Walmart** | (USA) Freight Flow Associate | (USA) ND GRAND FORKS 06385... | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ND-GRAND-FORKS-06385-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2750612?utm_source=zapply) |
-| **Walmart** | (USA) Freight Flow Associate-2 | (USA) FL JACKSONVILLE 08253... | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-JACKSONVILLE-08253-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-2_R-2750566?utm_source=zapply) |
-| **Walmart** | (USA) Freight Flow Associate | (USA) FL LADY LAKE 04998 SAM'S CLUB | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-LADY-LAKE-04998-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2750494?utm_source=zapply) |
+| **Target** | Warehouse Worker - Food Distribution Center (T3899) | Rialto, CA | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/2245-W-Renaissance-Pkwy-RialtoCA-92376-2401/Warehouse-Worker---Food-Distribution-Center--T3899-_R0000482750?utm_source=zapply) |
+| **Target** | Overnight Inbound (Stocking) (T0146) | Nashville, TN | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/26-White-Bridge-Pike-NashvilleTN-37205-1411/Overnight-Inbound--Stocking---T0146-_R0000484805?utm_source=zapply) |
+| **Target** | Overnight Inbound (Stocking) (T0695) | Franklin, TN | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1701-Galleria-Blvd-FranklinTN-37067-1602/Overnight-Inbound--Stocking---T0695-_R0000484807?utm_source=zapply) |
+| **Walmart** | (USA) Freight Flow Associate | (USA) ND GRAND FORKS 06385... | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ND-GRAND-FORKS-06385-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2750612?utm_source=zapply) |
+| **Walmart** | (USA) Freight Flow Associate-2 | (USA) FL JACKSONVILLE 08253... | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-JACKSONVILLE-08253-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-2_R-2750566?utm_source=zapply) |
+| **Walmart** | (USA) Freight Flow Associate | (USA) FL LADY LAKE 04998 SAM'S CLUB | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-LADY-LAKE-04998-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2750494?utm_source=zapply) |
 | **Hilton** | Laundry Stocker - Hilton Waikoloa Village | Waikoloa, HI, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235999?utm_source=zapply) |
 | **TJX** | Overnight stocking/ processing | Las Vegas, Nevada | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ180800/Overnight-stocking-processing?utm_source=zapply) |
 | **Albertsons** | Overnight Stocker | McKinleyville, CA, United States | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808418?utm_source=zapply) |
@@ -194,9 +194,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Walmart** | (USA) Member Team Lead | (USA) PA MONROEVILLE 06677... | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-PA-MONROEVILLE-06677-SAMS-CLUB/XMLNAME--USA--Member-Team-Lead_R-2750736?utm_source=zapply) |
-| **Walmart** | Member Team Lead | (USA) CO AURORA 06631 SAM'S CLUB | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-CO-AURORA-06631-SAMS-CLUB/Member-Team-Lead_R-2750704?utm_source=zapply) |
-| **Walmart** | (USA) Member Team Lead | Salt Lake City, UT | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Salt-Lake-City-UT/XMLNAME--USA--Member-Team-Lead_R-2750901?utm_source=zapply) |
+| **Walmart** | (USA) Member Team Lead | (USA) PA MONROEVILLE 06677... | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-PA-MONROEVILLE-06677-SAMS-CLUB/XMLNAME--USA--Member-Team-Lead_R-2750736?utm_source=zapply) |
+| **Walmart** | Member Team Lead | (USA) CO AURORA 06631 SAM'S CLUB | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-CO-AURORA-06631-SAMS-CLUB/Member-Team-Lead_R-2750704?utm_source=zapply) |
+| **Walmart** | (USA) Member Team Lead | Salt Lake City, UT | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Salt-Lake-City-UT/XMLNAME--USA--Member-Team-Lead_R-2750901?utm_source=zapply) |
 | **Sysco** | Production Team Lead | Coastal Sunbelt Produce - Hearn... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Coastal-Sunbelt-Produce---Hearn-Kirkwood---Jessup/Production-Team-Lead_R272920?utm_source=zapply) |
 | **Albertsons** | Deli Assistant Manager | Enumclaw, WA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/792011?utm_source=zapply) |
 | **Albertsons** | Deli Assistant Manager | Rapid City, SD, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/805153?utm_source=zapply) |
@@ -212,14 +212,14 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Retail Pharmacy Resident | TX - Houston | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Houston/Retail-Pharmacy-Resident_R1037783?utm_source=zapply) |
-| **CVS Health** | Retail Pharmacy Resident | TX - Pearland | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Pearland/Retail-Pharmacy-Resident_R1043848?utm_source=zapply) |
-| **CVS Health** | Retail Pharmacy Resident | TX - Houston | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Houston/Retail-Pharmacy-Resident_R1050903?utm_source=zapply) |
+| **CVS Health** | Retail Pharmacy Resident | FL - Kissimmee | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Kissimmee/Retail-Pharmacy-Resident_R1051222-1?utm_source=zapply) |
+| **CVS Health** | Retail Pharmacy Resident | FL - Orlando | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Orlando/Retail-Pharmacy-Resident_R1051228?utm_source=zapply) |
+| **CVS Health** | Retail Pharmacy Resident | NC - Smithfield | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NC---Smithfield/Retail-Pharmacy-Resident_R1052087?utm_source=zapply) |
 | **Target** | Target Security Specialist | 3401 N Miami Ave, Ste 100Miami,... | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3401-N-Miami-Ave-Ste-100Miami-FL-33127-3500/Target-Security-Specialist_R0000484722?utm_source=zapply) |
-| **Sysco** | Sales Representative - Philadelphia, PA | Edward Don & Company -... | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Edward-Don--Company---Philadelphia---Westampton---NJ/Sales-Representative---Philadelphia--PA_R280516?utm_source=zapply) |
-| **Walmart** | (USA) Cake Decorator | Des Plaines, IL | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Des-Plaines-IL/XMLNAME--USA--Cake-Decorator_R-2750663?utm_source=zapply) |
-| **Walmart** | (USA) Backroom Associate - Sam's Club | (USA) TX GRAPEVINE 04795 SAM'S CLUB | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-GRAPEVINE-04795-SAMS-CLUB/XMLNAME--USA--Backroom-Associate---Sam-s-Club_R-2750630?utm_source=zapply) |
-| **Walmart** | (USA) Member Specialist | (USA) NM FARMINGTON 06347 SAM'S... | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NM-FARMINGTON-06347-SAMS-CLUB/XMLNAME--USA--Member-Specialist_R-2750610?utm_source=zapply) |
+| **Sysco** | Sales Representative - Philadelphia, PA | Edward Don & Company -... | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Edward-Don--Company---Philadelphia---Westampton---NJ/Sales-Representative---Philadelphia--PA_R280516?utm_source=zapply) |
+| **Walmart** | (USA) Cake Decorator | Des Plaines, IL | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Des-Plaines-IL/XMLNAME--USA--Cake-Decorator_R-2750663?utm_source=zapply) |
+| **Walmart** | (USA) Backroom Associate - Sam's Club | (USA) TX GRAPEVINE 04795 SAM'S CLUB | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-GRAPEVINE-04795-SAMS-CLUB/XMLNAME--USA--Backroom-Associate---Sam-s-Club_R-2750630?utm_source=zapply) |
+| **Walmart** | (USA) Member Specialist | (USA) NM FARMINGTON 06347 SAM'S... | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NM-FARMINGTON-06347-SAMS-CLUB/XMLNAME--USA--Member-Specialist_R-2750610?utm_source=zapply) |
 | **Verizon** | Account Manager SMB - Business Sales | Richmond, Virginia | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Richmond-Virginia/Account-Manager-SMB---Business-Sales_R-1105301-1?utm_source=zapply) |
 | **Verizon** | Account Manager SMB-Business Sales (Field Sales / Home Office) | Lone Tree, Colorado | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Lone-Tree-Colorado/Account-Manager-SMB-Business-Sales_R-1100518?utm_source=zapply) |
 | **Verizon** | Account Manager- SMB Business Sales | 2207 Crocker Rd, Westlake, Ohio | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/2207-Crocker-Rd-Westlake-Ohio/Account-Manager--SMB-Business-Sales_R-1102502-2?utm_source=zapply) |
@@ -346,7 +346,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17514 current opportunities from 16 companies**
+**🎯 17532 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
