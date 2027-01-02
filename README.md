@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17440-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4365-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17594-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4441-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -96,8 +96,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Sales Associate - Building Materials - Closing | Mansfield, OH (Ontario) 0264 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mansfield-OH-Ontario-0264/Full-Time---Sales-Associate---Building-Materials---Closing_JR-02738731?utm_source=zapply) |
-| **Lowe's** | Full Time - Merchandising Service Associate - Day | Waynesboro, PA 2228 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Waynesboro-PA-2228/Full-Time---Merchandising-Service-Associate---Day_JR-02738713?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Building Materials - Closing | Mansfield, OH (Ontario) 0264 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mansfield-OH-Ontario-0264/Full-Time---Sales-Associate---Building-Materials---Closing_JR-02738731?utm_source=zapply) |
+| **Lowe's** | Full Time - Merchandising Service Associate - Day | Waynesboro, PA 2228 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Waynesboro-PA-2228/Full-Time---Merchandising-Service-Associate---Day_JR-02738713?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Hardware - Day | Fredericksburg, VA 0476 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Fredericksburg-VA-0476/Full-Time---Sales-Associate---Hardware---Day_JR-02738746?utm_source=zapply) |
 | **Walmart** | (USA) Front End Coach | (USA) NM ALBUQUERQUE 05430 WM SUPER | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NM-ALBUQUERQUE-05430-WM-SUPERCENTER/XMLNAME--USA--Front-End-Coach_R-2750195-1?utm_source=zapply) |
 | **Walmart** | Front End Coach | (USA) CO LAKEWOOD 04284 WM SUPER | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-CO-LAKEWOOD-04284-WM-SUPERCENTER/Front-End-Coach_R-2748210-1?utm_source=zapply) |
 | **Kroger** | Courtesy Clerk/Grocery Bagger | Kettering, OH, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/258189?utm_source=zapply) |
@@ -112,7 +113,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Macy's** | Retail Commission Sales Associate - Fine Jewelry, Santa Ana Mainplace - Part Time | Santa Ana, CA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_834175?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate, Mall at Robinson Town Center - Full Time | Pittsburgh, PA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_834141?utm_source=zapply) |
 | **Macy's** | Retail Sales Associate, Serramonte - Full Time | Daly City, CA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_834161?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Outside Lawn & Garden - Day | Kailua Kona, HI (Kona) 1561 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kailua-Kona-HI-Kona-1561/Full-Time---Sales-Associate---Outside-Lawn---Garden---Day_JR-02738662?utm_source=zapply) |
 | **Walmart** | Front End Coach | (USA) AR PINE BLUFF 03331 WM SUPER | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-PINE-BLUFF-03331-WM-SUPERCENTER/Front-End-Coach_R-2749935-1?utm_source=zapply) |
 | **CVS Health** | Store Associate | IN - Logansport | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IN---Logansport/Store-Associate_R1127718?utm_source=zapply) |
 | **CVS Health** | Store Associate | CA - Los Angeles | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Los-Angeles/Store-Associate_R1143777?utm_source=zapply) |
@@ -147,12 +147,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Mansfield, OH (Ontario) 0264 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mansfield-OH-Ontario-0264/Part-Time---Fulfillment-Associate---Flexible_JR-02738734?utm_source=zapply) |
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Highland Heights, KY 1071 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Highland-Heights-KY-1071/Part-Time---Fulfillment-Associate---Flexible_JR-02738733?utm_source=zapply) |
-| **Lowe's** | Part Time - Receiver/Stocker - Flexible | Bowie, MD 0452 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Bowie-MD-0452/Part-Time---Receiver-Stocker---Flexible_JR-02738725?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Mansfield, OH (Ontario) 0264 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mansfield-OH-Ontario-0264/Part-Time---Fulfillment-Associate---Flexible_JR-02738734?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Highland Heights, KY 1071 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Highland-Heights-KY-1071/Part-Time---Fulfillment-Associate---Flexible_JR-02738733?utm_source=zapply) |
+| **Lowe's** | Part Time - Receiver/Stocker - Flexible | Bowie, MD 0452 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Bowie-MD-0452/Part-Time---Receiver-Stocker---Flexible_JR-02738725?utm_source=zapply) |
 | **Walmart** | (USA) Stocking 2 Coach | (USA) WA MOUNT VERNON 02596 WM... | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WA-MOUNT-VERNON-02596-WM-SUPERCENTER/XMLNAME--USA--Stocking-2-Coach_R-2750672-1?utm_source=zapply) |
 | **Walmart** | (USA) Overnight Stocking Coach, Non-Complex, Management | (USA) TX IRVING 02649 WM SUPER | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-IRVING-02649-WM-SUPERCENTER/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex--Management_R-2751040-1?utm_source=zapply) |
 | **Walmart** | Freight Handler | (USA) TX FORT WORTH 06845 ECOMM... | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-FORT-WORTH-06845-ECOMM-WHSE-LOGISTICS/Freight-Handler_R-1251904-1?utm_source=zapply) |
+| **Albertsons** | Grocery Stocker | Waxahachie, TX, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808581?utm_source=zapply) |
 | **Macy's** | Retail Fulfillment Associate, Concord Sunvalley - Part Time | Concord, CA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_834172?utm_source=zapply) |
 | **Macy's** | Retail Fulfillment Associate, Culver City Center - Part Time | Culver City, CA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_834176?utm_source=zapply) |
 | **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
@@ -160,7 +161,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Target** | Full Time Hourly Warehouse Operations Hiring both Overnight and Weekend Shifts  (T0589) | Chambersburg, PA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3001-Archer-Dr-ChambersburgPA-17202-7736/Full-Time-Hourly-Warehouse-Operations-Hiring-both-Overnight-and-Weekend-Shifts---T0589-_R0000482694?utm_source=zapply) |
 | **Albertsons** | Grocery Stocker (Day or Night) | Niles, IL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808547?utm_source=zapply) |
 | **Albertsons** | Overnight Stocker | McKinleyville, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808418?utm_source=zapply) |
-| **Albertsons** | Overnight Stocker | Amarillo, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808426?utm_source=zapply) |
 | **Hilton** | Laundry Stocker - Hilton Waikoloa Village | Waikoloa, HI, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235999?utm_source=zapply) |
 | **Macy's** | Warehouse Associate, China Grove - Full Time | China Grove, NC, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_834043?utm_source=zapply) |
 | **TJX** | Overnight stocking/ processing | Las Vegas, Nevada | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.tjx.com/global/en/job/REQ180800/Overnight-stocking-processing?utm_source=zapply) |
@@ -212,7 +212,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - CDL Delivery Driver | Wheeling, WV 2625 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Wheeling-WV-2625/Full-Time---CDL-Delivery-Driver_JR-02738707?utm_source=zapply) |
+| **Lowe's** | Full Time - CDL Delivery Driver | Wheeling, WV 2625 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Wheeling-WV-2625/Full-Time---CDL-Delivery-Driver_JR-02738707?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Exterior Services-DOT | (USA) OH HUBER HEIGHTS 01495 WM... | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-OH-HUBER-HEIGHTS-01495-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Exterior-Services-DOT_R-2728358?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Exterior Services-DOT | (USA) NE BELLEVUE 02847 WM SUPER | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NE-BELLEVUE-02847-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Exterior-Services-DOT_R-2732382?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Exterior Services-DOT | North Canton, OH | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/North-Canton-OH/XMLNAME--USA--Technician--Facility-Services--Exterior-Services-DOT_R-2735223?utm_source=zapply) |
@@ -346,7 +346,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17440 current opportunities from 16 companies**
+**🎯 17594 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
