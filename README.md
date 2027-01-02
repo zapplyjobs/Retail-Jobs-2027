@@ -147,7 +147,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Havertown, PA 3169 | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Havertown-PA-3169/Part-Time---Fulfillment-Associate---Flexible_JR-02738704?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Havertown, PA 3169 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Havertown-PA-3169/Part-Time---Fulfillment-Associate---Flexible_JR-02738704?utm_source=zapply) |
 | **Walmart** | (USA) Stocking 2 Coach | (USA) WA MOUNT VERNON 02596 WM... | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WA-MOUNT-VERNON-02596-WM-SUPERCENTER/XMLNAME--USA--Stocking-2-Coach_R-2750672-1?utm_source=zapply) |
 | **Walmart** | (USA) Overnight Stocking Coach, Non-Complex, Management | (USA) TX IRVING 02649 WM SUPER | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-IRVING-02649-WM-SUPERCENTER/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex--Management_R-2751040-1?utm_source=zapply) |
 | **Walmart** | Freight Handler | (USA) TX FORT WORTH 06845 ECOMM... | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-FORT-WORTH-06845-ECOMM-WHSE-LOGISTICS/Freight-Handler_R-1251904-1?utm_source=zapply) |
