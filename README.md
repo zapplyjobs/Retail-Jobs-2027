@@ -16,8 +16,8 @@
 <p align="center">🛍️ Retail jobs across the US, from store and warehouse roles to delivery. Updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Retail%20Jobs-17588-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
-  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4403-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
+  <img src="https://img.shields.io/badge/Retail%20Jobs-17587-3FB950?style=flat&logo=briefcase" height="30" alt="Retail Jobs">
+  <img src="https://img.shields.io/badge/Sales%20Floor%20%26%20Customer%20Service-4402-2F81F7?style=flat&logo=briefcase" height="30" alt="Sales Floor & Customer Service">
   <img src="https://img.shields.io/badge/Companies-16-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -96,15 +96,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Sales Associate - Outside Lawn & Garden - Day | Kailua Kona, HI (Kona) 1561 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kailua-Kona-HI-Kona-1561/Full-Time---Sales-Associate---Outside-Lawn---Garden---Day_JR-02738662?utm_source=zapply) |
-| **Lowe's** | Full Time - Cashier - Day | Kailua Kona, HI (Kona) 1561 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kailua-Kona-HI-Kona-1561/Full-Time---Cashier---Day_JR-02738659?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Associate - Building Materials - Day | Edinburg, TX 2485 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Edinburg-TX-2485/Full-Time---Sales-Associate---Building-Materials---Day_JR-02738652?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Outside Lawn & Garden - Day | Kailua Kona, HI (Kona) 1561 | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kailua-Kona-HI-Kona-1561/Full-Time---Sales-Associate---Outside-Lawn---Garden---Day_JR-02738662?utm_source=zapply) |
+| **Lowe's** | Full Time - Cashier - Day | Kailua Kona, HI (Kona) 1561 | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kailua-Kona-HI-Kona-1561/Full-Time---Cashier---Day_JR-02738659?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Associate - Building Materials - Day | Edinburg, TX 2485 | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Edinburg-TX-2485/Full-Time---Sales-Associate---Building-Materials---Day_JR-02738652?utm_source=zapply) |
 | **Walmart** | Front End Coach | (USA) AR PINE BLUFF 03331 WM SUPER | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-PINE-BLUFF-03331-WM-SUPERCENTER/Front-End-Coach_R-2749935-1?utm_source=zapply) |
 | **CVS Health** | Store Associate | IN - Logansport | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IN---Logansport/Store-Associate_R1127718?utm_source=zapply) |
 | **CVS Health** | Store Associate | CA - Los Angeles | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Los-Angeles/Store-Associate_R1143777?utm_source=zapply) |
 | **Walmart** | (USA) Front End Coach | (USA) IN EVANSVILLE 01341 WM SUPER | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IN-EVANSVILLE-01341-WM-SUPERCENTER/XMLNAME--USA--Front-End-Coach_R-2750951-1?utm_source=zapply) |
 | **Walmart** | Merchandising | (USA) CA VISALIA 07718 SAM'S CLUB | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-CA-VISALIA-07718-SAMS-CLUB/Merchandising_R-2750846?utm_source=zapply) |
-| **CVS Health** | Store Associate | NY - North Babylon | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---North-Babylon/Store-Associate_R1144198?utm_source=zapply) |
+| **CVS Health** | Store Associate | PA - Jenkintown | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/PA---Jenkintown/Store-Associate_R1144446?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | Chapel Hill, NC, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/193387?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | Durham, NC, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/193389?utm_source=zapply) |
 | **AutoZone** | Retail Sales Associate – Part Time | Moline, IL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/193391?utm_source=zapply) |
@@ -147,12 +147,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
-| **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
-| **Target** | Full Time Hourly Warehouse Operations Hiring both Overnight and Weekend Shifts  (T0589) | Chambersburg, PA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3001-Archer-Dr-ChambersburgPA-17202-7736/Full-Time-Hourly-Warehouse-Operations-Hiring-both-Overnight-and-Weekend-Shifts---T0589-_R0000482694?utm_source=zapply) |
-| **Lowe's** | Full Time - Receiver/Stocker - Day | Richardson, TX 2779 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Richardson-TX-2779/Full-Time---Receiver-Stocker---Day_JR-02738668?utm_source=zapply) |
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Shelby, NC 0612 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Shelby-NC-0612/Part-Time---Fulfillment-Associate---Flexible_JR-02738655?utm_source=zapply) |
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Shakopee, MN 2628 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Shakopee-MN-2628/Part-Time---Fulfillment-Associate---Flexible_JR-02687682?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations  Hiring Overnight Shifts (T0551) | Fridley, MN | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/1090-73rd-Ave-NE-FridleyMN-55432-3407/Full-Time-Hourly-Warehouse-Operations--Hiring-Overnight-Shifts--T0551-_R0000482716?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Hiring both Weekend and Overnight Shifts  (T0556) | Tifton, GA | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/4502-Union-Rd-TiftonGA-31794-8543/Full-Time-Hourly-Warehouse-Operations--T0556-_R0000482732?utm_source=zapply) |
+| **Target** | Full Time Hourly Warehouse Operations Hiring both Overnight and Weekend Shifts  (T0589) | Chambersburg, PA | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3001-Archer-Dr-ChambersburgPA-17202-7736/Full-Time-Hourly-Warehouse-Operations-Hiring-both-Overnight-and-Weekend-Shifts---T0589-_R0000482694?utm_source=zapply) |
+| **Lowe's** | Full Time - Receiver/Stocker - Day | Richardson, TX 2779 | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Richardson-TX-2779/Full-Time---Receiver-Stocker---Day_JR-02738668?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Shelby, NC 0612 | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Shelby-NC-0612/Part-Time---Fulfillment-Associate---Flexible_JR-02738655?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Shakopee, MN 2628 | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Shakopee-MN-2628/Part-Time---Fulfillment-Associate---Flexible_JR-02687682?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate | (USA) ND GRAND FORKS 06385... | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ND-GRAND-FORKS-06385-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2750612?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate-2 | (USA) FL JACKSONVILLE 08253... | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-JACKSONVILLE-08253-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate-2_R-2750566?utm_source=zapply) |
 | **Walmart** | (USA) Freight Flow Associate | (USA) FL LADY LAKE 04998 SAM'S CLUB | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-LADY-LAKE-04998-SAMS-CLUB/XMLNAME--USA--Freight-Flow-Associate_R-2750494?utm_source=zapply) |
@@ -212,12 +212,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - Loader/Cart Associate - Day | Kailua Kona, HI (Kona) 1561 | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kailua-Kona-HI-Kona-1561/Full-Time---Loader-Cart-Associate---Day_JR-02738664?utm_source=zapply) |
-| **Lowe's** | Full Time - Sales Specialist - Cabinets - Day | Indianapolis, IN (S... | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Indianapolis-IN-S-Inianapolis-0442/Full-Time---Sales-Specialist---Cabinets---Day_JR-02738566-1?utm_source=zapply) |
-| **Lowe's** | Part Time - Loader/Cart Associate - Opening | Virginia Beach, VA (E Virginia... | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Virginia-Beach-VA-E-Virginia-Beach-1546/Part-Time---Loader-Cart-Associate---Opening_JR-02738651?utm_source=zapply) |
-| **CVS Health** | Retail Pharmacy Resident | TX - Houston | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Houston/Retail-Pharmacy-Resident_R1037783?utm_source=zapply) |
-| **CVS Health** | Retail Pharmacy Resident | TX - Pearland | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Pearland/Retail-Pharmacy-Resident_R1043848?utm_source=zapply) |
-| **CVS Health** | Retail Pharmacy Resident | TX - Houston | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Houston/Retail-Pharmacy-Resident_R1050903?utm_source=zapply) |
+| **CVS Health** | Retail Pharmacy Resident | TX - Houston | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Houston/Retail-Pharmacy-Resident_R1037783?utm_source=zapply) |
+| **CVS Health** | Retail Pharmacy Resident | TX - Pearland | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Pearland/Retail-Pharmacy-Resident_R1043848?utm_source=zapply) |
+| **CVS Health** | Retail Pharmacy Resident | TX - Houston | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Houston/Retail-Pharmacy-Resident_R1050903?utm_source=zapply) |
+| **Lowe's** | Full Time - Loader/Cart Associate - Day | Kailua Kona, HI (Kona) 1561 | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Kailua-Kona-HI-Kona-1561/Full-Time---Loader-Cart-Associate---Day_JR-02738664?utm_source=zapply) |
+| **Lowe's** | Full Time - Sales Specialist - Cabinets - Day | Indianapolis, IN (S... | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Indianapolis-IN-S-Inianapolis-0442/Full-Time---Sales-Specialist---Cabinets---Day_JR-02738566-1?utm_source=zapply) |
+| **Lowe's** | Part Time - Loader/Cart Associate - Opening | Virginia Beach, VA (E Virginia... | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Virginia-Beach-VA-E-Virginia-Beach-1546/Part-Time---Loader-Cart-Associate---Opening_JR-02738651?utm_source=zapply) |
 | **Target** | Target Security Specialist | 3401 N Miami Ave, Ste 100Miami,... | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://target.wd5.myworkdayjobs.com/targetcareers/job/3401-N-Miami-Ave-Ste-100Miami-FL-33127-3500/Target-Security-Specialist_R0000484722?utm_source=zapply) |
 | **Walmart** | (USA) Cake Decorator | Des Plaines, IL | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Des-Plaines-IL/XMLNAME--USA--Cake-Decorator_R-2750663?utm_source=zapply) |
 | **Walmart** | (USA) Backroom Associate - Sam's Club | (USA) TX GRAPEVINE 04795 SAM'S CLUB | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-GRAPEVINE-04795-SAMS-CLUB/XMLNAME--USA--Backroom-Associate---Sam-s-Club_R-2750630?utm_source=zapply) |
@@ -346,7 +346,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 17588 current opportunities from 16 companies**
+**🎯 17587 current opportunities from 16 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
