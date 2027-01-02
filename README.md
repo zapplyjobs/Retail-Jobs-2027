@@ -147,7 +147,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Havertown, PA 3169 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Havertown-PA-3169/Part-Time---Fulfillment-Associate---Flexible_JR-02738704?utm_source=zapply) |
+| **Lowe's** | Part Time - Fulfillment Associate - Flexible | Havertown, PA 3169 | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Havertown-PA-3169/Part-Time---Fulfillment-Associate---Flexible_JR-02738704?utm_source=zapply) |
 | **Walmart** | (USA) Stocking 2 Coach | (USA) WA MOUNT VERNON 02596 WM... | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WA-MOUNT-VERNON-02596-WM-SUPERCENTER/XMLNAME--USA--Stocking-2-Coach_R-2750672-1?utm_source=zapply) |
 | **Walmart** | (USA) Overnight Stocking Coach, Non-Complex, Management | (USA) TX IRVING 02649 WM SUPER | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-IRVING-02649-WM-SUPERCENTER/XMLNAME--USA--Overnight-Stocking-Coach--Non-Complex--Management_R-2751040-1?utm_source=zapply) |
 | **Walmart** | Freight Handler | (USA) TX FORT WORTH 06845 ECOMM... | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-FORT-WORTH-06845-ECOMM-WHSE-LOGISTICS/Freight-Handler_R-1251904-1?utm_source=zapply) |
@@ -212,7 +212,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lowe's** | Full Time - CDL Delivery Driver | Wheeling, WV 2625 | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Wheeling-WV-2625/Full-Time---CDL-Delivery-Driver_JR-02738707?utm_source=zapply) |
+| **Lowe's** | Full Time - CDL Delivery Driver | Wheeling, WV 2625 | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Wheeling-WV-2625/Full-Time---CDL-Delivery-Driver_JR-02738707?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Exterior Services-DOT | (USA) OH HUBER HEIGHTS 01495 WM... | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-OH-HUBER-HEIGHTS-01495-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Exterior-Services-DOT_R-2728358?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Exterior Services-DOT | (USA) NE BELLEVUE 02847 WM SUPER | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-NE-BELLEVUE-02847-WM-SUPERCENTER/XMLNAME--USA--Technician--Facility-Services--Exterior-Services-DOT_R-2732382?utm_source=zapply) |
 | **Walmart** | (USA) Technician, Facility Services, Exterior Services-DOT | North Canton, OH | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/North-Canton-OH/XMLNAME--USA--Technician--Facility-Services--Exterior-Services-DOT_R-2735223?utm_source=zapply) |
